@@ -632,9 +632,9 @@
   "entities/diii-d.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/diii-d.md",
-    "source_sha256": "d1c5b7c9362f75443ec903ecce08135d949615b71c36a75b6594190b0929e7ed",
-    "source_updated": "2026-08-26",
-    "text_sha256": "d1c5b7c9362f75443ec903ecce08135d949615b71c36a75b6594190b0929e7ed"
+    "source_sha256": "3a29a83b6b51a0e0f5cf945a44669d451de2a7d9f125270379906df2936d6d8a",
+    "source_updated": "2026-12-13",
+    "text_sha256": "3a29a83b6b51a0e0f5cf945a44669d451de2a7d9f125270379906df2936d6d8a"
   },
   "entities/dtt.md": {
     "added": "2026-11-11",
@@ -849,9 +849,9 @@
   "entities/kstar.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/kstar.md",
-    "source_sha256": "1996080fa1cb167f6f3b1d422e893aca1071ea9c3fa9889e2536f92981f69fc5",
-    "source_updated": "2026-08-26",
-    "text_sha256": "1996080fa1cb167f6f3b1d422e893aca1071ea9c3fa9889e2536f92981f69fc5"
+    "source_sha256": "427d733290ba761c975bdd9929b3abe8188f8bb966c716577a1e9a1d136d0d56",
+    "source_updated": "2026-12-13",
+    "text_sha256": "427d733290ba761c975bdd9929b3abe8188f8bb966c716577a1e9a1d136d0d56"
   },
   "entities/ktm.md": {
     "added": "2026-11-11",
@@ -1150,9 +1150,9 @@
   "entities/tcv.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/tcv.md",
-    "source_sha256": "28cb248618d85f425277f4982bcee6c8828039cb620c8d64d89afece08f6913c",
-    "source_updated": "2026-08-26",
-    "text_sha256": "28cb248618d85f425277f4982bcee6c8828039cb620c8d64d89afece08f6913c"
+    "source_sha256": "508ac0c514e9c7ea76eb3c770d285d4cffc9a83513614fdc09efcc064c707a7b",
+    "source_updated": "2026-12-13",
+    "text_sha256": "508ac0c514e9c7ea76eb3c770d285d4cffc9a83513614fdc09efcc064c707a7b"
   },
   "entities/tftr.md": {
     "added": "2026-11-11",
@@ -1304,9 +1304,9 @@
   "moc/moc-sources.md": {
     "added": "2026-11-11",
     "source_path": "wiki/moc/moc-sources.md",
-    "source_sha256": "d73f9f5afec2cd3e534a2f27ac5e3d9947034e6d51313b9f28061c1c1d47715e",
-    "source_updated": "2026-11-02",
-    "text_sha256": "5e3b25adeec67ae133216c5b01161d89d9f2046b80e8809a69dfc0598aee51fa"
+    "source_sha256": "c39d15e212f3d6d33b324fff434beea445ff6e41f6693a7a4d34d95f803c5463",
+    "source_updated": "2026-12-13",
+    "text_sha256": "c39d15e212f3d6d33b324fff434beea445ff6e41f6693a7a4d34d95f803c5463"
   },
   "moc/moc-start-here.md": {
     "added": "2026-11-11",
@@ -1356,6 +1356,13 @@
     "source_sha256": "70a108560de85088518615b1d71757653a5e2a24bbd727dee2b95cc6ad98140d",
     "source_updated": "2026-08-29",
     "text_sha256": "70a108560de85088518615b1d71757653a5e2a24bbd727dee2b95cc6ad98140d"
+  },
+  "sources/degrave-2022-tcv-magnetic-control-deep-rl.md": {
+    "added": "2026-12-13",
+    "source_path": "wiki/sources/degrave-2022-tcv-magnetic-control-deep-rl.md",
+    "source_sha256": "3fad22df1220cfe6db4da177b76a89e16f633d69696bc2a00592077e54d545e1",
+    "source_updated": "2026-12-13",
+    "text_sha256": "3fad22df1220cfe6db4da177b76a89e16f633d69696bc2a00592077e54d545e1"
   },
   "sources/doe-fusion-science-technology-roadmap-2026.md": {
     "added": "2026-11-11",
@@ -1440,6 +1447,20 @@
     "source_sha256": "dd727e76dcc7025d7a4468b0dc4066208ecccda50e89c88b55a610d8d89813c5",
     "source_updated": "2026-08-26",
     "text_sha256": "dd727e76dcc7025d7a4468b0dc4066208ecccda50e89c88b55a610d8d89813c5"
+  },
+  "sources/kates-harbeck-2019-frnn-disruption-prediction.md": {
+    "added": "2026-12-13",
+    "source_path": "wiki/sources/kates-harbeck-2019-frnn-disruption-prediction.md",
+    "source_sha256": "6efd07c02adab54948d0494557ec02eb933f8c81c429bad419cc95ef940a8937",
+    "source_updated": "2026-12-13",
+    "text_sha256": "6efd07c02adab54948d0494557ec02eb933f8c81c429bad419cc95ef940a8937"
+  },
+  "sources/kim-2024-ml-adaptive-rmp-elm-suppression.md": {
+    "added": "2026-12-13",
+    "source_path": "wiki/sources/kim-2024-ml-adaptive-rmp-elm-suppression.md",
+    "source_sha256": "52e29effa6625abc0129559d09f492b85722bc652fb70167efd4cc3791fd1446",
+    "source_updated": "2026-12-13",
+    "text_sha256": "52e29effa6625abc0129559d09f492b85722bc652fb70167efd4cc3791fd1446"
   },
   "sources/manta-negative-triangularity-pilot-plant.md": {
     "added": "2026-11-11",
@@ -1531,6 +1552,13 @@
     "source_sha256": "1accdd7bc9a4a063cb2b961eb0ddb61b714b86328a47562d9af9aa6065bb7c2a",
     "source_updated": "2026-08-26",
     "text_sha256": "1accdd7bc9a4a063cb2b961eb0ddb61b714b86328a47562d9af9aa6065bb7c2a"
+  },
+  "sources/seo-2024-diii-d-tearing-avoidance-rl.md": {
+    "added": "2026-12-13",
+    "source_path": "wiki/sources/seo-2024-diii-d-tearing-avoidance-rl.md",
+    "source_sha256": "cce8ea958fc4535b2f91592a80ff7271ac787811b3c5dca0b35b5f3fe6165dd7",
+    "source_updated": "2026-12-13",
+    "text_sha256": "cce8ea958fc4535b2f91592a80ff7271ac787811b3c5dca0b35b5f3fe6165dd7"
   },
   "sources/sindelar-2023-tritium-accountancy-control-challenges-fusion.md": {
     "added": "2026-11-11",
@@ -1661,9 +1689,9 @@
   "synthesis/01-fusion-physics-fundamentals.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/01-fusion-physics-fundamentals.md",
-    "source_sha256": "ab1fffeca56f668852ca649b51cf21168da8d16c0761ec25ed8bcb599b56d50b",
-    "source_updated": "2026-08-26",
-    "text_sha256": "ab1fffeca56f668852ca649b51cf21168da8d16c0761ec25ed8bcb599b56d50b"
+    "source_sha256": "0c9b8e532221be4a0fdad8f8d49fa5bf83ed8dbfac845ae7bf5237d5509c6a4a",
+    "source_updated": "2026-12-13",
+    "text_sha256": "0c9b8e532221be4a0fdad8f8d49fa5bf83ed8dbfac845ae7bf5237d5509c6a4a"
   },
   "synthesis/02-history-1920-2026.md": {
     "added": "2026-11-11",
@@ -1682,9 +1710,9 @@
   "synthesis/04-magnetic-confinement-devices.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/04-magnetic-confinement-devices.md",
-    "source_sha256": "71d113045d63fe116d0967693abb2da57902ef2620b1220f2685a54bbdc92db4",
-    "source_updated": "2026-09-08",
-    "text_sha256": "71d113045d63fe116d0967693abb2da57902ef2620b1220f2685a54bbdc92db4"
+    "source_sha256": "ec4e80af662cc4fc9e4dfeae2d23bd78b81b708b0e6952d1794623ee32633af7",
+    "source_updated": "2026-12-13",
+    "text_sha256": "ec4e80af662cc4fc9e4dfeae2d23bd78b81b708b0e6952d1794623ee32633af7"
   },
   "synthesis/05-inertial-confinement-fusion.md": {
     "added": "2026-11-11",
@@ -1710,9 +1738,9 @@
   "synthesis/08-national-programs.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/08-national-programs.md",
-    "source_sha256": "640cfff259c4df4ad0409c84d7290045c114728709343b0836da8985ac838008",
-    "source_updated": "2026-08-29",
-    "text_sha256": "640cfff259c4df4ad0409c84d7290045c114728709343b0836da8985ac838008"
+    "source_sha256": "3856110788b3b71732859252704a65365f071aefd96ec834d314e8e3aadb7ab5",
+    "source_updated": "2026-12-13",
+    "text_sha256": "3856110788b3b71732859252704a65365f071aefd96ec834d314e8e3aadb7ab5"
   },
   "synthesis/09-engineering-challenges.md": {
     "added": "2026-11-11",
@@ -1759,9 +1787,9 @@
   "synthesis/15-references.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/15-references.md",
-    "source_sha256": "6ff932d35c3068e6702c97c138726b4e989bcf630d018a9bc677c20c6e8831c9",
-    "source_updated": "2026-08-26",
-    "text_sha256": "6ff932d35c3068e6702c97c138726b4e989bcf630d018a9bc677c20c6e8831c9"
+    "source_sha256": "ad1e0275ff053e7d2ae11d72b1af20a94e055085c39ae1869c8fc8a6842a3f1e",
+    "source_updated": "2026-12-13",
+    "text_sha256": "ad1e0275ff053e7d2ae11d72b1af20a94e055085c39ae1869c8fc8a6842a3f1e"
   },
   "synthesis/16-heating-current-drive-fuelling.md": {
     "added": "2026-11-11",
@@ -1773,9 +1801,9 @@
   "synthesis/17-diagnostics-control-disruption.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/17-diagnostics-control-disruption.md",
-    "source_sha256": "fdbdd72bc1ffe44851cab0ab779a80aa7edd17696d3b809f967aa1507701e7a1",
-    "source_updated": "2026-08-26",
-    "text_sha256": "fdbdd72bc1ffe44851cab0ab779a80aa7edd17696d3b809f967aa1507701e7a1"
+    "source_sha256": "3652b75fd0d97cfb2200295ab88343e1ae1b4fb51e985a4769028ed9f10b1efa",
+    "source_updated": "2026-12-13",
+    "text_sha256": "3652b75fd0d97cfb2200295ab88343e1ae1b4fb51e985a4769028ed9f10b1efa"
   },
   "synthesis/18-superconductors-and-magnets.md": {
     "added": "2026-11-11",
@@ -1843,9 +1871,9 @@
   "synthesis/27-people-institutions-public-trust.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/27-people-institutions-public-trust.md",
-    "source_sha256": "09167ea127819590feb228c1e6867149c85a60c43e1f5cfb1f4d04db31e882e1",
-    "source_updated": "2026-08-29",
-    "text_sha256": "09167ea127819590feb228c1e6867149c85a60c43e1f5cfb1f4d04db31e882e1"
+    "source_sha256": "93a7574f6f64aba29f74880d82e126a4360562de4877f6e819d180081a741fda",
+    "source_updated": "2026-12-13",
+    "text_sha256": "93a7574f6f64aba29f74880d82e126a4360562de4877f6e819d180081a741fda"
   },
   "synthesis/28-vacuum-wall-conditioning-tritium-plant.md": {
     "added": "2026-11-11",
@@ -1934,9 +1962,9 @@
   "synthesis/40-ai-for-fusion-transferable-control.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/40-ai-for-fusion-transferable-control.md",
-    "source_sha256": "1be04cdd5921b671df7a865a7ed690a09ab598f06144156f34a95c2ebbdb9ab9",
-    "source_updated": "2026-08-26",
-    "text_sha256": "1be04cdd5921b671df7a865a7ed690a09ab598f06144156f34a95c2ebbdb9ab9"
+    "source_sha256": "d557fc1744f9167700d3edaac5a07aa057da28f51a185a53b54b5c11a99938dd",
+    "source_updated": "2026-12-13",
+    "text_sha256": "d557fc1744f9167700d3edaac5a07aa057da28f51a185a53b54b5c11a99938dd"
   },
   "synthesis/41-fusion-regulation-beyond-the-united-states.md": {
     "added": "2026-11-11",

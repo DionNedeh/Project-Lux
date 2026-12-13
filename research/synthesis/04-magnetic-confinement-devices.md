@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/machines
 created: 2026-08-25
-updated: 2026-09-08
+updated: 2026-12-13
 status: stable
 confidence: high
 related:
@@ -91,7 +91,7 @@ The world's long-pulse leader. EAST's mission is **duration**, not power — it 
 
 The first tokamak built entirely with Nb₃Sn superconductors, and a long-pulse and high-temperature research workhorse. KSTAR has held ion temperatures above 100 million K for tens of seconds, and installed a **tungsten divertor** in 2023-24, making it directly relevant to ITER's tungsten-wall strategy.
 
-KSTAR is also where a substantial amount of the AI plasma-control work has been done, in collaboration with Princeton and DeepMind.
+KSTAR is also a site for machine-learning plasma-control work with Princeton University and the Princeton Plasma Physics Laboratory, including real-time ELM suppression guided by a learned surrogate ([[kim-2024-ml-adaptive-rmp-elm-suppression]]).
 
 ---
 
@@ -106,7 +106,7 @@ KSTAR is also where a substantial amount of the AI plasma-control work has been 
 
 The **US flagship** and the most flexible tokamak in the world. Copper coils (so pulsed, seconds not minutes), but with extraordinarily comprehensive diagnostics and shaping control. DIII-D's value is that you can ask it almost any physics question and get an answer quickly.
 
-It is where **[[negative-triangularity|negative triangularity]]** operation has been most thoroughly explored, where DeepMind's **tearing-instability-avoidance reinforcement learning** was demonstrated (*Nature*, 2024), and where a very large fraction of the world's transport, [[pedestal]] and ELM-control database originates. The DOE roadmap explicitly names DIII-D as a facility to be sustained and connected to AI/HPC pipelines.
+It is where **[[negative-triangularity|negative triangularity]]** operation has been most thoroughly explored, where Princeton's **tearing-instability-avoidance reinforcement learning** was demonstrated (*Nature*, 2024; [[seo-2024-diii-d-tearing-avoidance-rl]]), and where a very large fraction of the world's transport, [[pedestal]] and ELM-control database originates. The DOE roadmap explicitly names DIII-D as a facility to be sustained and connected to AI/HPC pipelines.
 
 ---
 

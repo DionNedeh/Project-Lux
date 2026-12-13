@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/reference
 created: 2026-08-25
-updated: 2026-08-26
+updated: 2026-12-13
 status: stable
 confidence: high
 related:
@@ -181,6 +181,8 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 
 - Degrave, J. et al., *Magnetic control of tokamak plasmas through deep reinforcement learning*, **Nature 602, 414 (2022)** — [Nature](https://www.nature.com/articles/s41586-021-04301-9)
 - Seo, J. et al., *Avoiding fusion plasma tearing instability with deep reinforcement learning*, **Nature 626, 746 (2024)** — [Nature](https://www.nature.com/articles/s41586-024-07024-9)
+- Kates-Harbeck, J., Svyatkovskiy, A. & Tang, W., *Predicting disruptive instabilities in controlled fusion plasmas through deep learning*, **Nature 568, 526 (2019)** — [OSTI accepted manuscript](https://www.osti.gov/biblio/1507546) · DOI 10.1038/s41586-019-1116-4
+- Kim, S.K. et al., *Highest fusion performance without harmful edge energy bursts in tokamak*, **Nature Communications 15, 3990 (2024)** — [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11088687/) · [arXiv:2405.05452](https://arxiv.org/abs/2405.05452)
 - *[[disruption|Disruption]] prediction for future tokamaks using parameter-based transfer learning*, **Commun. Phys. (2023)** — [Nature](https://www.nature.com/articles/s42005-023-01296-9)
 - *DisruptionBench and Complimentary New Models*, **J. Fusion Energy (2025)** — [Springer](https://link.springer.com/article/10.1007/s10894-025-00495-2)
 - *Implementation of AI/deep learning disruption predictor into a plasma control system*, Contrib. Plasma Phys. (2023) — [Wiley](https://onlinelibrary.wiley.com/doi/full/10.1002/ctpp.202200095)

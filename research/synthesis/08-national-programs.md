@@ -10,7 +10,7 @@ tags:
   - fusion/programs
   - fusion/policy
 created: 2026-08-25
-updated: 2026-08-29
+updated: 2026-12-13
 status: stable
 confidence: high
 related:
@@ -264,7 +264,7 @@ Japan's distinguishing feature is that its **large industrial conglomerates are 
 
 ## South Korea
 
-- **KSTAR** (KFE, Daejeon) — the first tokamak built entirely with Nb₃Sn superconductors. Long-pulse and high-temperature research; ion temperatures above 100 million K for tens of seconds; **tungsten divertor installed 2023–24**, making it directly ITER-relevant. A major site for AI plasma-control research with Princeton and DeepMind.
+- **KSTAR** (KFE, Daejeon) — the first tokamak built entirely with Nb₃Sn superconductors. Long-pulse and high-temperature research; ion temperatures above 100 million K for tens of seconds; **tungsten divertor installed 2023–24**, making it directly ITER-relevant. A site for machine-learning plasma-control research with Princeton University and the Princeton Plasma Physics Laboratory, including adaptive ELM suppression (*Nature Communications*, 2024).
 - **K-DEMO** — the planned demonstration reactor, developed with US collaboration.
 - **Basic Plan for Fusion Energy Development Promotion** — connected to the **"K-Moonshot Project"**, accelerating the timeline for fusion power demonstration. Korea has framed fusion commercialisation as a 2030s–2040s objective integrating AI, superconductivity and advanced materials.
 - Korea is an ITER Member (9.1% share) and manufactures vacuum vessel sectors and other major components.

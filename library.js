@@ -11,8 +11,26 @@
   const empty = document.querySelector('.catalogue-empty');
   const params = new URLSearchParams(location.search);
   const normalise = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase();
-  const data = window.LUX_LIBRARY || {};
-  const haystacks = new Map(rows.map(row => [row, normalise(`${row.textContent} ${row.dataset.topics} ${data[row.dataset.slug]?.text || ''}`)]));
+  // The full-text index is large, so it loads only when someone searches.
+  // Until it arrives, search covers each row's title, summary and topics.
+  const indexSource = list.dataset.index;
+  let data = window.LUX_LIBRARY || null;
+  let haystacks;
+  const titleOf = row => row.querySelector('h3')?.textContent || row.textContent;
+  const buildHaystacks = () => {
+    haystacks = new Map(rows.map(row => [row, normalise(`${row.textContent} ${row.dataset.topics} ${data?.[row.dataset.slug]?.text || ''}`)]));
+  };
+  buildHaystacks();
+  let indexRequested = false;
+  function loadIndex() {
+    if (data || indexRequested || !indexSource) return;
+    indexRequested = true;
+    const script = document.createElement('script');
+    script.src = indexSource;
+    script.onload = () => { data = window.LUX_LIBRARY || {}; buildHaystacks(); applyFilters(false); };
+    script.onerror = () => { indexRequested = false; };
+    document.head.append(script);
+  }
   let kind = buttons.some(button => button.dataset.kind === params.get('type')) ? params.get('type') : 'all';
   search.value = params.get('q') || '';
   if ([...topic.options].some(option => option.value === params.get('topic'))) topic.value = params.get('topic');
@@ -32,7 +50,7 @@
         const diff = b.dataset.updated.localeCompare(a.dataset.updated);
         if (diff) return diff;
       }
-      return (data[a.dataset.slug]?.title || a.textContent).localeCompare(data[b.dataset.slug]?.title || b.textContent, 'en');
+      return titleOf(a).localeCompare(titleOf(b), 'en');
     });
     list.append(...sorted);
     count.textContent = `${visible} of ${rows.length} research notes`;
@@ -52,7 +70,8 @@
       history.replaceState(null, '', location.pathname + (query ? `?${query}` : '') + location.hash);
     }
   }
-  search.addEventListener('input', () => applyFilters());
+  search.addEventListener('focus', loadIndex);
+  search.addEventListener('input', () => { loadIndex(); applyFilters(); });
   topic.addEventListener('change', () => applyFilters());
   order.addEventListener('change', () => applyFilters());
   buttons.forEach(button => button.addEventListener('click', () => { kind = button.dataset.kind; applyFilters(); }));
@@ -60,5 +79,6 @@
     kind = 'all'; search.value = ''; topic.value = 'all'; order.value = 'title'; applyFilters(); search.focus();
   }));
   document.querySelector('.catalogue-controls').hidden = false;
+  if (search.value.trim()) loadIndex();
   applyFilters(false);
 })();

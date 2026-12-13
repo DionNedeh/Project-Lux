@@ -10,7 +10,7 @@ tags:
   - fusion/people
   - fusion/institutions
 created: 2026-08-25
-updated: 2026-08-29
+updated: 2026-12-13
 status: stable
 confidence: high
 related:
@@ -127,7 +127,7 @@ Fusion publishes in a small, well-defined set. Knowing which is which is useful 
 - **Fusion Science and Technology** (ANS) — technology and tritium
 - **Journal of Fusion Energy** (Springer) — including codes and standards, and [[disruption]] prediction benchmarks
 - **Nuclear Materials and Energy** — irradiation and plasma-facing components
-- **Nature / Nature Energy / Nature Physics / Science** — for results that cross into general interest: DeepMind's control papers, MAST-U's Super-X result, NIF [[ignition]] prediction
+- **Nature / Nature Energy / Nature Physics / Science** — for results that cross into general interest: the TCV and DIII-D reinforcement-learning control papers, MAST-U's Super-X result, NIF [[ignition]] prediction
 
 ### The conferences
 

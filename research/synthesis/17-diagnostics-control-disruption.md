@@ -10,7 +10,7 @@ tags:
   - fusion/engineering
   - fusion/subsystems
 created: 2026-08-25
-updated: 2026-08-26
+updated: 2026-12-13
 status: stable
 confidence: high
 related:
@@ -122,9 +122,10 @@ That last one is new and has never been done. A burning plasma is a **coupled no
 
 Fusion control has moved from hand-tuned PID loops toward learned controllers faster than almost any other physical-systems domain:
 
-- **Magnetic control by deep reinforcement learning** (DeepMind + EPFL, *Nature* 2022): a single RL agent commanded all 19 shaping coils on [[tcv|TCV]] directly, achieving plasma configurations that would have required bespoke controller design.
-- **Tearing-instability avoidance** (DeepMind + KFE + Princeton, *Nature* 2024): an RL controller on [[diii-d|DIII-D]] that steers the plasma *away* from tearing-unstable regions in real time — prevention rather than suppression.
-- **Disruption prediction**: Fusion Recurrent Neural Network predictors, cross-machine **transfer learning** (training on small tokamaks and transferring to large ones), and the **DisruptionBench** benchmark (*J. Fusion Energy*, 2025) which finally gave the field a common evaluation standard.
+- **Magnetic control by deep reinforcement learning** (DeepMind + EPFL, *Nature* 2022): a single RL agent commanded all 19 shaping coils on [[tcv|TCV]] directly, achieving plasma configurations that would have required bespoke controller design ([[degrave-2022-tcv-magnetic-control-deep-rl]]).
+- **Tearing-instability avoidance** (Princeton University + PPPL, *Nature* 2024): an RL controller on [[diii-d|DIII-D]] that steers the plasma *away* from tearing-unstable regions in real time — prevention rather than suppression ([[seo-2024-diii-d-tearing-avoidance-rl]]).
+- **Learned surrogates for ELM control** (PPPL, Princeton, KFE and others, *Nature Communications* 2024): a fast surrogate of a 3D-field physics code, running every millisecond, let KSTAR and DIII-D suppress ELMs while recovering confinement ([[kim-2024-ml-adaptive-rmp-elm-suppression]]).
+- **Disruption prediction**: Fusion Recurrent Neural Network predictors ([[kates-harbeck-2019-frnn-disruption-prediction]]), cross-machine **transfer learning** (training on small tokamaks and transferring to large ones), and the **DisruptionBench** benchmark (*J. Fusion Energy*, 2025) which finally gave the field a common evaluation standard.
 - **Physics-informed deep learning to predict NIF [[ignition]]** (*Science*, 2024).
 - **Latent-space surrogates for divertor detachment control** — replacing expensive edge simulations with fast learned models inside the control loop.
 

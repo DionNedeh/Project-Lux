@@ -11,7 +11,7 @@ tags:
   - fusion/computation
   - fusion/operations
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-12-13
 status: stable
 confidence: high
 related:
@@ -23,6 +23,10 @@ related:
   - "[[tokamak-agnostic-elm-crossref-metadata-2026]]"
   - "[[tcv-predict-first-rampdown-2025]]"
   - "[[hl3-data-driven-rl-control-2025]]"
+  - "[[kates-harbeck-2019-frnn-disruption-prediction]]"
+  - "[[degrave-2022-tcv-magnetic-control-deep-rl]]"
+  - "[[seo-2024-diii-d-tearing-avoidance-rl]]"
+  - "[[kim-2024-ml-adaptive-rmp-elm-suppression]]"
 ---
 # 40 — AI for Fusion: From Device-Specific Models to Transferable Control
 
@@ -32,7 +36,7 @@ related:
 
 ## 1. The change is not “AI arrives in fusion”
 
-Machine learning was already present in disruption prediction, equilibrium reconstruction, diagnostic interpretation, surrogate modelling and control before the 2025–26 results reviewed here. The meaningful change is narrower and more important: researchers are trying to escape the **one machine, one diagnostic, one task** pattern.
+Machine learning was already present in disruption prediction, equilibrium reconstruction, diagnostic interpretation, surrogate modelling and control before the 2025–26 results reviewed here. Four earlier results mark the path: cross-machine disruption prediction on JET and DIII-D ([[kates-harbeck-2019-frnn-disruption-prediction|Kates-Harbeck et al., 2019]]), simulation-trained magnetic control on TCV ([[degrave-2022-tcv-magnetic-control-deep-rl|Degrave et al., 2022]]), tearing-instability avoidance on DIII-D ([[seo-2024-diii-d-tearing-avoidance-rl|Seo et al., 2024]]) and surrogate-guided ELM suppression on KSTAR and DIII-D ([[kim-2024-ml-adaptive-rmp-elm-suppression|Kim et al., 2024]]). The meaningful change is narrower and more important: researchers are trying to escape the **one machine, one diagnostic, one task** pattern.
 
 Four recent demonstrations map that transition. [[fusionmae-crossref-metadata-2026|FusionMAE]] learns a reusable representation from 2,445 HL-3 discharges. [[tokamak-agnostic-elm-crossref-metadata-2026|Tokamak-agnostic ELM forecasting]] transfers a DIII-D-trained predictor to KSTAR without retraining its weights. [[tcv-predict-first-rampdown-2025|TCV predict-first control]] uses learned dynamics and reinforcement learning to design trajectories that were then executed on the machine. [[hl3-data-driven-rl-control-2025|HL-3 data-driven control]] trains in a learned simulator and runs a 1 kHz controller on an experiment.
 
