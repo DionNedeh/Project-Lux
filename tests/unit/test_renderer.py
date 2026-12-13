@@ -60,4 +60,23 @@ class RendererTests(unittest.TestCase):
         self.assertIsNone(soup.find('script'))
         self.assertFalse(any(a.get('href','').startswith('javascript:') for a in soup.find_all('a')))
 
+class ImportTests(unittest.TestCase):
+    def test_refused_import_changes_nothing(self):
+        import import_wiki
+        with TemporaryDirectory() as directory:
+            root=Path(directory)/'site';vault=Path(directory)/'vault'
+            for folder in import_wiki.FOLDERS:
+                (vault/'wiki'/folder).mkdir(parents=True)
+                (vault/'wiki'/folder/'note.md').write_text('---\ntitle: New\nupdated: 2026-12-01\n---\nNew text.\n',encoding='utf-8')
+            (root/'tools').mkdir(parents=True)
+            manifest=root/'tools/library-manifest.json';manifest.write_text('{}\n',encoding='utf-8')
+            existing=root/'research/concepts/note.md';existing.parent.mkdir(parents=True)
+            existing.write_text('original\n',encoding='utf-8')
+            stale=root/'research/concepts/removed-upstream.md';stale.write_text('stale\n',encoding='utf-8')
+            with patch.object(import_wiki,'ROOT',root),patch.object(sys,'argv',['import_wiki.py',str(vault)]):
+                with self.assertRaises(SystemExit):import_wiki.main()
+            self.assertEqual(existing.read_text(encoding='utf-8'),'original\n')
+            self.assertEqual(manifest.read_text(encoding='utf-8'),'{}\n')
+            self.assertFalse((root/'research/entities').exists())
+
 if __name__=='__main__':unittest.main()

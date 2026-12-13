@@ -19,7 +19,10 @@ def main():
     vault = Path(sys.argv[1]).resolve()
     manifest_path = ROOT / 'tools/library-manifest.json'
     prior = json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {}
+    # Read and check the whole snapshot before writing anything, so a refused
+    # import leaves research/ and the manifest exactly as they were.
     manifest = {}
+    staged = {}
     for folder in FOLDERS:
         paths = sorted((vault / 'wiki' / folder).glob('*.md'))
         if not paths:
@@ -30,9 +33,7 @@ def main():
             parts = text.split('---', 2)
             meta = yaml.safe_load(parts[1])
             rel = f'{folder}/{path.name}'
-            target = ROOT / 'research' / rel
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(raw)
+            staged[rel] = raw
             manifest[rel] = {
                 'source_path': f'wiki/{rel}',
                 'source_sha256': hashlib.sha256(raw).hexdigest(),
@@ -43,7 +44,11 @@ def main():
             }
     existing = {p.relative_to(ROOT/'research').as_posix() for p in (ROOT/'research').rglob('*.md')}
     if existing - manifest.keys():
-        raise SystemExit('Old research files need explicit review; nothing was deleted: '+str(existing-manifest.keys()))
+        raise SystemExit('Old research files need explicit review; nothing was changed: '+str(sorted(existing-manifest.keys())))
+    for rel, raw in staged.items():
+        target = ROOT / 'research' / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(raw)
     manifest_path.write_text(json.dumps(manifest,indent=2,sort_keys=True)+'\n',encoding='utf-8',newline='\n')
     print(f'Imported {len(manifest)} research notes. Raw captures and internal logs remain local.')
 

@@ -4,12 +4,12 @@
 
 [Visit Project Lux](https://dionnedeh.github.io/Project-Lux/) · [Research library](https://dionnedeh.github.io/Project-Lux/library/index.html) · [Evidence and method](https://dionnedeh.github.io/Project-Lux/method.html)
 
-Lux explores how AI might contribute to more effective energy systems, beginning with fusion. Its public site includes an introduction to learning, forecasting and experimental control, eight featured citation briefs, and a complete publication snapshot of 282 interconnected research notes:
+Lux explores how AI might contribute to more effective energy systems, beginning with fusion. Its public site includes an introduction to learning, forecasting and experimental control, eight featured citation briefs, and a complete publication snapshot of 286 interconnected research notes:
 
 | Collection | Notes |
 |---|---:|
 | Synthesis | 46 |
-| Source notes | 48 |
+| Source notes | 52 |
 | Concepts | 75 |
 | Entities | 106 |
 | Topic guides | 7 |
@@ -47,7 +47,7 @@ npm test
 
 On a system with an installed browser, `LUX_BROWSER_EXECUTABLE` can specify its executable for tests. CI installs Playwright's pinned Chromium revision instead.
 
-The build renders all 282 notes and the eight citation briefs, builds the complete text-search index, stamps local CSS/JS assets by content hash, emits canonical metadata, a sitemap and custom 404, and checks the entire site. It fails on unresolved links, broken anchors, duplicate IDs, missing metadata, source digest drift or heading jumps.
+The build renders all 286 notes and the eight citation briefs, builds the complete text-search index, stamps local CSS/JS assets by content hash, emits canonical metadata, a sitemap and custom 404, and checks the entire site. It fails on unresolved links, broken anchors, duplicate IDs, missing metadata, source digest drift or heading jumps.
 
 To preview the exact Pages layout:
 
