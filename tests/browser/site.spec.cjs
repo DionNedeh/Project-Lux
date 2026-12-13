@@ -176,8 +176,10 @@ test('The full-text index loads only when the reader searches',async({page})=>{
   await expect(page.locator('.catalogue-row')).toHaveCount(286);
   await page.waitForLoadState('networkidle');
   expect(requested).toEqual([]);
-  await page.locator('#catalogue-search').fill('"400 ms"');
+  // A discharge number that appears only in one note's full text, not in any row.
+  await page.locator('#catalogue-search').fill('193280');
   await expect(page.locator('.catalogue-row:visible')).toHaveCount(1);
+  await expect(page.locator('.catalogue-row:visible')).toHaveAttribute('href','seo-2024-diii-d-tearing-avoidance-rl.html');
   expect(requested.length).toBe(1);
 });
 
