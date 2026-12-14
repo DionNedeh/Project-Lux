@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/physics
 created: 2026-08-25
-updated: 2026-12-13
+updated: 2026-12-14
 status: stable
 confidence: high
 related:
@@ -293,8 +293,8 @@ Machine learning has moved from a peripheral tool to a load-bearing one:
 
 - **Magnetic control.** DeepMind and EPFL demonstrated deep reinforcement learning controlling the full plasma shape and position on the [[tcv|TCV]] tokamak (*Nature*, 2022) — the controller learned to command 19 coils directly, replacing hand-tuned control laws ([[degrave-2022-tcv-magnetic-control-deep-rl]]).
 - **Instability avoidance.** Princeton University and the Princeton Plasma Physics Laboratory demonstrated RL that *avoids* tearing instabilities on [[diii-d|DIII-D]] by steering the plasma away from unstable regions in real time (*Nature*, 2024; see [[seo-2024-diii-d-tearing-avoidance-rl]]). DeepMind was not involved in this work.
-- **Disruption prediction.** Fusion Recurrent Neural Network (FRNN) predictors, cross-machine transfer learning, and the DisruptionBench benchmark (2025) are converging on predictors deployable in real-time plasma control systems.
-- **Surrogate modelling.** Physics-informed deep learning is being used to predict NIF ignition (*Science*, 2024) and to replace expensive gyrokinetic runs inside design loops.
+- **Disruption prediction.** Fusion Recurrent Neural Network (FRNN) predictors, cross-machine transfer learning, and the DisruptionBench benchmark (2025; [[spangher-2025-disruptionbench]]) are converging on predictors deployable in real-time plasma control systems.
+- **Surrogate modelling.** Physics-informed deep learning is being used to predict NIF ignition (*Science*, 2025; DOI 10.1126/science.adm8201) and to replace expensive gyrokinetic runs inside design loops.
 - **Design optimisation.** Stellarator optimisation has been transformed: quasi-single-stage frameworks fold coil feasibility directly into plasma-boundary optimisation, and latent diffusion models are now generating candidate quasi-isodynamic configurations (arXiv:2608.16938, 2026).
 
 The DOE's June 2026 roadmap treats this as structural, not incidental — it makes an **"AI-Fusion Digital Convergence Platform"** one of only two Build-pillar key actions, alongside physical infrastructure.

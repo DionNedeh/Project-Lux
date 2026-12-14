@@ -14,12 +14,13 @@ tags:
 status: stable
 confidence: high
 related:
+  - "[[spangher-2025-disruptionbench]]"
   - "[[h-mode]]"
   - "[[greenwald-density-limit]]"
   - "[[best-tokamak]]"
   - "[[08-national-programs]]"
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-12-14
 ---
 The Experimental Advanced Superconducting Tokamak at [[asipp]], Hefei. **The world's long-pulse leader.**
 

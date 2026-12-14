@@ -9,10 +9,12 @@ tags:
   - fusion/synthesis
   - fusion/computation
 created: 2026-08-25
-updated: 2026-11-02
+updated: 2026-12-14
 status: stable
 confidence: high
 related:
+  - "[[citrin-2024-torax-differentiable-transport]]"
+  - "[[gopakumar-2024-fno-plasma-surrogates]]"
   - "[[09-engineering-challenges]]"
   - "[[17-diagnostics-control-disruption]]"
   - "[[20-fusion-beyond-electricity]]"
@@ -88,6 +90,8 @@ Individual physics codes are not enough; a plant design needs them to talk to ea
 This sounds bureaucratic and is, in practice, transformative. Before IMAS, coupling two codes meant writing a bespoke translator, and every pairing was a separate project. With a shared schema, codes become composable. IMAS has been progressively open-sourced and adopted well beyond ITER.
 
 Other integrated frameworks: **OMFIT** (a widely used workflow and analysis integration environment), **FACIT/JINTRAC/ETS** in Europe, and **TRANSP** at PPPL.
+
+A newer entrant is **TORAX** (Google DeepMind, open source), a core transport simulator written in JAX so that it is fast and can compute its own derivatives. Its preprint verifies it against RAPTOR on ITER-like L-mode cases, not against experiments, and lists missing physics such as radiation and MHD events ([[citrin-2024-torax-differentiable-transport]]). Learned surrogates for expensive codes are advancing in parallel: Fourier neural operators trained on JOREK runs report a speed-up of six orders of magnitude on simplified 2D cases ([[gopakumar-2024-fno-plasma-surrogates]]).
 
 DOE's Challenge Area F milestones include launching **"a centralized, standards-based data repository implementing FAIR principles"** and publishing **"a common VV/UQ framework enabling interoperable, traceable whole-plant modeling."** The **FEDER** FIRE Collaborative (Fusion Energy Data Ecosystem and Repository) is the vehicle.
 
@@ -200,7 +204,7 @@ Distinguishing the four genuinely different uses is worth doing, because they ar
 
 | Use | What it does | Status |
 |---|---|---|
-| **Surrogate modelling** | Learned approximations replacing expensive solvers inside design and control loops | **Working, widely deployed.** TGLF-like reduced models, latent-space detachment models, NIF [[ignition]] prediction (*Science*, 2024) |
+| **Surrogate modelling** | Learned approximations replacing expensive solvers inside design and control loops | **Working, widely deployed.** TGLF-like reduced models, latent-space detachment models, NIF [[ignition]] prediction (*Science*, 2025; DOI 10.1126/science.adm8201) |
 | **Real-time control** | RL agents commanding actuators directly | **Demonstrated on real machines.** [[tcv|TCV]] magnetic control (*Nature*, 2022); [[diii-d|DIII-D]] tearing avoidance (*Nature*, 2024) |
 | **Design optimisation** | Searching high-dimensional design spaces | **Working.** Stellarator optimisation; latent diffusion models generating quasi-isodynamic configurations (arXiv:2608.16938) |
 | **Data curation and interpretation** | Making decades of heterogeneous experimental data usable | **Underinvested.** DOE's FAIR repository and FEDER address exactly this |

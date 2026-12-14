@@ -15,6 +15,7 @@ tags:
 status: stable
 confidence: high
 related:
+  - "[[cfs-deepmind-sparc-partnership-2025]]"
   - "[[commonwealth-fusion-systems]]"
   - "[[arc]]"
   - "[[b4-scaling]]"
@@ -22,7 +23,7 @@ related:
   - "[[04-magnetic-confinement-devices]]"
   - "[[13-roadmap-to-2040]]"
 created: 2026-08-26
-updated: 2026-08-29
+updated: 2026-12-14
 ---
 **The most important machine in fusion right now.** A compact, high-field, D-T [[tokamak]] whose sole purpose is to be the first magnetically confined plasma to produce net fusion energy.
 
