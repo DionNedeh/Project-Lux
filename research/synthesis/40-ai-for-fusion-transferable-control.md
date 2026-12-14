@@ -11,10 +11,13 @@ tags:
   - fusion/computation
   - fusion/operations
 created: 2026-08-26
-updated: 2026-12-13
+updated: 2026-12-14
 status: stable
 confidence: high
 related:
+  - "[[spangher-2025-disruptionbench]]"
+  - "[[citrin-2024-torax-differentiable-transport]]"
+  - "[[cfs-deepmind-sparc-partnership-2025]]"
   - "[[01-fusion-physics-fundamentals]]"
   - "[[17-diagnostics-control-disruption]]"
   - "[[19-simulation-codes-nuclear-data]]"
@@ -36,7 +39,7 @@ related:
 
 ## 1. The change is not “AI arrives in fusion”
 
-Machine learning was already present in disruption prediction, equilibrium reconstruction, diagnostic interpretation, surrogate modelling and control before the 2025–26 results reviewed here. Four earlier results mark the path: cross-machine disruption prediction on JET and DIII-D ([[kates-harbeck-2019-frnn-disruption-prediction|Kates-Harbeck et al., 2019]]), simulation-trained magnetic control on TCV ([[degrave-2022-tcv-magnetic-control-deep-rl|Degrave et al., 2022]]), tearing-instability avoidance on DIII-D ([[seo-2024-diii-d-tearing-avoidance-rl|Seo et al., 2024]]) and surrogate-guided ELM suppression on KSTAR and DIII-D ([[kim-2024-ml-adaptive-rmp-elm-suppression|Kim et al., 2024]]). The meaningful change is narrower and more important: researchers are trying to escape the **one machine, one diagnostic, one task** pattern.
+Machine learning was already present in disruption prediction, equilibrium reconstruction, diagnostic interpretation, surrogate modelling and control before the 2025–26 results reviewed here. Four earlier results mark the path: cross-machine disruption prediction on JET and DIII-D ([[kates-harbeck-2019-frnn-disruption-prediction|Kates-Harbeck et al., 2019]]), simulation-trained magnetic control on TCV ([[degrave-2022-tcv-magnetic-control-deep-rl|Degrave et al., 2022]]), tearing-instability avoidance on DIII-D ([[seo-2024-diii-d-tearing-avoidance-rl|Seo et al., 2024]]) and surrogate-guided ELM suppression on KSTAR and DIII-D ([[kim-2024-ml-adaptive-rmp-elm-suppression|Kim et al., 2024]]). Two tools shape what comes next: a common benchmark for disruption predictors ([[spangher-2025-disruptionbench|DisruptionBench]], 2025) and a fast, differentiable transport simulator ([[citrin-2024-torax-differentiable-transport|TORAX]]), which Commonwealth Fusion Systems and Google DeepMind plan to use for SPARC ([[cfs-deepmind-sparc-partnership-2025|announced October 2025]]; no SPARC results yet). The meaningful change is narrower and more important: researchers are trying to escape the **one machine, one diagnostic, one task** pattern.
 
 Four recent demonstrations map that transition. [[fusionmae-crossref-metadata-2026|FusionMAE]] learns a reusable representation from 2,445 HL-3 discharges. [[tokamak-agnostic-elm-crossref-metadata-2026|Tokamak-agnostic ELM forecasting]] transfers a DIII-D-trained predictor to KSTAR without retraining its weights. [[tcv-predict-first-rampdown-2025|TCV predict-first control]] uses learned dynamics and reinforcement learning to design trajectories that were then executed on the machine. [[hl3-data-driven-rl-control-2025|HL-3 data-driven control]] trains in a learned simulator and runs a 1 kHz controller on an experiment.
 

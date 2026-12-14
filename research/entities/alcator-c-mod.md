@@ -14,12 +14,13 @@ tags:
 status: stable
 confidence: high
 related:
+  - "[[spangher-2025-disruptionbench]]"
   - "[[sparc]]"
   - "[[b4-scaling]]"
   - "[[commonwealth-fusion-systems]]"
   - "[[26-appendix-quantitative-data]]"
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-12-14
 ---
 MIT's high-field, compact tokamak — **the direct intellectual ancestor of [[sparc]]**.
 

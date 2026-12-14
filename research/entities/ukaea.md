@@ -11,6 +11,7 @@ tags:
 status: stable
 confidence: high
 related:
+  - "[[gopakumar-2024-fno-plasma-surrogates]]"
   - "[[jet]]"
   - "[[step]]"
   - "[[librti]]"
@@ -19,7 +20,7 @@ related:
   - "[[08-national-programs]]"
   - "[[uk-fusion-strategy-2026]]"
 created: 2026-08-26
-updated: 2026-11-02
+updated: 2026-12-14
 ---
 The UK's fusion agency, at Culham. Operator of [[jet]] for forty years and now of its decommissioning.
 
