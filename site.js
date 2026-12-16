@@ -137,3 +137,200 @@ if (search) {
   filters.forEach(button => button.addEventListener('click', () => { selectedFilter = button.dataset.filter; filterLibrary(); }));
   document.querySelector('#reset-search').addEventListener('click', () => { selectedFilter = 'all'; search.value = ''; filterLibrary(); search.focus(); });
 }
+{
+  const ladder = document.querySelector('#ladder');
+  if (ladder) {
+    const reading = ladder.querySelector('#ladder-reading');
+    const activity = ladder.querySelector('.ladder-activity');
+    const switcher = ladder.querySelector('.ladder-switch');
+    const placeButton = ladder.querySelector('#ladder-mode-place');
+    const readButton = ladder.querySelector('#ladder-mode-read');
+    const cardTitle = ladder.querySelector('#ladder-card-title');
+    const cardMeta = ladder.querySelector('#ladder-card-meta');
+    const cardReported = ladder.querySelector('#ladder-card-reported');
+    const cardLink = ladder.querySelector('#ladder-card-link');
+    const progress = ladder.querySelector('#ladder-progress');
+    const choices = ladder.querySelector('#ladder-choices');
+    const feedback = ladder.querySelector('#ladder-feedback');
+    const prev = ladder.querySelector('#ladder-prev');
+    const next = ladder.querySelector('#ladder-next');
+    const steps = ladder.querySelector('#ladder-steps');
+    const recapList = ladder.querySelector('#ladder-recap-list');
+    const recapNote = ladder.querySelector('#ladder-recap-note');
+    const text = element => element.textContent.trim();
+    const rungs = new Map([...reading.querySelectorAll('.ladder-rung-block')].map(block => {
+      const id = block.dataset.rung;
+      return [id, {
+        id,
+        name: text(block.querySelector('.ladder-rung-name')),
+        definition: text(block.querySelector('.ladder-def')),
+        contrast: text(block.querySelector('.ladder-contrast')),
+      }];
+    }));
+    const records = [...reading.querySelectorAll('.ladder-record')].map(record => ({
+      id: record.dataset.id,
+      rung: record.dataset.rung,
+      order: Number(record.dataset.order),
+      title: text(record.querySelector('.ladder-record-title')),
+      meta: text(record.querySelector('.ladder-meta')),
+      reported: text(record.querySelector('.ladder-reported')),
+      why: text(record.querySelector('.ladder-why')),
+      href: record.querySelector('a').getAttribute('href'),
+      link: text(record.querySelector('a')),
+    })).sort((a, b) => a.order - b.order);
+    const placed = new Map();
+    let index = 0;
+    let focusCard = false;
+    function showMode(place) {
+      placeButton.setAttribute('aria-pressed', String(place));
+      readButton.setAttribute('aria-pressed', String(!place));
+      activity.hidden = !place;
+      reading.hidden = place;
+    }
+    function addParagraph(parent, content, lead) {
+      const paragraph = document.createElement('p');
+      if (lead) {
+        const strong = document.createElement('strong');
+        strong.textContent = lead;
+        paragraph.append(strong);
+      } else {
+        paragraph.textContent = content;
+      }
+      parent.append(paragraph);
+    }
+    function paint() {
+      const record = records[index];
+      const choice = placed.get(record.id) || '';
+      progress.textContent = `Record ${index + 1} of ${records.length}`;
+      cardMeta.textContent = record.meta;
+      cardTitle.textContent = record.title;
+      cardReported.textContent = record.reported;
+      cardLink.href = record.href;
+      cardLink.textContent = record.link;
+      choices.setAttribute('aria-label', `Choose a rung for ${record.title}`);
+      choices.querySelectorAll('.ladder-choice').forEach(button => {
+        const id = button.dataset.rung;
+        const selected = id === choice;
+        button.setAttribute('aria-pressed', String(selected));
+        button.classList.toggle('is-library', Boolean(choice) && id === record.rung);
+        const mark = button.querySelector('.ladder-choice-mark');
+        if (!choice) mark.textContent = '';
+        else if (id === record.rung && selected) mark.textContent = "Your placement, and the library's";
+        else if (id === record.rung) mark.textContent = 'Library placement';
+        else if (selected) mark.textContent = 'Your placement';
+        else mark.textContent = '';
+      });
+      feedback.replaceChildren();
+      if (!choice) addParagraph(feedback, 'Choose the rung that matches what this record demonstrates. The definitions stay visible: this is a reading exercise, not a memory test.');
+      else if (choice === record.rung) {
+        addParagraph(feedback, '', 'This is the rung the library uses.');
+        addParagraph(feedback, record.why);
+      } else {
+        addParagraph(feedback, '', `The library places this on “${rungs.get(record.rung).name}”.`);
+        addParagraph(feedback, record.why);
+        addParagraph(feedback, rungs.get(choice).contrast);
+      }
+      prev.disabled = index === 0;
+      next.disabled = index === records.length - 1;
+      steps.querySelectorAll('.ladder-step').forEach((button, step) => {
+        if (step === index) button.setAttribute('aria-current', 'step');
+        else button.removeAttribute('aria-current');
+        button.classList.toggle('is-placed', placed.has(records[step].id));
+      });
+      recapList.replaceChildren(...records.filter(item => placed.has(item.id)).map(item => {
+        const row = document.createElement('li');
+        const title = document.createElement('span');
+        title.className = 'ladder-recap-title';
+        title.textContent = item.title;
+        const yours = document.createElement('span');
+        const library = document.createElement('span');
+        const chosen = placed.get(item.id);
+        if (chosen === item.rung) yours.textContent = `Same rung: ${rungs.get(item.rung).name}`;
+        else {
+          yours.textContent = `Your placement: ${rungs.get(chosen).name}`;
+          library.textContent = `Library: ${rungs.get(item.rung).name}`;
+        }
+        row.append(title, yours, library);
+        return row;
+      }));
+      if (placed.size === 0) recapNote.textContent = 'As you place each record, a comparison appears here. Differences are for reading. This is not a grade, a certification, or advice.';
+      else if (placed.size === records.length) recapNote.textContent = "You have placed all six. Where a row names two rungs, the library's wording is the one to carry forward. Nothing here certifies understanding, and nothing here is advice.";
+      else recapNote.textContent = `${placed.size} of ${records.length} placed. The comparison is a reading aid, not a grade.`;
+      if (focusCard) {
+        cardTitle.focus();
+        focusCard = false;
+      }
+    }
+    [...rungs.keys()].forEach((id, position) => {
+      const rung = rungs.get(id);
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'ladder-choice';
+      button.dataset.rung = id;
+      button.tabIndex = position === 0 ? 0 : -1;
+      button.setAttribute('aria-pressed', 'false');
+      const number = document.createElement('span');
+      number.className = 'ladder-choice-num';
+      number.textContent = id === 'none' ? '—' : String(Number(id)).padStart(2, '0');
+      const name = document.createElement('span');
+      name.className = 'ladder-choice-name';
+      name.textContent = rung.name;
+      const definition = document.createElement('span');
+      definition.className = 'ladder-choice-def';
+      definition.textContent = rung.definition;
+      const mark = document.createElement('span');
+      mark.className = 'ladder-choice-mark';
+      button.append(number, name, definition, mark);
+      button.addEventListener('click', () => {
+        placed.set(records[index].id, id);
+        paint();
+        feedback.scrollIntoView({block: 'nearest'});
+      });
+      choices.append(button);
+    });
+    records.forEach((record, step) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'ladder-step';
+      button.textContent = String(step + 1);
+      button.setAttribute('aria-label', `Record ${step + 1}: ${record.title}`);
+      button.addEventListener('click', () => {
+        index = step;
+        paint();
+      });
+      steps.append(button);
+    });
+    choices.addEventListener('keydown', event => {
+      const buttons = [...choices.querySelectorAll('.ladder-choice')];
+      const current = buttons.indexOf(document.activeElement);
+      if (current < 0) return;
+      let target = null;
+      if (event.key === 'ArrowDown' || event.key === 'ArrowRight') target = buttons[(current + 1) % buttons.length];
+      else if (event.key === 'ArrowUp' || event.key === 'ArrowLeft') target = buttons[(current - 1 + buttons.length) % buttons.length];
+      else if (event.key === 'Home') target = buttons[0];
+      else if (event.key === 'End') target = buttons[buttons.length - 1];
+      if (!target) return;
+      event.preventDefault();
+      buttons.forEach(button => { button.tabIndex = -1; });
+      target.tabIndex = 0;
+      target.focus();
+    });
+    prev.addEventListener('click', () => {
+      if (index === 0) return;
+      index -= 1;
+      focusCard = true;
+      paint();
+    });
+    next.addEventListener('click', () => {
+      if (index === records.length - 1) return;
+      index += 1;
+      focusCard = true;
+      paint();
+    });
+    placeButton.addEventListener('click', () => showMode(true));
+    readButton.addEventListener('click', () => showMode(false));
+    switcher.hidden = false;
+    showMode(true);
+    paint();
+  }
+}

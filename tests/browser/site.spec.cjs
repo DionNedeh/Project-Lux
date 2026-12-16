@@ -182,6 +182,10 @@ test('No-script reading remains complete',async({browser,baseURL})=>{
   await page.goto('');
   await expect(page.locator('.stage-panel:visible')).toHaveCount(3);
   await expect(page.locator('.library-section .library-row')).toHaveCount(8);
+  await expect(page.locator('#ladder-reading')).toBeVisible();
+  await expect(page.locator('.ladder-activity')).toBeHidden();
+  await expect(page.getByRole('heading', {name: 'FusionMAE on HL-3'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Not on the ladder'})).toBeVisible();
   await page.goto('library/index.html');
   await expect(page.locator('.catalogue-row:visible')).toHaveCount(290);
   await page.goto('library/yang-2026-st-e1-tritium-tmap8-surrogate-models.html');
@@ -201,6 +205,53 @@ test('The full-text index loads only when the reader searches',async({page})=>{
   await expect(page.locator('.catalogue-row:visible')).toHaveCount(1);
   await expect(page.locator('.catalogue-row:visible')).toHaveAttribute('href','seo-2024-diii-d-tearing-avoidance-rl.html');
   expect(requested.length).toBe(1);
+});
+
+test('Evidence ladder places library records, accepts keyboard rungs, and can be read instead',async({page})=>{
+  const errors=[];page.on('pageerror',error=>errors.push(error.message));
+  await page.goto('');
+  await page.locator('#ladder').scrollIntoViewIfNeeded();
+  await expect(page.locator('.ladder-activity')).toBeVisible();
+  await expect(page.locator('#ladder-reading')).toBeHidden();
+  const placements=await page.locator('.ladder-record').evaluateAll(rows=>rows.map(row=>[row.dataset.id,row.dataset.rung]));
+  expect(placements).toEqual([
+    ['fusionmae','1'],
+    ['elm','4'],
+    ['kim','7'],
+    ['degrave','7'],
+    ['torax','none'],
+    ['sparc-plan','none'],
+  ]);
+  await expect(page.locator('#ladder-card-title')).toHaveText('FusionMAE on HL-3');
+  await page.getByRole('button',{name:/Offline description/}).click();
+  await expect(page.locator('#ladder-feedback')).toContainText('This is the rung the library uses.');
+  await page.getByRole('button',{name:/Integrated plant control/}).click();
+  await expect(page.locator('#ladder-feedback')).toContainText('The library places this on “Offline description”.');
+  await expect(page.locator('#ladder-feedback')).toContainText('medium confidence');
+  await page.locator('#ladder-next').click();
+  await expect(page.locator('#ladder-card-title')).toHaveText('ELM forecasting, DIII-D to KSTAR');
+  const description=page.getByRole('button',{name:/Offline description/});
+  await description.focus();
+  await page.keyboard.press('ArrowDown');
+  await expect(page.getByRole('button',{name:/Offline prediction/})).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#ladder-feedback')).toContainText('The library places this on “Cross-machine transfer”.');
+  await page.getByRole('button',{name:'Read the placements'}).click();
+  await expect(page.locator('#ladder-reading')).toBeVisible();
+  await expect(page.locator('.ladder-activity')).toBeHidden();
+  await expect(page.getByRole('heading',{name:'TORAX, checked against another simulator'})).toBeVisible();
+  await expect(page.getByRole('link',{name:'Read the announcement note'})).toBeVisible();
+  await page.getByRole('button',{name:'Place the records'}).click();
+  await expect(page.locator('.ladder-activity')).toBeVisible();
+  await page.setViewportSize({width:390,height:800});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.setViewportSize({width:320,height:700});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  const choice=page.getByRole('button',{name:/Not on the ladder/});
+  await expect(choice).toBeVisible();
+  const box=await choice.boundingBox();
+  expect(box.height).toBeGreaterThanOrEqual(44);
+  expect(errors).toEqual([]);
 });
 
 test('No client request to third-party services on normal reading',async({page})=>{
