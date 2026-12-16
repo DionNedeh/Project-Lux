@@ -106,6 +106,10 @@ for(const width of [1440,768,390,320]){
     for(const sample of samples){
       await page.goto(sample);
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),sample).toBe(true);
+      if(sample===''){
+        await page.locator('[data-stage=control]').click();
+        expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'control stage').toBe(true);
+      }
     }
   });
 }
@@ -186,6 +190,9 @@ test('No-script reading remains complete',async({browser,baseURL})=>{
   await expect(page.locator('.ladder-activity')).toBeHidden();
   await expect(page.getByRole('heading', {name: 'FusionMAE on HL-3'})).toBeVisible();
   await expect(page.getByRole('heading', {name: 'Not on the ladder'})).toBeVisible();
+  await page.setViewportSize({width:320,height:700});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.setViewportSize({width:1440,height:1000});
   await page.goto('library/index.html');
   await expect(page.locator('.catalogue-row:visible')).toHaveCount(290);
   await page.goto('library/yang-2026-st-e1-tritium-tmap8-surrogate-models.html');
@@ -225,8 +232,16 @@ test('Evidence ladder places library records, accepts keyboard rungs, and can be
   await expect(page.locator('#ladder-card-title')).toHaveText('FusionMAE on HL-3');
   await page.getByRole('button',{name:/Offline description/}).click();
   await expect(page.locator('#ladder-feedback')).toContainText('This is the rung the library uses.');
-  await page.getByRole('button',{name:/Integrated plant control/}).click();
+  const plant=page.getByRole('button',{name:/Integrated plant control/});
+  await plant.click();
+  await expect(plant).toHaveAttribute('tabindex','0');
+  await expect(page.getByRole('button',{name:/Offline description/})).toHaveAttribute('tabindex','-1');
   await expect(page.locator('#ladder-feedback')).toContainText('The library places this on “Offline description”.');
+  const axeURL=new URL('__axe-ladder.js',page.url()).href;
+  await page.route(axeURL,route=>route.fulfill({contentType:'text/javascript',body:fs.readFileSync(axePath,'utf8')}));
+  await page.addScriptTag({url:axeURL});
+  const ladderAxe=await page.evaluate(async()=>axe.run(document.querySelector('#ladder'),{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
+  expect(ladderAxe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>n.target)}))).toEqual([]);
   await expect(page.locator('#ladder-feedback')).toContainText('medium confidence');
   await page.locator('#ladder-next').click();
   await expect(page.locator('#ladder-card-title')).toHaveText('ELM forecasting, DIII-D to KSTAR');

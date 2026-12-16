@@ -13,6 +13,7 @@
 @media print{.site-header,.site-footer .brand,.site-footer nav,.site-footer .draft-label,.site-footer .footer-tagline,.doc-nav,.backlinks,.topic-links,.doc-toc{display:none!important}.site-footer{border-top:0}.footer-inner{min-height:0;padding-block:8px}.footer-inner .site-notice{max-width:none;color:#000;font-size:11pt}.wrap{width:100%;max-width:none}.doc-head{background:none;padding:0 0 20px}.doc-body{padding-top:20px}.table-wrap{overflow:visible}.prose table{font-size:10pt}.prose p,.prose li{font-size:11pt;color:#000}.prose h2{break-after:avoid}.source-box{break-inside:avoid}}
 /* Keep small step labels legible on the selected tab background. */
 .stage-buttons button span{color:#843b22}
+@media(max-width:360px){.control-loop{gap:4px}.control-loop span{padding:10px 5px}}
 
 /* Only the grid flows: the torus projection, glow and reference marks stay fixed. */
 .plasma-scene{position:relative;isolation:isolate}
@@ -63,6 +64,8 @@
 .ladder-choice:hover{background:#f0e5d6}
 .ladder-choice.is-library:not([aria-pressed=true]){box-shadow:inset 3px 0 var(--gold)}
 .ladder-choice[aria-pressed=true],.ladder-choice[aria-pressed=true]:hover{background:#e9dcc9;box-shadow:inset 3px 0 var(--accent)}
+.ladder-choice[aria-pressed=true] .ladder-choice-def{color:#615548}
+.ladder-choice[aria-pressed=true] .ladder-choice-num,.ladder-choice[aria-pressed=true] .ladder-choice-mark{color:#843b22}
 .ladder-feedback{margin-top:12px;padding:14px 16px;background:var(--paper);border-left:2px solid var(--gold);font-size:.8rem;color:var(--muted)}
 .ladder-feedback p+p{margin-top:8px}
 .ladder-feedback strong{color:var(--ink);font-weight:650}
