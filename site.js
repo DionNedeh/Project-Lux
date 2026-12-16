@@ -261,6 +261,9 @@ if (search) {
         focusCard = false;
       }
     }
+    function moveChoiceTab(target) {
+      choices.querySelectorAll('.ladder-choice').forEach(button => { button.tabIndex = button === target ? 0 : -1; });
+    }
     [...rungs.keys()].forEach((id, position) => {
       const rung = rungs.get(id);
       const button = document.createElement('button');
@@ -283,6 +286,7 @@ if (search) {
       button.append(number, name, definition, mark);
       button.addEventListener('click', () => {
         placed.set(records[index].id, id);
+        moveChoiceTab(button);
         paint();
         feedback.scrollIntoView({block: 'nearest'});
       });
@@ -311,8 +315,7 @@ if (search) {
       else if (event.key === 'End') target = buttons[buttons.length - 1];
       if (!target) return;
       event.preventDefault();
-      buttons.forEach(button => { button.tabIndex = -1; });
-      target.tabIndex = 0;
+      moveChoiceTab(target);
       target.focus();
     });
     prev.addEventListener('click', () => {
@@ -332,5 +335,6 @@ if (search) {
     switcher.hidden = false;
     showMode(true);
     paint();
+    feedback.setAttribute('role', 'status');
   }
 }
