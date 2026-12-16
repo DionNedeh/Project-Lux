@@ -48,7 +48,7 @@
 
     <section class="explore section" id="explore" aria-labelledby="explore-title">
       <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">01 / Where intelligence meets energy</p><h2 id="explore-title">From a signal<br>to a better experiment.</h2></div><p>Explore three roles for machine learning in fusion research. These are different kinds of evidence, rather than automatic steps toward an autonomous power plant.</p></div>
+        <div class="section-heading"><div><p class="eyebrow">01 / Where intelligence meets energy</p><h2 id="explore-title">From a signal<br>to a better experiment.</h2></div><p>Explore three roles for machine learning in fusion research. These are different kinds of evidence, rather than automatic steps toward an autonomous power plant. Then <a href="#ladder">place six records on the ladder</a>.</p></div>
         <div class="explorer">
           <div class="stage-buttons" aria-label="Explore AI roles" hidden><button type="button" aria-pressed="true" aria-controls="stage-learn" data-stage="learn"><span>01</span> Learn <b aria-hidden="true">↗</b></button><button type="button" aria-pressed="false" aria-controls="stage-predict" data-stage="predict"><span>02</span> Predict <b aria-hidden="true">↗</b></button><button type="button" aria-pressed="false" aria-controls="stage-control" data-stage="control"><span>03</span> Control <b aria-hidden="true">↗</b></button></div>
           <div class="stage-panel" id="stage-learn">
@@ -64,7 +64,120 @@
             <div class="stage-copy"><span class="badge">Experimental control</span><h3>Test an action on the machine.</h3><p>TCV researchers designed ramp-down trajectories with a learned dynamics model and tested them experimentally. This is evidence for a specific control task, with a much narrower scope than whole-plant operation.</p><a href="library/L01.html">Read the TCV experiment <span aria-hidden="true">↗</span> <span class="citation">[L01]</span></a></div>
           </div>
         </div>
-        <p class="section-note">A useful research result can be a small, carefully bounded one. <a href="library/L06.html">Read our guide to the evidence ladder [L06]</a></p>
+        <p class="section-note">A useful research result can be a small, carefully bounded one. <a href="#ladder">Place six records on the ladder</a>, or <a href="library/L06.html">read the guide [L06]</a>.</p>
+      </div>
+    </section>
+
+    <section class="section wrap ladder-section" id="ladder" aria-labelledby="ladder-title">
+      <div class="section-heading"><div><p class="eyebrow">Read the result at its scale</p><h2 id="ladder-title">Six records.<br><em>Eight rungs.</em></h2></div><p>“AI controlled a plasma” can describe very different evidence. Place six records from this library on the ladder, or read the placements straight through.</p></div>
+      <p class="ladder-frame">An educational reading exercise. Not a score or a certification. Not professional, financial, investment, or engineering advice, and not a service, a safety case, a licence application, or a procedure for operating a machine.</p>
+      <div class="ladder-switch" role="group" aria-label="How to use the ladder" hidden><button type="button" id="ladder-mode-place" aria-pressed="false">Place the records</button><button type="button" id="ladder-mode-read" aria-pressed="true">Read the placements</button></div>
+      <div class="ladder-activity" hidden>
+        <div class="ladder-layout">
+          <article class="ladder-card" aria-labelledby="ladder-card-title">
+            <div class="ladder-steps" id="ladder-steps" role="group" aria-label="Records in this exercise"></div>
+            <p class="ladder-progress" id="ladder-progress"></p>
+            <p class="badge" id="ladder-card-meta"></p>
+            <p class="ladder-card-title" id="ladder-card-title" tabindex="-1"></p>
+            <p id="ladder-card-reported"></p>
+            <p class="ladder-prompt" id="ladder-prompt">Which rung fits what this record demonstrates?</p>
+            <p class="ladder-hint">Arrow keys move between rungs. Enter or Space places the record.</p>
+            <p class="ladder-card-link-row"><a id="ladder-card-link" href="library/L06.html">Read the library record</a></p>
+          </article>
+          <div class="ladder-side">
+            <div class="ladder-choices" id="ladder-choices" role="group" aria-label="Evidence-ladder rungs"></div>
+            <div class="ladder-feedback" id="ladder-feedback" role="status"></div>
+            <div class="ladder-nav"><button type="button" id="ladder-prev">Previous record</button><button type="button" id="ladder-next">Next record</button></div>
+          </div>
+        </div>
+        <div class="ladder-recap" id="ladder-recap"><p id="ladder-recap-note"></p><ul class="ladder-recap-list" id="ladder-recap-list"></ul></div>
+      </div>
+      <div class="ladder-reading" id="ladder-reading">
+        <ol class="ladder-placed">
+          <li class="ladder-rung-block" data-rung="1">
+            <div><h3><span class="ladder-num">01</span> <span class="ladder-rung-name">Offline description</span></h3><p class="ladder-def">Reconstruct a state, classify an event, or fit archived data.</p><p class="ladder-contrast" hidden>Offline description is for reconstructing a state, classifying an event, or fitting archived data. It is not a forecast of a later event, and it is not a command sent to a machine.</p></div>
+            <ul class="ladder-records">
+              <li class="ladder-record" data-order="1" data-id="fusionmae" data-rung="1">
+                <h4 class="ladder-record-title">FusionMAE on HL-3</h4>
+                <p class="ladder-meta">2026 · brief L04</p>
+                <p class="ladder-reported">The work is titled as pretraining for fusion diagnostics and control. What the brief reports is masked reconstruction of diagnostic signals, evaluated offline on recorded HL-3 data, including missing-signal recovery and state-related tasks.</p>
+                <p class="ladder-why">The synthesis calls FusionMAE principally offline representation learning: reconstructing or fitting recorded diagnostics. That is the first rung. A title that mentions control does not move the result onto a control rung. The brief says this offline work does not establish safe closed-loop control or transfer to another tokamak, and it assigns medium confidence to the detailed findings.</p>
+                <p><a href="library/L04.html">Read the FusionMAE brief</a></p>
+              </li>
+            </ul>
+          </li>
+          <li class="ladder-rung-block" data-rung="2">
+            <div><h3><span class="ladder-num">02</span> <span class="ladder-rung-name">Offline prediction</span></h3><p class="ladder-def">Forecast an event on held-out discharges from the same machine.</p><p class="ladder-contrast" hidden>Offline prediction is a forecast checked on held-out discharges from the same machine. It does not, by itself, show that the forecast survived a move to another device, or that a command was sent.</p></div>
+            <p class="ladder-empty">None of these six records sits here.</p>
+          </li>
+          <li class="ladder-rung-block" data-rung="3">
+            <div><h3><span class="ladder-num">03</span> <span class="ladder-rung-name">Cross-campaign prediction</span></h3><p class="ladder-def">Stay accurate after hardware, calibration, or regime changes on the same machine.</p><p class="ladder-contrast" hidden>Cross-campaign prediction asks whether a result still holds after hardware, calibration, or regime changes on the same machine. A change of campaign is not a change of device, and it is not live control.</p></div>
+            <p class="ladder-empty">None of these six records sits here.</p>
+          </li>
+          <li class="ladder-rung-block" data-rung="4">
+            <div><h3><span class="ladder-num">04</span> <span class="ladder-rung-name">Cross-machine transfer</span></h3><p class="ladder-def">Keep useful performance on another device.</p><p class="ladder-contrast" hidden>Cross-machine transfer asks whether useful performance holds on another device. The synthesis uses this rung for forecasting that survives the move. It does not mean the model issued commands, and one pair of machines is not every machine.</p></div>
+            <ul class="ladder-records">
+              <li class="ladder-record" data-order="2" data-id="elm" data-rung="4">
+                <h4 class="ladder-record-title">ELM forecasting, DIII-D to KSTAR</h4>
+                <p class="ladder-meta">2026 · brief L03</p>
+                <p class="ladder-reported">The brief describes a neural forecaster trained on DIII-D and applied to KSTAR without retraining its weights, after physics-consistent preprocessing. The task is forecasting the onset of Type-I edge-localized modes.</p>
+                <p class="ladder-why">The synthesis places this on cross-machine transfer: useful forecasting on a second device, for one source–target pair. It remains a forecast. The brief says forecasting is not closed-loop suppression, and that one pair is not universal portability. Detailed findings keep the source note’s medium-confidence label, and the local capture is metadata rather than the full article.</p>
+                <p><a href="library/L03.html">Read the transfer brief</a></p>
+              </li>
+            </ul>
+          </li>
+          <li class="ladder-rung-block" data-rung="5">
+            <div><h3><span class="ladder-num">05</span> <span class="ladder-rung-name">Simulator-trained policy</span></h3><p class="ladder-def">Choose actions inside a physics-based or learned environment.</p><p class="ladder-contrast" hidden>A simulator-trained policy chooses actions inside a physics-based or learned environment. That is a way to develop a controller. It is not, by itself, a demonstration that those actions ran on a physical device.</p></div>
+            <p class="ladder-empty">None of these six records sits here.</p>
+          </li>
+          <li class="ladder-rung-block" data-rung="6">
+            <div><h3><span class="ladder-num">06</span> <span class="ladder-rung-name">Live advisory</span></h3><p class="ladder-def">Recommend actions while operators keep the authority to act.</p><p class="ladder-contrast" hidden>Live advisory would mean the model recommended actions while operators kept the authority to carry them out. Recommending is not the same as sending the command.</p></div>
+            <p class="ladder-empty">None of these six records sits here.</p>
+          </li>
+          <li class="ladder-rung-block" data-rung="7">
+            <div><h3><span class="ladder-num">07</span> <span class="ladder-rung-name">Bounded live control</span></h3><p class="ladder-def">Send commands on a device, inside a defined envelope, with protection kept separate.</p><p class="ladder-contrast" hidden>Bounded live control means commands were issued on a physical device, inside a defined task and envelope, with protection kept separate. It is a real experiment of limited scope. It is not coordination of a whole plant.</p></div>
+            <ul class="ladder-records">
+              <li class="ladder-record" data-order="3" data-id="kim" data-rung="7">
+                <h4 class="ladder-record-title">ELM suppression on KSTAR and DIII-D</h4>
+                <p class="ladder-meta">2024 · two machines</p>
+                <p class="ladder-reported">The note describes an adaptive controller for resonant magnetic perturbations. A machine-learning surrogate, trained on results from a physics code, runs inside that controller on KSTAR and on DIII-D. The reported outcome is suppression of edge-localized modes in those experiments, along with a rise in a normalised performance figure the authors define.</p>
+                <p class="ladder-why">The note calls this bounded live control with a learned surrogate in the loop, on two machines. Suppression on the device is a different rung from forecasting an instability. The note also says the result does not speak directly to plant-level energy balance.</p>
+                <p><a href="library/kim-2024-ml-adaptive-rmp-elm-suppression.html">Read the ELM-suppression note</a></p>
+              </li>
+              <li class="ladder-record" data-order="4" data-id="degrave" data-rung="7">
+                <h4 class="ladder-record-title">Magnetic shape control on TCV</h4>
+                <p class="ladder-meta">2022 · DeepMind and the Swiss Plasma Center</p>
+                <p class="ladder-reported">The note describes one neural-network policy, trained entirely in a simulator, then run on the TCV tokamak with its weights left unchanged. It controlled plasma current, position, and shape through the machine’s 19 control coils, including negative triangularity and a snowflake divertor.</p>
+                <p class="ladder-why">The note places this on bounded live control because the policy was executed on TCV. Training inside a simulator explains how the controller was obtained; it is not the rung of the reported experiment. The note says this does not show reactor-length pulses, burning-plasma control, or any change in fusion gain. The authors recommend a separate machine-protection layer and do not claim the result for other kinds of device.</p>
+                <p><a href="library/degrave-2022-tcv-magnetic-control-deep-rl.html">Read the TCV magnetic-control note</a></p>
+              </li>
+            </ul>
+          </li>
+          <li class="ladder-rung-block" data-rung="8">
+            <div><h3><span class="ladder-num">08</span> <span class="ladder-rung-name">Integrated plant control</span></h3><p class="ladder-def">Coordinate plasma, magnets, fuel, heat removal, and protection over a reactor-relevant mission.</p><p class="ladder-note">The synthesis says no source it places on this ladder reaches integrated plant control, and that these control results do not change a reported fusion gain.</p><p class="ladder-contrast" hidden>Integrated plant control would coordinate the plasma with magnets, the fuel cycle, heat removal, and protection over a reactor-relevant mission. The synthesis says no source it places on this ladder reaches that rung.</p></div>
+            <p class="ladder-empty">None of these six records sits here.</p>
+          </li>
+          <li class="ladder-rung-block" data-rung="none">
+            <div><h3><span class="ladder-num">—</span> <span class="ladder-rung-name">Not on the ladder</span></h3><p class="ladder-def">A code check, a design study, or an announcement, without one of the eight demonstrated behaviors.</p><p class="ladder-contrast" hidden>This choice means the record does not demonstrate one of the eight behaviors. A code checked only against another code, or an announcement of plans, stays off the ladder until a result of the kind a rung names is actually reported.</p></div>
+            <ul class="ladder-records">
+              <li class="ladder-record" data-order="5" data-id="torax" data-rung="none">
+                <h4 class="ladder-record-title">TORAX, checked against another simulator</h4>
+                <p class="ladder-meta">2024 preprint · code comparison</p>
+                <p class="ladder-reported">The note describes an open-source simulator for how heat, particles, and current move in a tokamak core. The checks it reports are against another simulator, RAPTOR, on ITER-like cases, not against measured plasmas.</p>
+                <p class="ladder-why">The note calls this a code-verification paper: TORAX is compared with another simulator, not with measured plasmas. Agreement between codes is not offline description of an experiment, and it is not a control policy run on a machine. The record stays off the ladder of demonstrated behavior.</p>
+                <p><a href="library/citrin-2024-torax-differentiable-transport.html">Read the TORAX note</a></p>
+              </li>
+              <li class="ladder-record" data-order="6" data-id="sparc-plan" data-rung="none">
+                <h4 class="ladder-record-title">CFS and DeepMind on SPARC</h4>
+                <p class="ladder-meta">16 October 2025 · announcement</p>
+                <p class="ladder-reported">Google DeepMind and Commonwealth Fusion Systems announced a partnership to apply AI to running SPARC, the tokamak CFS is building. The note says the posts describe plans, including use of TORAX, and report no results on SPARC.</p>
+                <p class="ladder-why">The note says to treat the posts as a statement of intent until results are published. Plans for control on SPARC do not occupy bounded live control or integrated plant control. The note also records that Google is an investor in Commonwealth Fusion Systems, which is context for reading either company’s description of the work.</p>
+                <p><a href="library/cfs-deepmind-sparc-partnership-2025.html">Read the announcement note</a></p>
+              </li>
+            </ul>
+          </li>
+        </ol>
+        <p class="section-note">The rungs are the ladder in <a href="library/40-ai-for-fusion-transferable-control.html">the synthesis</a> and in <a href="library/L06.html">brief L06</a>. Placements follow those notes. Where a note assigns medium confidence, that limit still applies.</p>
       </div>
     </section>
 
