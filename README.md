@@ -16,6 +16,8 @@ Lux explores how AI might contribute to more effective energy systems, beginning
 
 Research records are individually dated. Publication is not a new scientific validation of the corpus. Source-access limitations, unresolved conflicts, simulations, preprints, and company projections retain their original context. Lux does not claim an operating plant or measured energy savings.
 
+The public site is an educational research library. It is not professional, financial, investment, or engineering advice, and it is not a service. A short notice appears on every page and is explained on the method page.
+
 ## Repository structure
 
 - `templates/home.html` — the approved homepage layout, before generation.

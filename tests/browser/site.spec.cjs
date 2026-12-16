@@ -18,6 +18,26 @@ test('All rendered research notes are reachable under the Pages base path', asyn
   }
 });
 
+test('Educational notice is readable on each kind of page and opens the notices',async({page})=>{
+  const samples=['','library/index.html','library/34-investment-mechanics.html','library/33-safety-environment-decommissioning.html','library/L01.html','method.html','updates.html'];
+  for(const sample of samples){
+    await page.goto(sample);
+    const notice=page.locator('.site-notice');
+    await expect(notice).toBeVisible();
+    await expect(notice).toContainText('educational research library');
+    await expect(notice).toContainText('Not professional, financial, investment, or engineering advice');
+    await expect(notice).toContainText('not a service');
+  }
+  await page.goto('missing/page/');
+  await expect(page.locator('.site-notice')).toBeVisible();
+  await page.goto('');
+  await page.locator('#purpose .snapshot-note').getByRole('link',{name:'Read the notices'}).click();
+  await expect(page).toHaveURL(/method\.html#notices$/);
+  await expect(page.locator('#notices')).toBeVisible();
+  await expect(page.locator('#notices')).toContainText('They are not legal advice');
+  await expect(page.locator('#notices')).toContainText('not a safety case');
+});
+
 test('Homepage roles, featured search and filters work',async({page})=>{
   const errors=[];page.on('pageerror',error=>errors.push(error.message));
   await page.goto('');

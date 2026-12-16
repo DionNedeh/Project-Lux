@@ -53,6 +53,19 @@ class RendererTests(unittest.TestCase):
         self.assertIn('Keep this detail.',soup.get_text())
         self.assertEqual(soup.select_one('.callout-label').text,'Warning')
 
+    def test_footer_carries_the_educational_notice_and_a_named_link(self):
+        for prefix in ('', '../'):
+            soup=BeautifulSoup(b.footer(prefix),'html.parser')
+            notice=soup.select_one('.site-notice')
+            self.assertIsNotNone(notice)
+            text=notice.get_text(' ',strip=True)
+            self.assertIn('educational research library', text)
+            self.assertIn('Not professional, financial, investment, or engineering advice', text)
+            self.assertIn('not a service', text)
+            link=notice.find('a')
+            self.assertEqual(link.get_text(strip=True),'Read the notices')
+            self.assertEqual(link['href'], f'{prefix}method.html#notices')
+
     def test_raw_html_and_script_links_are_not_executable(self):
         doc={'body':'<script>alert(1)</script>\n\n[bad](javascript:alert(1))'}
         b.render_doc(doc,self.docs)
