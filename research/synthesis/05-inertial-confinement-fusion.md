@@ -10,13 +10,15 @@ tags:
   - fusion/icf
   - fusion/machines
 created: 2026-08-25
-updated: 2026-08-26
+updated: 2026-12-22
 status: stable
 confidence: high
 related:
   - "[[06-iter-program]]"
   - "[[07-private-fusion-industry]]"
   - "[[13-roadmap-to-2040]]"
+  - "[[spears-2025-nif-ignition-prediction]]"
+  - "[[gopalaswamy-2019-omega-statistical-yield-model]]"
 ---
 # 05 — [[inertial-confinement|Inertial Confinement]] Fusion
 
@@ -116,6 +118,8 @@ Target gain of 4.13 means the capsule released four times the energy the laser d
 
 This is not a criticism. NIF was designed in the 1990s as a **stockpile stewardship facility** — its mission is to validate weapons physics without nuclear testing — and laser efficiency was irrelevant to that mission. Nobody at Livermore has ever claimed otherwise. But the distinction is routinely lost in reporting, and it is the single most important caveat in the entire field.
 
+**The December 2022 shot was forecast.** A week beforehand, a Livermore model that combined more than 150,000 simulations, a neural-network emulator and data from earlier shots gave the N221204 design a 74% chance of exceeding the ignition threshold, against 0.5% for the August 2021 design. The measured 3.15 MJ fell inside the forecast's 50% interval of 2 to 7.2 MJ ([[spears-2025-nif-ignition-prediction]]). An earlier Livermore article put the same pre-shot odds at about 50%; the source note keeps both figures.
+
 **An additional 2026 result worth noting:** LLNL published work in *Nature* and *Nature Physics* resolving a 20% discrepancy in the melting behaviour of diamond at extreme pressure (finding that solid diamond floats in liquid metallic carbon). The associated simulations suggest **fusion gain could triple** if other degradation mechanisms are brought under control — implying headroom of perhaps 25–30 MJ on the existing facility.
 
 ---
@@ -132,7 +136,7 @@ This is not a criticism. NIF was designed in the 1990s as a **stockpile stewards
 **Pro:** several times better energy coupling to the capsule — the only route with plausible power-plant economics.
 **Con:** demands extreme beam-to-beam power balance and pointing accuracy; highly exposed to laser-plasma instabilities.
 
-OMEGA (60 beams, 30 kJ) is far smaller than NIF but has produced the best *hydrodynamic scaling* results in direct drive, and its data — scaled to NIF energies — suggests direct drive could reach ignition-relevant conditions. The Rochester LLE is one of the three DOE IFE-STAR hubs.
+OMEGA (60 beams, 30 kJ) is far smaller than NIF but has produced the best *hydrodynamic scaling* results in direct drive, and its data — scaled to NIF energies — suggests direct drive could reach ignition-relevant conditions. One documented case: in a 2019 campaign, a statistical model fitted to earlier shots guided target design and tripled OMEGA's yield record. The authors' extrapolation of those implosions to 1.9 MJ of symmetric illumination is about 500 kJ, which they call an upper bound; that would be a target gain near 0.26, short of ignition ([[gopalaswamy-2019-omega-statistical-yield-model]]). The Rochester LLE is one of the three DOE IFE-STAR hubs.
 
 ### [[fast-ignition|Fast ignition]]
 **Pursued by:** [[focused-energy|Focused Energy]], [[marvel-fusion|Marvel Fusion]].

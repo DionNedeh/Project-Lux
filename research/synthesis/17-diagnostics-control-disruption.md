@@ -10,7 +10,7 @@ tags:
   - fusion/engineering
   - fusion/subsystems
 created: 2026-08-25
-updated: 2026-12-14
+updated: 2026-12-22
 status: stable
 confidence: high
 related:
@@ -21,6 +21,9 @@ related:
   - "[[tokamak-agnostic-elm-crossref-metadata-2026]]"
   - "[[tcv-predict-first-rampdown-2025]]"
   - "[[hl3-data-driven-rl-control-2025]]"
+  - "[[zheng-2023-jtext-east-disruption-transfer-learning]]"
+  - "[[spears-2025-nif-ignition-prediction]]"
+  - "[[gupta-2025-kstar-detachment-control-surrogate]]"
 
 ---
 # 17 — Diagnostics, Control and [[disruption|Disruption]] Mitigation
@@ -125,9 +128,9 @@ Fusion control has moved from hand-tuned PID loops toward learned controllers fa
 - **Magnetic control by deep reinforcement learning** (DeepMind + EPFL, *Nature* 2022): a single RL agent commanded all 19 shaping coils on [[tcv|TCV]] directly, achieving plasma configurations that would have required bespoke controller design ([[degrave-2022-tcv-magnetic-control-deep-rl]]).
 - **Tearing-instability avoidance** (Princeton University + PPPL, *Nature* 2024): an RL controller on [[diii-d|DIII-D]] that steers the plasma *away* from tearing-unstable regions in real time — prevention rather than suppression ([[seo-2024-diii-d-tearing-avoidance-rl]]).
 - **Learned surrogates for ELM control** (PPPL, Princeton, KFE and others, *Nature Communications* 2024): a fast surrogate of a 3D-field physics code, running every millisecond, let KSTAR and DIII-D suppress ELMs while recovering confinement ([[kim-2024-ml-adaptive-rmp-elm-suppression]]).
-- **Disruption prediction**: Fusion Recurrent Neural Network predictors ([[kates-harbeck-2019-frnn-disruption-prediction]]), cross-machine **transfer learning** (training on small tokamaks and transferring to large ones), and the **DisruptionBench** benchmark (*J. Fusion Energy*, 2025; [[spangher-2025-disruptionbench]]) which finally gave the field a common evaluation standard. Its own results are offline and fully evaluated only with Alcator C-Mod as the target machine.
-- **Physics-informed deep learning to predict NIF [[ignition]]** (*Science*, 2025; DOI 10.1126/science.adm8201).
-- **Latent-space surrogates for divertor detachment control** — replacing expensive edge simulations with fast learned models inside the control loop.
+- **Disruption prediction**: Fusion Recurrent Neural Network predictors ([[kates-harbeck-2019-frnn-disruption-prediction]]), cross-machine **transfer learning**, and the **DisruptionBench** benchmark (*J. Fusion Energy*, 2025; [[spangher-2025-disruptionbench]]) which finally gave the field a common evaluation standard. Its own results are offline and fully evaluated only with Alcator C-Mod as the target machine. The clearest transfer result held here (*Communications Physics*, 2023; [[zheng-2023-jtext-east-disruption-transfer-learning]]) moved a predictor from the small J-TEXT tokamak to [[east|EAST]] using 20 EAST discharges. On stored EAST data it came within three points of a model trained on nearly 1,900 EAST discharges in the share of disruptions caught, but raised false alarms on about four in ten non-disruptive discharges. It was not run in a live control system.
+- **Physics-informed deep learning to predict NIF [[ignition]]** (LLNL, *Science*, 2025; DOI 10.1126/science.adm8201; [[spears-2025-nif-ignition-prediction]]): a week before the December 2022 shot, a forecast combining simulations, a neural-network emulator and earlier shot data gave a 74% chance of exceeding the ignition threshold. This is forecasting between shots, not control during one.
+- **Latent-space surrogates for divertor detachment control** — replacing expensive edge simulations with fast learned models inside the control loop. This is at its first experimental test, not in routine use. In a [[kstar|KSTAR]] experiment reported in 2025, a surrogate trained on about 70,000 edge simulations ran in real time and drove the gas valve for one discharge, but did not hold its target; a conventional probe-based controller in the same campaign did (arXiv preprint; [[gupta-2025-kstar-detachment-control-surrogate]]).
 
 DOE's June 2026 roadmap institutionalises this: the **AI-Fusion Digital Convergence Platform** is one of only two Build-pillar key actions, and Challenge Area C's mid-term milestones include "deploy digital twins for scenario modeling and predictive control."
 

@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/reference
 created: 2026-08-25
-updated: 2026-12-14
+updated: 2026-12-22
 status: stable
 confidence: high
 related:
@@ -60,7 +60,8 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 - LLNL *Science & Technology Review*, [The Future of Ignition](https://str.llnl.gov/str-julyaugust-2025/future-ignition)
 - DOE, [National Laboratory Makes History by Achieving Fusion Ignition](https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition) (December 2022)
 - ANS Nuclear Newswire, [NIF experiment achieves record-breaking yield](https://www.ans.org/news/article-3169/national-ignition-facility-experiment-achieves-recordbreaking-yield/)
-- *Science*, [Predicting fusion ignition at the National Ignition Facility with physics-informed deep learning](https://www.science.org/doi/10.1126/science.adm8201)
+- Spears, B.K. et al., *Predicting fusion ignition at the National Ignition Facility with physics-informed deep learning*, **Science 389 (6761), 2025** — [Science](https://www.science.org/doi/10.1126/science.adm8201) · [OSTI record](https://www.osti.gov/biblio/2589559)
+- Gopalaswamy, V. et al., *Tripled yield in direct-drive laser fusion through statistical modelling*, **Nature 565 (7741), 2019** — DOI 10.1038/s41586-019-0877-0 · [OSTI accepted manuscript](https://www.osti.gov/biblio/1493448)
 - DOE, [$42 Million for Inertial Fusion Energy Hubs](https://www.energy.gov/articles/doe-announces-42-million-inertial-fusion-energy-hubs) (IFE-STAR)
 - [IFE-STAR research initiatives](https://ifestar.org/hubs/research-initiatives)
 - University of Rochester LLE, [Inertial Fusion Energy](https://www.lle.rochester.edu/inertial-fusion-energy/)
@@ -167,7 +168,7 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 - **[LOCAL]** *First demonstration of [[super-x-divertor|Super-X divertor]] exhaust control for transient heat load management in compact fusion reactors*, arXiv:2407.07784 — `papers/MAST-U-SuperX-divertor-exhaust-control.pdf`
 - *Demonstration of Super-X divertor exhaust control*, **Nature Energy (2025)** — [Nature](https://www.nature.com/articles/s41560-025-01824-7)
 - *The role of plasma-atom and molecule interactions on power & particle balance during [[detachment]] on the MAST Upgrade Super-X divertor*, arXiv:2304.09109
-- *Detachment control in [[kstar|KSTAR]] with Tungsten divertor*, arXiv:2505.07978
+- Gupta, A. et al., *Detachment control in [[kstar|KSTAR]] with Tungsten divertor*, **arXiv:2505.07978** (2025, preprint) — [arXiv](https://arxiv.org/abs/2505.07978)
 - *The Challenges of Plasma Material Interactions in Nuclear Fusion* — [OSTI](https://www.osti.gov/servlets/purl/1394140)
 
 ### Magnets and supply chain
@@ -185,7 +186,7 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 - Citrin, J. et al., *TORAX: A Fast and Differentiable Tokamak Transport Simulator in JAX*, **arXiv:2406.06718** (2024) — [arXiv](https://arxiv.org/abs/2406.06718)
 - Gopakumar, V. et al., *Plasma Surrogate Modelling using Fourier Neural Operators*, **Nuclear Fusion** — DOI 10.1088/1741-4326/ad313a · [arXiv:2311.05967](https://arxiv.org/abs/2311.05967)
 - Kim, S.K. et al., *Highest fusion performance without harmful edge energy bursts in tokamak*, **Nature Communications 15, 3990 (2024)** — [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11088687/) · [arXiv:2405.05452](https://arxiv.org/abs/2405.05452)
-- *[[disruption|Disruption]] prediction for future tokamaks using parameter-based transfer learning*, **Commun. Phys. (2023)** — [Nature](https://www.nature.com/articles/s42005-023-01296-9)
+- Zheng, W. et al., *[[disruption|Disruption]] prediction for future tokamaks using parameter-based transfer learning*, **Communications Physics 6, 181 (2023)** — [Nature](https://www.nature.com/articles/s42005-023-01296-9) · DOI 10.1038/s42005-023-01296-9
 - *DisruptionBench and Complimentary New Models*, **J. Fusion Energy (2025)** — [Springer](https://link.springer.com/article/10.1007/s10894-025-00495-2)
 - *Implementation of AI/deep learning disruption predictor into a plasma control system*, Contrib. Plasma Phys. (2023) — [Wiley](https://onlinelibrary.wiley.com/doi/full/10.1002/ctpp.202200095)
 - Argonne ALCF, [AI/Deep Learning Prediction & Real-Time Control for Fusion Energy Systems](https://www.alcf.anl.gov/science/projects/aideep-learning-prediction-real-time-control-fusion-energy-systems)
@@ -292,7 +293,7 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 - *Runaway electron generation in disruptions mitigated by deuterium and noble gas injection in SPARC*, arXiv:2502.19891
 - *Effect of Two-Stage Shattered Pellet Injection on Tokamak Disruptions*, arXiv:2201.10279
 - *Reduced kinetic modelling of shattered pellet injection in ASDEX Upgrade*, J. Plasma Phys. — [Cambridge Core](https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/reduced-kinetic-modelling-of-shattered-pellet-injection-in-asdex-upgrade/6CAE9C8A9A2676D38D1F6230029E254E)
-- *Latent Space Mapping: Revolutionizing Predictive Models for Divertor Plasma Detachment Control*, arXiv:2502.19654
+- Zhu, B. et al., *Latent Space Mapping: Revolutionizing Predictive Models for Divertor Plasma Detachment Control*, arXiv:2502.19654 (2025, preprint)
 
 ## Magnets and cryogenics
 

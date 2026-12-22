@@ -14,8 +14,10 @@ related:
   - "[[burn-control]]"
   - "[[iter]]"
   - "[[09-engineering-challenges]]"
+  - "[[kstar]]"
+  - "[[gupta-2025-kstar-detachment-control-surrogate]]"
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-12-22
 ---
 The only known method for making a reactor [[divertor]] survivable.
 
@@ -29,4 +31,4 @@ Whether a detached divertor is compatible with a high-performance [[burning-plas
 
 The same tension recurs elsewhere: [[pedestal|Super H-mode]] may not be compatible with reactor densities and detachment; impurity seeding that protects the divertor also dilutes and cools the core; and [[burn-control]] must be maintained through all of it.
 
-Latent-space surrogate models are now being used to put fast approximations of expensive edge simulations inside real-time detachment control loops.
+A latent-space surrogate of an edge simulation code has had a first test inside a real-time detachment control loop, on [[kstar|KSTAR]]. It ran fast enough and drove the gas valve, but did not hold its target; a probe-based controller in the same campaign did ([[gupta-2025-kstar-detachment-control-surrogate]], a 2025 preprint). This is an early experiment, not established practice.

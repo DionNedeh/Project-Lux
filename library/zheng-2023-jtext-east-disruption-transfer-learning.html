@@ -1,0 +1,102 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="theme-color" content="#f7f2e9"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><title>Disruption Prediction for Future Tokamaks Using Parameter-Based Transfer Learning — Project Lux</title><meta name="description" content="This paper tests whether a Disruption predictor trained on a small tokamak can be adapted to a larger and very different one using only a handful of the larger…"><link rel="canonical" href="https://dionnedeh.github.io/Project-Lux/library/zheng-2023-jtext-east-disruption-transfer-learning.html"><meta property="og:title" content="Disruption Prediction for Future Tokamaks Using Parameter-Based Transfer Learning — Project Lux"><meta property="og:description" content="This paper tests whether a Disruption predictor trained on a small tokamak can be adapted to a larger and very different one using only a handful of the larger…"><meta property="og:type" content="website"><meta property="og:url" content="https://dionnedeh.github.io/Project-Lux/library/zheng-2023-jtext-east-disruption-transfer-learning.html"><meta property="og:image" content="https://dionnedeh.github.io/Project-Lux/assets/social-card.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="../assets/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../styles.css?v=55942fb05d91"></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap nav-wrap"><a class="brand" href="../index.html"><img src="../assets/mark.svg" width="34" height="34" alt=""><span>LUX <small>by Voelori</small></span></a><nav aria-label="Main navigation"><a href="../index.html#purpose">The purpose</a><a href="../index.html#explore">AI &amp; fusion</a><a href="../library/index.html">Research library</a><a href="../method.html">Our approach</a></nav></div></header><main id="main"><section class="doc-head"><div class="wrap reading"><p class="breadcrumbs"><a href="../index.html">Project Lux</a> / <a href="index.html">Research library</a> / Source note</p><p class="eyebrow">Source note</p><h1 id="doc-title">Disruption Prediction for Future Tokamaks Using Parameter-Based Transfer Learning</h1><dl class="doc-meta"><div><dt>Document type</dt><dd>Source note</dd></div><div><dt>Research note updated</dt><dd><time datetime="2026-12-22">22 December 2026</time></dd></div><div><dt>First written</dt><dd>22 December 2026</dd></div><div><dt>Added to this site</dt><dd>22 December 2026</dd></div><div><dt>Library assessment</dt><dd>High confidence · stable</dd></div><div><dt>Source date</dt><dd>2023-07-17</dd></div></dl><p class="snapshot-note">A dated educational record, not professional, financial, investment, or engineering advice. Statements about schedules, policy, company progress, safety, or regulation reflect the note’s date and its sources. <a href="../method.html#notices">Read the notices</a> · <a href="../method.html#reading-the-evidence">How to read the evidence</a></p><div class="topic-links" role="navigation" aria-label="Topics"><a href="index.html?topic=computation">computation</a><a href="index.html?topic=operations">operations</a></div><details class="doc-toc" open><summary>On this page</summary><ol><li><a href="#the-two-machines">The two machines</a></li><li><a href="#method">Method</a></li><li><a href="#reported-results-on-east">Reported results on EAST</a></li><li><a href="#where-the-evidence-stops">Where the evidence stops</a></li></ol></details></div></section><article class="wrap reading doc-body" aria-labelledby="doc-title"><div class="prose"><p>This paper tests whether a <a href="disruption.html">Disruption</a> predictor trained on a small tokamak can be adapted to a larger and very different one using only a handful of the larger machine's discharges. The source machine is J-TEXT at Huazhong University of Science and Technology in Wuhan. The target is <a href="east.html">EAST</a> in Hefei. Every result is an offline test on archived data.</p>
+<h2 id="the-two-machines">The two machines<a aria-hidden="true" class="heading-link" href="#the-two-machines" tabindex="-1" title="Link to this section">#</a></h2>
+<div aria-label="Table 1 — scroll horizontally if needed" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col"></th>
+<th scope="col">J-TEXT (source)</th>
+<th scope="col">EAST (target)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Major and minor radius</td>
+<td>1.05 m and 0.25 m</td>
+<td>1.85 m and 0.45 m</td>
+</tr>
+<tr>
+<td>Plasma shape</td>
+<td>circular, limiter</td>
+<td>elongated, divertor</td>
+</tr>
+<tr>
+<td>Wall</td>
+<td>carbon</td>
+<td>metal</td>
+</tr>
+<tr>
+<td>Typical pulse</td>
+<td>about 0.8 s</td>
+<td>about 10 s</td>
+</tr>
+</tbody>
+</table></div>
+<p>The authors chose this pair because the gap is wide. Size, shape, wall, pulse length and the usual causes of disruption all differ. They present that as a harder and more relevant test than transfer between similar tokamaks, given how far a reactor such as <a href="iter.html">ITER</a> will sit from any existing machine.</p>
+<h2 id="method">Method<a aria-hidden="true" class="heading-link" href="#method" tabindex="-1" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>Model:</strong> a network the authors call the Fusion Feature Extractor. Parallel one-dimensional convolutions read 47 diagnostic channels, each at a sampling rate suited to that diagnostic, and feed an LSTM layer and a classifier.</li>
+<li><strong>Source training:</strong> J-TEXT discharges from 2017 and 2018: 494 for training (189 disruptive), 140 for validation and 220 for testing. On the J-TEXT test set the model caught 92.73% of disruptions inside its useful warning window.</li>
+<li><strong>Transfer:</strong> the convolution layers are kept fixed, and only the LSTM and classifier are retrained on <strong>20 EAST discharges (10 disruptive)</strong> drawn from earlier campaigns.</li>
+<li><strong>Test:</strong> 360 EAST discharges (180 disruptive) from later campaigns, the same set for every case below.</li>
+<li><strong>Scores:</strong> the <em>success alarm rate</em> is the share of disruptions flagged neither too late nor too early (on EAST, between 30 ms and 3 s ahead). The <em>false alarm rate</em> is the share of non-disruptive discharges that raise an alarm. <em>Balanced accuracy</em> averages the success rate and one minus the false alarm rate.</li>
+</ul>
+<h2 id="reported-results-on-east">Reported results on EAST<a aria-hidden="true" class="heading-link" href="#reported-results-on-east" tabindex="-1" title="Link to this section">#</a></h2>
+<div aria-label="Table 2 — scroll horizontally if needed" class="table-wrap" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">How the predictor was trained</th>
+<th scope="col" style="text-align:right">Success alarm rate</th>
+<th scope="col" style="text-align:right">False alarm rate</th>
+<th scope="col" style="text-align:right">Balanced accuracy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All 1,896 EAST training discharges (355 disruptive), no transfer</td>
+<td style="text-align:right">86.11%</td>
+<td style="text-align:right">30.00%</td>
+<td style="text-align:right">78.06%</td>
+</tr>
+<tr>
+<td>J-TEXT model fine-tuned on 20 EAST discharges</td>
+<td style="text-align:right">83.33%</td>
+<td style="text-align:right">40.56%</td>
+<td style="text-align:right">71.39%</td>
+</tr>
+<tr>
+<td>J-TEXT data and the 20 EAST discharges mixed, trained from scratch</td>
+<td style="text-align:right">78.89%</td>
+<td style="text-align:right">48.89%</td>
+<td style="text-align:right">65.00%</td>
+</tr>
+<tr>
+<td>The 20 EAST discharges alone</td>
+<td style="text-align:right">69.44%</td>
+<td style="text-align:right">48.89%</td>
+<td style="text-align:right">60.28%</td>
+</tr>
+<tr>
+<td>J-TEXT model applied unchanged</td>
+<td style="text-align:right">49.44%</td>
+<td style="text-align:right">30.56%</td>
+<td style="text-align:right">59.44%</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Fine-tuning beat every other way of using the same 20 discharges, including simply mixing them into the J-TEXT data.</li>
+<li>Letting the convolution layers change during fine-tuning made results worse. Replacing the LSTM with an untrained one made almost no difference. The authors read this as the convolution layers learning features common to both machines, while the LSTM is tied to J-TEXT's time scales (a resistive time of about 25 ms, against 500 ms or more on EAST).</li>
+</ul>
+<h2 id="where-the-evidence-stops">Where the evidence stops<a aria-hidden="true" class="heading-link" href="#where-the-evidence-stops" tabindex="-1" title="Link to this section">#</a></h2>
+<ul>
+<li><strong>Offline only.</strong> The paper calls its tests numerical experiments. Nothing ran in a control system and no mitigation system was triggered.</li>
+<li><strong>“Similar” has a visible gap.</strong> The abstract says the transferred model reaches a similar performance to the one trained on about 1,900 EAST discharges. In the table it trails by nearly seven points of balanced accuracy and raises false alarms on 40.56% of non-disruptive discharges, against 30.00%. The full-data model itself flags three clean discharges in ten.</li>
+<li><strong>Not zero-shot.</strong> Without any EAST data the J-TEXT model catches fewer than half of EAST's disruptions.</li>
+<li><strong>One pair, one direction.</strong> A single source machine and a single target, with only the flat-top phase of each discharge included.</li>
+<li><strong>An inconsistency in the paper, preserved here.</strong> The running text gives 67.50% balanced accuracy for the mixed-data case. Table 2 gives 65.00%, which agrees with that row's own success and false alarm rates. This note uses the table.</li>
+<li><strong>ITER is the motivation, not the test.</strong> No ITER data or simulation is involved. The authors state that the method “still needs further improvement” before it could be applied directly to future tokamaks.</li>
+<li><strong>Data and code</strong> are available from the corresponding author on request, not published.</li>
+</ul>
+<p>In the ladder of <a href="40-ai-for-fusion-transferable-control.html">Document 40</a>, this is offline cross-machine transfer (rung 4). It differs from the approach in <a href="kates-harbeck-2019-frnn-disruption-prediction.html">Predicting Disruptive Instabilities in Controlled Fusion Plasmas through Deep Learning</a>, which mixed a few target-machine discharges into training: here the target data retrains only part of a network already trained elsewhere. <a href="spangher-2025-disruptionbench.html">DisruptionBench</a> later gave the field a common way to score such few-shot claims.</p>
+<p>DOI: <strong>10.1038/s42005-023-01296-9</strong> (open access). Received 2 December 2022, accepted 3 July 2023, published 17 July 2023. Read in full on the publisher's site on 22 December 2026.</p>
+</div><section class="source-box provenance-box"><h2>About this research note</h2><p>Zheng, W., Xue, F., Chen, Z., Chen, D., Guo, B., Shen, C., Ai, X., Wang, N., Zhang, M., Ding, Y., Chen, Z., Yang, Z., Shen, B., Xiao, B. &amp; Pan, Y. (Huazhong University of Science and Technology; Institute of Plasma Physics, Chinese Academy of Sciences; Shenzhen University) · Communications Physics 6, 181</p><p><a href="../research/sources/zheng-2023-jtext-east-disruption-transfer-learning.md" download>Download this research note (.md)</a></p><p class="provenance">Published from <code>research/sources/zheng-2023-jtext-east-disruption-transfer-learning.md</code>. Source text is preserved; this page adds navigation, accessible tables, and resolved links. Library confidence is an editorial assessment, not independent certification. <a href="../method.html#publication">Publication method</a>.</p></section><section class="related-reading"><h2>Continue exploring</h2><ul><li><a href="17-diagnostics-control-disruption.html">Diagnostics, Control and Disruption Mitigation</a> <small>Synthesis</small></li><li><a href="40-ai-for-fusion-transferable-control.html">AI for Fusion: From Device-Specific Models to Transferable Control</a> <small>Synthesis</small></li><li><a href="asipp.html">ASIPP — Institute of Plasma Physics, CAS</a> <small>Entity</small></li><li><a href="disruption.html">Disruption</a> <small>Concept</small></li><li><a href="east.html">EAST</a> <small>Entity</small></li><li><a href="iter.html">ITER</a> <small>Entity</small></li><li><a href="kates-harbeck-2019-frnn-disruption-prediction.html">Predicting Disruptive Instabilities in Controlled Fusion Plasmas through Deep Learning</a> <small>Source note</small></li><li><a href="spangher-2025-disruptionbench.html">DisruptionBench and Complementary New Models for Disruption Prediction</a> <small>Source note</small></li></ul></section><details class="backlinks"><summary>Linked from 6 library notes</summary><ul><li><a href="01-fusion-physics-fundamentals.html">Physics Fundamentals</a></li><li><a href="17-diagnostics-control-disruption.html">Diagnostics, Control and Disruption Mitigation</a></li><li><a href="40-ai-for-fusion-transferable-control.html">AI for Fusion: From Device-Specific Models to Transferable Control</a></li><li><a href="disruption.html">Disruption</a></li><li><a href="east.html">EAST</a></li><li><a href="moc-sources.html">MOC — Sources</a></li></ul></details><nav class="doc-nav" aria-label="Continue reading"><a href="index.html">← Research library</a><a href="#doc-title">Back to the top ↑</a></nav></article></main><footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="../index.html">LUX <small>by Voelori</small></a><p class="footer-tagline">AI, fusion, and the possibilities ahead.</p><nav aria-label="Footer"><a href="../method.html">Evidence &amp; method</a><a href="../updates.html">Updates</a><a href="https://github.com/DionNedeh/Project-Lux">GitHub ↗</a></nav><p class="site-notice">An educational research library. Not professional, financial, investment, or engineering advice, and not a service. <a href="../method.html#notices">Read the notices</a>.</p><span class="draft-label">A Voelori research resource</span></div></footer></body></html>

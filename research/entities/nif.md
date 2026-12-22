@@ -21,8 +21,9 @@ related:
   - "[[rayleigh-taylor-instability]]"
   - "[[q-gain-definitions]]"
   - "[[05-inertial-confinement-fusion]]"
+  - "[[spears-2025-nif-ignition-prediction]]"
 created: 2026-08-26
-updated: 2026-08-29
+updated: 2026-12-22
 ---
 192 laser beams, frequency-tripled to **351 nm**, delivering ~2 MJ in a shaped nanosecond pulse at peak powers near **500 terawatts**. Completed March 2009 at [[llnl]].
 
@@ -42,6 +43,8 @@ updated: 2026-08-29
 
 > [!warning] Target gain is not net energy
 > NIF's laser draws roughly **300–400 MJ from the grid** to deliver 2.08 MJ on target. On a wall-plug basis the record shot's gain was about **0.02**. See [[q-gain-definitions]].
+
+The December 2022 shot was forecast. A week beforehand, a Livermore model built from simulations, a neural-network emulator and earlier shot data gave it a 74% chance of exceeding target gain 1 ([[spears-2025-nif-ignition-prediction]]).
 
 The enabling change for the 2025 record was **a higher-quality high-density-carbon (diamond) capsule** — not the laser. See [[rayleigh-taylor-instability]].
 
