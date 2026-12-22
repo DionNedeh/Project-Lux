@@ -13,12 +13,13 @@ related:
   - "[[nif]]"
   - "[[lawson-criterion]]"
   - "[[05-inertial-confinement-fusion]]"
+  - "[[spears-2025-nif-ignition-prediction]]"
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-12-22
 ---
 The state in which alpha self-heating alone sustains the plasma against all losses — external heating can be switched off. Equivalent to **Q = ∞**.
 
-**Achieved 5 December 2022** at [[nif]], shot N221204: **3.15 MJ from 2.05 MJ**, target gain 1.5. The first time in history a controlled fusion reaction released more energy than was delivered to it, and the first crossing of a threshold [[lawson-criterion|Lawson]] wrote down in 1955.
+**Achieved 5 December 2022** at [[nif]], shot N221204: **3.15 MJ from 2.05 MJ**, target gain 1.5. The first time in history a controlled fusion reaction released more energy than was delivered to it, and the first crossing of a threshold [[lawson-criterion|Lawson]] wrote down in 1955. A week before the shot, a Livermore forecast had given the design a 74% chance of exceeding target gain 1 ([[spears-2025-nif-ignition-prediction]]).
 
 Repeated **eleven times** as of 20 June 2026. Best result: **8.6 MJ, gain 4.13** (7 April 2025).
 

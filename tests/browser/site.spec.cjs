@@ -61,9 +61,9 @@ test('Homepage roles, featured search and filters work',async({page})=>{
 
 test('Catalogue filters, full-text search, URL persistence and reset',async({page})=>{
   await page.goto('library/index.html');
-  await expect(page.locator('.catalogue-row')).toHaveCount(290);
+  await expect(page.locator('.catalogue-row')).toHaveCount(294);
   await page.locator('[data-kind=source]').click();
-  await expect(page.locator('.catalogue-row:visible')).toHaveCount(56);
+  await expect(page.locator('.catalogue-row:visible')).toHaveCount(60);
   await page.locator('#catalogue-search').fill('"400 ms"');
   await expect(page.locator('.catalogue-row:visible')).toHaveCount(1);
   await expect(page.locator('.catalogue-row:visible')).toHaveAttribute('href','hl3-data-driven-rl-control-2025.html');
@@ -73,7 +73,7 @@ test('Catalogue filters, full-text search, URL persistence and reset',async({pag
   await page.locator('#catalogue-search').fill('zzznomatch');
   await expect(page.locator('.catalogue-empty')).toBeVisible();
   await page.locator('.catalogue-empty .clear-filters').click();
-  await expect(page.locator('.catalogue-row:visible')).toHaveCount(290);
+  await expect(page.locator('.catalogue-row:visible')).toHaveCount(294);
   await page.locator('#topic-filter').selectOption('computation');
   const visible=page.locator('.catalogue-row:visible');
   expect(await visible.count()).toBeGreaterThan(5);
@@ -194,7 +194,7 @@ test('No-script reading remains complete',async({browser,baseURL})=>{
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.setViewportSize({width:1440,height:1000});
   await page.goto('library/index.html');
-  await expect(page.locator('.catalogue-row:visible')).toHaveCount(290);
+  await expect(page.locator('.catalogue-row:visible')).toHaveCount(294);
   await page.goto('library/yang-2026-st-e1-tritium-tmap8-surrogate-models.html');
   await expect(page.getByRole('heading',{name:'Internal inconsistencies preserved'})).toBeVisible();
   await context.close();
@@ -204,7 +204,7 @@ test('The full-text index loads only when the reader searches',async({page})=>{
   const requested=[];
   page.on('request',request=>{if(request.url().includes('library-data.js'))requested.push(request.url());});
   await page.goto('library/index.html');
-  await expect(page.locator('.catalogue-row')).toHaveCount(290);
+  await expect(page.locator('.catalogue-row')).toHaveCount(294);
   await page.waitForLoadState('networkidle');
   expect(requested).toEqual([]);
   // A discharge number that appears only in one note's full text, not in any row.

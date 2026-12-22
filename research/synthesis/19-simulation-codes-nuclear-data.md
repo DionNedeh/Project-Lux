@@ -9,12 +9,15 @@ tags:
   - fusion/synthesis
   - fusion/computation
 created: 2026-08-25
-updated: 2026-12-14
+updated: 2026-12-22
 status: stable
 confidence: high
 related:
   - "[[citrin-2024-torax-differentiable-transport]]"
   - "[[gopakumar-2024-fno-plasma-surrogates]]"
+  - "[[spears-2025-nif-ignition-prediction]]"
+  - "[[gopalaswamy-2019-omega-statistical-yield-model]]"
+  - "[[gupta-2025-kstar-detachment-control-surrogate]]"
   - "[[09-engineering-challenges]]"
   - "[[17-diagnostics-control-disruption]]"
   - "[[20-fusion-beyond-electricity]]"
@@ -77,7 +80,7 @@ The dominant loss channel in a magnetically confined plasma is **microturbulence
 
 ### Edge and divertor
 
-- **SOLPS-ITER** — the standard for divertor design; couples plasma fluid transport to kinetic neutrals. Notoriously expensive to run, which is why **latent-space surrogate models for [[detachment]] control** (arXiv:2502.19654) matter: they put a fast learned approximation inside a real-time control loop.
+- **SOLPS-ITER** — the standard for divertor design; couples plasma fluid transport to kinetic neutrals. Notoriously expensive to run, which is why **latent-space surrogate models for [[detachment]] control** (arXiv:2502.19654) matter: they aim to put a fast learned approximation inside a real-time control loop. The model in that preprint, DivControlNN, was trained on a different 2D edge code, UEDGE, not on SOLPS-ITER. Its first closed-loop test on [[kstar|KSTAR]] ran in real time but did not hold its target ([[gupta-2025-kstar-detachment-control-surrogate]]).
 
 ---
 
@@ -204,7 +207,7 @@ Distinguishing the four genuinely different uses is worth doing, because they ar
 
 | Use | What it does | Status |
 |---|---|---|
-| **Surrogate modelling** | Learned approximations replacing expensive solvers inside design and control loops | **Working, widely deployed.** TGLF-like reduced models, latent-space detachment models, NIF [[ignition]] prediction (*Science*, 2025; DOI 10.1126/science.adm8201) |
+| **Surrogate modelling** | Learned approximations replacing expensive solvers inside design and control loops | **Working for prediction and design; early inside control loops.** TGLF-like reduced models; a forecast of NIF [[ignition]] made before the shot (*Science*, 2025; DOI 10.1126/science.adm8201; [[spears-2025-nif-ignition-prediction]]); a surrogate of a 3D-field code inside ELM control on two tokamaks ([[kim-2024-ml-adaptive-rmp-elm-suppression]]); one closed-loop test of a latent-space detachment model, which did not hold its target ([[gupta-2025-kstar-detachment-control-surrogate]]) |
 | **Real-time control** | RL agents commanding actuators directly | **Demonstrated on real machines.** [[tcv|TCV]] magnetic control (*Nature*, 2022); [[diii-d|DIII-D]] tearing avoidance (*Nature*, 2024) |
 | **Design optimisation** | Searching high-dimensional design spaces | **Working.** Stellarator optimisation; latent diffusion models generating quasi-isodynamic configurations (arXiv:2608.16938) |
 | **Data curation and interpretation** | Making decades of heterogeneous experimental data usable | **Underinvested.** DOE's FAIR repository and FEDER address exactly this |

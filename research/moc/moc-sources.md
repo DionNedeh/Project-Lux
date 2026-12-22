@@ -7,9 +7,9 @@ tags:
 status: stable
 confidence: high
 created: 2026-08-26
-updated: 2026-12-14
+updated: 2026-12-22
 ---
-Every ingested source in `raw/`. **56 pages**: 42 papers/reports, 14 article or metadata captures. The AI-control and AI-simulation sources added on 13 and 14 December 2026 were read online and have no local capture.
+Every ingested source in `raw/`. **60 pages**: 46 papers/reports, 14 article or metadata captures. The AI-control, AI-simulation and AI-forecasting sources added on 13, 14 and 22 December 2026 were read online and have no local capture.
 
 ## The five carrying most weight
 
@@ -43,7 +43,7 @@ stating its own failure mode.
 
 ## Round 4 — AI, regulation and public acceptability
 
-[[fusionmae-crossref-metadata-2026]] · [[tokamak-agnostic-elm-crossref-metadata-2026]] · [[tcv-predict-first-rampdown-2025]] · [[hl3-data-driven-rl-control-2025]] · [[kates-harbeck-2019-frnn-disruption-prediction]] · [[degrave-2022-tcv-magnetic-control-deep-rl]] · [[seo-2024-diii-d-tearing-avoidance-rl]] · [[kim-2024-ml-adaptive-rmp-elm-suppression]] · [[spangher-2025-disruptionbench]] · [[citrin-2024-torax-differentiable-transport]] · [[gopakumar-2024-fno-plasma-surrogates]] · [[cfs-deepmind-sparc-partnership-2025]] · [[china-fusion-device-radiation-safety-2025]] · [[uk-fusion-strategy-2026]] · [[public-acceptability-scoping-review-2026]] · [[fusion-fission-twin-conjoint-public-support-2026]]
+[[fusionmae-crossref-metadata-2026]] · [[tokamak-agnostic-elm-crossref-metadata-2026]] · [[tcv-predict-first-rampdown-2025]] · [[hl3-data-driven-rl-control-2025]] · [[kates-harbeck-2019-frnn-disruption-prediction]] · [[degrave-2022-tcv-magnetic-control-deep-rl]] · [[seo-2024-diii-d-tearing-avoidance-rl]] · [[kim-2024-ml-adaptive-rmp-elm-suppression]] · [[spangher-2025-disruptionbench]] · [[citrin-2024-torax-differentiable-transport]] · [[gopakumar-2024-fno-plasma-surrogates]] · [[cfs-deepmind-sparc-partnership-2025]] · [[zheng-2023-jtext-east-disruption-transfer-learning]] · [[gupta-2025-kstar-detachment-control-surrogate]] · [[spears-2025-nif-ignition-prediction]] · [[gopalaswamy-2019-omega-statistical-yield-model]] · [[china-fusion-device-radiation-safety-2025]] · [[uk-fusion-strategy-2026]] · [[public-acceptability-scoping-review-2026]] · [[fusion-fission-twin-conjoint-public-support-2026]]
 
 ## Fuel cycle and tritium self-sufficiency
 
