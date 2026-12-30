@@ -22,8 +22,9 @@ related:
   - "[[q-gain-definitions]]"
   - "[[05-inertial-confinement-fusion]]"
   - "[[spears-2025-nif-ignition-prediction]]"
+  - "[[nif-twelfth-ignition-2026]]"
 created: 2026-08-26
-updated: 2026-12-22
+updated: 2026-12-30
 ---
 192 laser beams, frequency-tripled to **351 nm**, delivering ~2 MJ in a shaped nanosecond pulse at peak powers near **500 terawatts**. Completed March 2009 at [[llnl]].
 
@@ -40,9 +41,12 @@ updated: 2026-12-22
 | 2024 | 2.2 MJ | 5.2 MJ | 2.36 |
 | **7 Apr 2025** | **2.08 MJ** | **8.6 MJ** | **4.13 — record** |
 | 20 Jun 2026 | ~2.08 MJ | 7.9 ± 0.4 MJ | ~3.8 — **11th ignition** |
+| **18 Oct 2026** | not stated on the LLNL page | **2.2 ± 0.1 MJ** | **> 1 — 12th ignition** |
 
 > [!warning] Target gain is not net energy
 > NIF's laser draws roughly **300–400 MJ from the grid** to deliver 2.08 MJ on target. On a wall-plug basis the record shot's gain was about **0.02**. See [[q-gain-definitions]].
+
+LLNL’s ignition page, read on 30 December 2026, records the October shot as the 12th ignition. It does not give that shot’s laser energy ([[nif-twelfth-ignition-2026]]).
 
 The December 2022 shot was forecast. A week beforehand, a Livermore model built from simulations, a neural-network emulator and earlier shot data gave it a 74% chance of exceeding target gain 1 ([[spears-2025-nif-ignition-prediction]]).
 

@@ -10,7 +10,7 @@ tags:
   - fusion/data
   - fusion/reference
 created: 2026-08-25
-updated: 2026-08-26
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -165,7 +165,7 @@ Only experiments that produced enough fusion energy for Q_sci to be meaningful.
 | **NIF** | 2024-11-18 | N241117 | **2.36** | 5.2 MJ |
 | OMEGA | 2021–2022 | various | 0.01–0.03 | Direct drive, at 1/70th of NIF's energy |
 
-*(The April 2025 8.6 MJ shot at target gain 4.13 and the June 2026 11th ignition at ~3.8 postdate the dataset's cutoff; see [[05-inertial-confinement-fusion|Document 05]].)*
+*(The April 2025 8.6 MJ shot at target gain 4.13, the June 2026 11th ignition at ~3.8, and the October 2026 12th ignition at 2.2 ± 0.1 MJ postdate the dataset's cutoff; see [[05-inertial-confinement-fusion|Document 05]].)*
 
 ### An important definitional note on JET's famous "Q = 0.67"
 

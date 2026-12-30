@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/reference
 created: 2026-08-25
-updated: 2026-12-22
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -56,6 +56,7 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 
 - LLNL, [Achieving Fusion Ignition](https://lasers.llnl.gov/science/achieving-fusion-ignition)
 - LLNL, [Target Breakthrough Enabled Fusion Record at NIF](https://lasers.llnl.gov/news/target-breakthrough-enabled-fusion-record-nif) — the 8.6 MJ diamond-capsule shot
+- LLNL, [Achieving Fusion Ignition](https://lasers.llnl.gov/science/achieving-fusion-ignition) — ignition list including the 18 October 2026 12th ignition · [[nif-twelfth-ignition-2026]]
 - LLNL, [NIF Sets Power and Energy Records](https://lasers.llnl.gov/about/keys-to-success/nif-sets-power-energy-records)
 - LLNL *Science & Technology Review*, [The Future of Ignition](https://str.llnl.gov/str-julyaugust-2025/future-ignition)
 - DOE, [National Laboratory Makes History by Achieving Fusion Ignition](https://www.energy.gov/articles/doe-national-laboratory-makes-history-achieving-fusion-ignition) (December 2022)
@@ -85,6 +86,7 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 
 ### [[iter|ITER]]
 - [ITER Council notes continued progress across construction, commissioning, and licensing](https://www.iter.org/node/20687/iter-council-notes-continued-progress-across-construction-commissioning-and-licensing) (June 2026)
+- ITER, [ITER sustains strong project execution](https://www.iter.org/node/20687/iter-sustains-strong-project-execution) (23 November 2026) · [seventh sector module](https://www.iter.org/iter-installs-seventh-sector-module-its-tightest-lift-yet) (27 November 2026) · [[iter-seventh-sector-module-2026]]
 - [Project performing to schedule and cost](https://www.iter.org/node/20687/project-performing-schedule-and-cost)
 - ITER, [Baseline 2024 press conference summary](https://www.iter.org/sites/default/files/media/2024-07/baseline_press_conference_summary_july-2024_b.pdf)
 - Becoulet, A., [The ITER Project: Updating the Baseline](https://www.filo.kit.edu/downloads/Forum%20FUSION%20Dtl/Event_5FFD_030724/Praesentationen/BECOULET_Press_Conf_Baseline_2024_V5.pdf)
@@ -187,6 +189,9 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 - Gopakumar, V. et al., *Plasma Surrogate Modelling using Fourier Neural Operators*, **Nuclear Fusion** — DOI 10.1088/1741-4326/ad313a · [arXiv:2311.05967](https://arxiv.org/abs/2311.05967)
 - Kim, S.K. et al., *Highest fusion performance without harmful edge energy bursts in tokamak*, **Nature Communications 15, 3990 (2024)** — [PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC11088687/) · [arXiv:2405.05452](https://arxiv.org/abs/2405.05452)
 - Zheng, W. et al., *[[disruption|Disruption]] prediction for future tokamaks using parameter-based transfer learning*, **Communications Physics 6, 181 (2023)** — [Nature](https://www.nature.com/articles/s42005-023-01296-9) · DOI 10.1038/s42005-023-01296-9
+- Rothstein, A. et al., *Enabling integrated AI control on DIII-D*, **Nuclear Fusion 66, 076050 (2026)** — [IOP](https://iopscience.iop.org/article/10.1088/1741-4326/ae7f9d) · DOI 10.1088/1741-4326/ae7f9d · [[rothstein-2026-pacman-diii-d]]
+- Subbotin, G. F. et al., *Demonstration of reconstruction-free static magnetic control of DIII-D plasma with deep reinforcement learning*, **Nuclear Fusion 66, 026040 (2026)** — [IOP](https://iopscience.iop.org/article/10.1088/1741-4326/ae34c6) · DOI 10.1088/1741-4326/ae34c6 · [[subbotin-2026-diii-d-rl-magnetic-control]]
+- US DOE, [Genesis Mission Phase II awards](https://www.energy.gov/articles/energy-department-announces-new-genesis-mission-awards-advance-super-intelligence-science) (8 October 2026) · CFS, [SPARC digital-twin award](https://cfs.energy/news-and-media/commonwealth-fusion-systems-to-lead-ai-enabled-digital-twin-fusion-project-in-second-phase-of-genesis-mission/) · [[doe-genesis-sparc-digital-twin-2026]]
 - *DisruptionBench and Complimentary New Models*, **J. Fusion Energy (2025)** — [Springer](https://link.springer.com/article/10.1007/s10894-025-00495-2)
 - *Implementation of AI/deep learning disruption predictor into a plasma control system*, Contrib. Plasma Phys. (2023) — [Wiley](https://onlinelibrary.wiley.com/doi/full/10.1002/ctpp.202200095)
 - Argonne ALCF, [AI/Deep Learning Prediction & Real-Time Control for Fusion Energy Systems](https://www.alcf.anl.gov/science/projects/aideep-learning-prediction-real-time-control-fusion-energy-systems)
@@ -213,6 +218,8 @@ Compiled 25 August 2026. Items marked **[LOCAL]** are downloaded to `papers/` in
 
 - Federal Register, [Regulatory Framework for Fusion Machines](https://www.federalregister.gov/documents/2026/02/26/2026-03865/regulatory-framework-for-fusion-machines) (proposed rule, 26 February 2026)
 - NRC, [Fusion: Vision and Strategy](https://www.nrc.gov/materials/fusion/vision-strategy)
+- NRC, [Fusion Machine Rulemaking Status](https://www.nrc.gov/materials/fusion/rulemaking-status) · [[nrc-fusion-rulemaking-year-end-2026]]
+- European Commission, [EU Fusion Strategy COM(2026) 1170](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A52026DC1170) (2 December 2026) · [[eu-fusion-strategy-2026]]
 - Morgan Lewis, [NRC Proposes Regulatory Framework for Fusion](https://www.morganlewis.com/blogs/upandatom/2026/03/nrc-proposes-regulatory-framework-for-fusion)
 - Pillsbury, [NRC Proposed Rule Establishes Licensing Framework for Fusion Machines](https://www.pillsburylaw.com/en/news-and-insights/nrc-licensing-framework-fusion-machines.html)
 - Foley Hoag, [NRC Publishes Proposed Regulatory Framework For Fusion Machines](https://foleyhoag.com/news-and-insights/blogs/energy-and-climate-counsel/2026/march/fusion-update-nrc-publishes-proposed-regulatory-framework-for-fusion-machines/)

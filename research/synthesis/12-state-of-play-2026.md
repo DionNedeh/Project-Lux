@@ -10,19 +10,22 @@ tags:
   - fusion/overview
   - fusion/current
 created: 2026-08-25
-updated: 2026-08-26
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
   - "[[13-roadmap-to-2040]]"
   - "[[14-open-problems-and-risks]]"
   - "[[15-references]]"
+  - "[[46-year-end-recap-2026]]"
 ---
 # 12 — State of Play: August 2026
 
 *Project Lux · The current snapshot, in detail*
 
 **Snapshot date: 25 August 2026.** Everything below is current as of this date and will decay.
+
+**Year-end addendum, 30 December 2026.** Later primary sources are collected in [[46-year-end-recap-2026]]. The August text is kept as a dated snapshot. Where a later source has overtaken a sentence, the addendum and the linked notes say so.
 
 ---
 
@@ -223,4 +226,17 @@ The next eighteen months — SPARC's first plasma, the NRC's final rule, Helion'
 
 ---
 
-**Continue to:** [[13-roadmap-to-2040|13 — Roadmap to 2040]] · [[14-open-problems-and-risks|14 — Open Problems and Risks]] · [[15-references|15 — References]]
+## 10. Year-end addendum, 30 December 2026
+
+The August snapshot above is unchanged. Later sources, read on 30 December 2026, change four items that this note had treated as still open or still current.
+
+- **NIF.** LLNL now lists a 12th ignition on 18 October 2026, yield 2.2 ± 0.1 MJ, target gain greater than 1. The April 2025 yield record is unchanged ([[nif-twelfth-ignition-2026]]).
+- **ITER.** Seven of nine sector modules were in the pit by 27 November 2026. ITER said assembly was about six months ahead of Baseline 2024. That is not a welded vessel and not a plasma ([[iter-seventh-sector-module-2026]]).
+- **NRC.** The October 2026 final-rule date passed without a published final rule. The NRC’s September 2026 schedule places the final rule in 2027 ([[nrc-fusion-rulemaking-year-end-2026]]).
+- **EU.** The Commission published its first fusion strategy on 2 December 2026. That is a policy communication, not a licensing statute ([[eu-fusion-strategy-2026]]).
+
+JT-60SA’s next plasmas were reported in November as expected in early 2027, rather than at the end of 2026. SPARC remains a 2027 first-plasma target on CFS’s November 2026 account. See [[46-year-end-recap-2026]].
+
+---
+
+**Continue to:** [[13-roadmap-to-2040|13 — Roadmap to 2040]] · [[14-open-problems-and-risks|14 — Open Problems and Risks]] · [[15-references|15 — References]] · [[46-year-end-recap-2026|46 — Year-End Recap 2026]]

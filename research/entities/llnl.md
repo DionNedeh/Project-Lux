@@ -18,9 +18,9 @@ related:
   - "[[mftf-b]]"
   - "[[spears-2025-nif-ignition-prediction]]"
 created: 2026-08-26
-updated: 2026-12-22
+updated: 2026-12-30
 ---
-Home of **[[nif]]**, where [[ignition]] was achieved on 5 December 2022 and has been repeated eleven times.
+Home of **[[nif]]**, where [[ignition]] was achieved on 5 December 2022 and has been repeated twelve times, most recently on 18 October 2026 ([[nif-twelfth-ignition-2026]]).
 
 Also home of **[[mftf-b]]** — the $372 m [[magnetic-mirror]] completed in 1986 and dismantled in 1987 without ever operating. Both the field's greatest success and its canonical cautionary tale, in one institution.
 

@@ -11,7 +11,7 @@ tags:
   - fusion/computation
   - fusion/operations
 created: 2026-08-26
-updated: 2026-12-22
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -33,6 +33,9 @@ related:
   - "[[zheng-2023-jtext-east-disruption-transfer-learning]]"
   - "[[gupta-2025-kstar-detachment-control-surrogate]]"
   - "[[spears-2025-nif-ignition-prediction]]"
+  - "[[rothstein-2026-pacman-diii-d]]"
+  - "[[subbotin-2026-diii-d-rl-magnetic-control]]"
+  - "[[doe-genesis-sparc-digital-twin-2026]]"
 ---
 # 40 — AI for Fusion: From Device-Specific Models to Transferable Control
 
@@ -43,6 +46,8 @@ related:
 ## 1. The change is not “AI arrives in fusion”
 
 Machine learning was already present in disruption prediction, equilibrium reconstruction, diagnostic interpretation, surrogate modelling and control before the 2025–26 results reviewed here. Four earlier results mark the path: cross-machine disruption prediction on JET and DIII-D ([[kates-harbeck-2019-frnn-disruption-prediction|Kates-Harbeck et al., 2019]]), simulation-trained magnetic control on TCV ([[degrave-2022-tcv-magnetic-control-deep-rl|Degrave et al., 2022]]), tearing-instability avoidance on DIII-D ([[seo-2024-diii-d-tearing-avoidance-rl|Seo et al., 2024]]) and surrogate-guided ELM suppression on KSTAR and DIII-D ([[kim-2024-ml-adaptive-rmp-elm-suppression|Kim et al., 2024]]). Two tools shape what comes next: a common benchmark for disruption predictors ([[spangher-2025-disruptionbench|DisruptionBench]], 2025) and a fast, differentiable transport simulator ([[citrin-2024-torax-differentiable-transport|TORAX]]), which Commonwealth Fusion Systems and Google DeepMind plan to use for SPARC ([[cfs-deepmind-sparc-partnership-2025|announced October 2025]]; no SPARC results yet). The meaningful change is narrower and more important: researchers are trying to escape the **one machine, one diagnostic, one task** pattern.
+
+Two 2026 DIII-D papers, added on 30 December 2026, sit on the live-control side of that picture. PACMAN is a shared real-time framework used for several machine-learning experiments on DIII-D ([[rothstein-2026-pacman-diii-d]]). A separate paper reports simulator-trained reinforcement-learning magnetic control on the same machine, without real-time equilibrium reconstruction ([[subbotin-2026-diii-d-rl-magnetic-control]]). DOE’s October 2026 Genesis Mission award for a SPARC digital twin is an award and a company plan, not a SPARC result ([[doe-genesis-sparc-digital-twin-2026]]).
 
 Three sources added on 22 December 2026 mark the edges of that picture. A disruption predictor moved from the small J-TEXT tokamak to EAST using 20 EAST discharges recovered most of the detection rate of a model trained on EAST's own archive, with many false alarms and on stored data only ([[zheng-2023-jtext-east-disruption-transfer-learning|Zheng et al., 2023]]). A neural surrogate of an edge code was given the gas valve on KSTAR for one discharge and did not hold its target, while a probe-based controller in the same campaign did ([[gupta-2025-kstar-detachment-control-surrogate|Gupta et al., 2025]], a preprint). Outside the tokamak, a forecast made a week before NIF's December 2022 shot gave a 74% chance of ignition ([[spears-2025-nif-ignition-prediction|Spears et al., 2025]]). That is prediction between shots, not control.
 

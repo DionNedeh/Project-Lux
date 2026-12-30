@@ -7,7 +7,7 @@ tags:
 status: stable
 confidence: high
 created: 2026-08-26
-updated: 2026-08-29
+updated: 2026-12-30
 related:
   - "[[public-acceptability-scoping-review-2026]]"
 
@@ -22,7 +22,7 @@ Read **[[00-executive-summary]]**.
 
 ## If you want the current state
 
-**[[12-state-of-play-2026]]** — records, machines, money, as of August 2026.
+**[[12-state-of-play-2026]]** — records, machines, money, as of August 2026. **[[46-year-end-recap-2026]]** — what later 2026 sources changed.
 
 ## If you want to read a fusion claim critically
 
@@ -49,7 +49,7 @@ Read **[[00-executive-summary]]**.
 
 ## The four things to know
 
-1. **[[ignition]] was achieved** in December 2022 and repeated eleven times. The seventy-year physics threshold is crossed
+1. **[[ignition]] was achieved** in December 2022 and repeated twelve times. The seventy-year physics threshold is crossed
 2. **No magnetic device has produced net energy.** [[sparc]] attempts it in **2027**
 3. **The binding constraints are now [[helium-embrittlement|materials]] and [[tritium-breeding-ratio|tritium]]**, not plasma physics — the industry's own survey ranks plasma science seventh
 4. **The tokamak [[triple-product]] record has stood since 1995** — a procurement stall, not a physics stall

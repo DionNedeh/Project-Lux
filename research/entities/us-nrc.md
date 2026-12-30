@@ -17,12 +17,13 @@ related:
   - "[[00-executive-summary]]"
   - "[[02-history-1920-2026]]"
   - "[[13-roadmap-to-2040]]"
+  - "[[nrc-fusion-rulemaking-year-end-2026]]"
 created: 2026-08-26
-updated: 2026-08-26
+updated: 2026-12-30
 ---
 On **26 February 2026** the NRC published a proposed rule, *Regulatory Framework for Fusion Machines*, regulating commercial fusion under the **byproduct material framework (10 CFR Part 30)** rather than the reactor licensing framework (Part 50) used for fission.
 
-Comments closed **27 May 2026**; a **final rule is targeted for October 2026**, well ahead of the 31 December 2027 deadline set by NEIMA.
+Comments closed **27 May 2026**. An October 2026 final-rule target was recorded earlier; that date passed without a published final rule. The NRC’s September 2026 schedule places the final rule in **2027**, still ahead of the 31 December 2027 deadline ([[nrc-fusion-rulemaking-year-end-2026]]).
 
 ## Why it matters enormously
 

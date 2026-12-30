@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/communication
 created: 2026-08-25
-updated: 2026-08-29
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -104,11 +104,11 @@ Five arguments are made for why the current era is genuinely discontinuous. Asse
 
 | Argument | Verdict |
 |---|---|
-| **[[ignition|Ignition]] has been achieved** | **Holds.** Eleven times, gain to 4.13. The seventy-year physics threshold is crossed. Not an argument about power plants |
+| **[[ignition|Ignition]] has been achieved** | **Holds.** Twelve times, gain to 4.13. The seventy-year physics threshold is crossed. Not an argument about power plants |
 | **HTS magnets changed the economics** | **Holds.** B⁴ scaling is real, 20 T is demonstrated, and it is why every compact concept exists |
 | **Private capital exceeds public** | **Holds, with a caveat.** $13.26 bn private vs $0.98 bn public. But the companies' own estimate of further need implies over $100 bn |
 | **Machines are being built again** | **Holds, and is the strongest argument.** SPARC 80% assembled, ITER magnets complete, [[best-tokamak|BEST]] under construction, [[step|STEP]] with a site. The thing that stopped for twenty-five years has restarted |
-| **Regulation is settled** | **Holds.** The NRC byproduct rule and the UK's statutory exclusion removed a real financing risk at zero cost |
+| **Regulation is settled** | **Partly holds.** The NRC proposed a byproduct-material rule in February 2026; the final rule was still unpublished at year-end, with the NRC schedule now in 2027. The UK's statutory exclusion remains in place |
 
 **What does not hold:** that any of this addresses materials, tritium breeding, availability or first-of-a-kind cost. Those are unchanged, unretired, and are what the field itself says are hardest.
 

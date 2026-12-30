@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/icf
 created: 2026-08-25
-updated: 2026-08-29
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -76,7 +76,7 @@ The National Ignition Campaign then failed in September 2012.
 ### The case for revisiting it
 The argument has changed since 2011 in exactly one respect, and it is the decisive one.
 
-**Ignition has now been demonstrated eleven times.** The question is no longer *"can a target ignite?"* — it is *"can a driver deliver ignition-scale energy at 15 Hz, at 10% efficiency, for a decade?"*
+**Ignition has now been demonstrated twelve times.** The question is no longer *"can a target ignite?"* — it is *"can a driver deliver ignition-scale energy at 15 Hz, at 10% efficiency, for a decade?"*
 
 That is precisely the question heavy ion fusion was designed to answer, and it is precisely the question lasers answer worst. The concept was cancelled for lacking a proof that now exists.
 

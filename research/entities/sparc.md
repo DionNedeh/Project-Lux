@@ -16,6 +16,7 @@ status: stable
 confidence: high
 related:
   - "[[cfs-deepmind-sparc-partnership-2025]]"
+  - "[[doe-genesis-sparc-digital-twin-2026]]"
   - "[[commonwealth-fusion-systems]]"
   - "[[arc]]"
   - "[[b4-scaling]]"
@@ -23,7 +24,7 @@ related:
   - "[[04-magnetic-confinement-devices]]"
   - "[[13-roadmap-to-2040]]"
 created: 2026-08-26
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 **The most important machine in fusion right now.** A compact, high-field, D-T [[tokamak]] whose sole purpose is to be the first magnetically confined plasma to produce net fusion energy.
 
@@ -44,6 +45,8 @@ Built by [[commonwealth-fusion-systems]] with MIT PSFC at Devens, Massachusetts.
 - **~80% assembled** as of 30 July 2026; TF1, first of 18 magnets, installed
 - All 18 magnets due in place by end of summer 2026
 - **First plasma and scientific breakeven targeted 2027** (slipped from 2026)
+- On 2 November 2026 CFS said it was assembling SPARC and expected to turn it on the following year, with planned Q > 1 paths in L-mode at 12.2 T or H-mode at 8–9 T. Those are company plans, not measured SPARC plasmas ([CFS](https://blog.cfs.energy/how-cfs-will-rev-up-our-sparc-tokamak-for-its-q1-fusion-moment/)).
+- On 8 October 2026 DOE announced a Genesis Mission award, led by CFS, for an AI-enabled SPARC digital twin. That is an award, not a SPARC result ([[doe-genesis-sparc-digital-twin-2026]]).
 
 ## Why it matters beyond CFS
 

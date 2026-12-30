@@ -10,7 +10,7 @@ tags:
   - fusion/engineering
   - fusion/subsystems
 created: 2026-08-25
-updated: 2026-12-22
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -24,6 +24,8 @@ related:
   - "[[zheng-2023-jtext-east-disruption-transfer-learning]]"
   - "[[spears-2025-nif-ignition-prediction]]"
   - "[[gupta-2025-kstar-detachment-control-surrogate]]"
+  - "[[rothstein-2026-pacman-diii-d]]"
+  - "[[subbotin-2026-diii-d-rl-magnetic-control]]"
 
 ---
 # 17 — Diagnostics, Control and [[disruption|Disruption]] Mitigation
@@ -126,6 +128,8 @@ That last one is new and has never been done. A burning plasma is a **coupled no
 Fusion control has moved from hand-tuned PID loops toward learned controllers faster than almost any other physical-systems domain:
 
 - **Magnetic control by deep reinforcement learning** (DeepMind + EPFL, *Nature* 2022): a single RL agent commanded all 19 shaping coils on [[tcv|TCV]] directly, achieving plasma configurations that would have required bespoke controller design ([[degrave-2022-tcv-magnetic-control-deep-rl]]).
+- **Reconstruction-free magnetic control on DIII-D** (Next Step Fusion, UC San Diego and General Atomics, *Nuclear Fusion*, 2026): simulator-trained RL controllers mapped raw magnetic signals to shaping-coil commands at 4 kHz, holding shape within a few centimetres on the reported tests, with a remaining vertical X-point error of up to about 4 cm ([[subbotin-2026-diii-d-rl-magnetic-control]]).
+- **PACMAN on DIII-D** (Princeton, PPPL and QST, *Nuclear Fusion*, 2026): a shared real-time framework used for several machine-learning control experiments, including reinforcement-learning heating control, tearing-mode mirror steering, ELM prediction, Alfvén-eigenmode control and profile control. The paper is mainly about the control-system design ([[rothstein-2026-pacman-diii-d]]).
 - **Tearing-instability avoidance** (Princeton University + PPPL, *Nature* 2024): an RL controller on [[diii-d|DIII-D]] that steers the plasma *away* from tearing-unstable regions in real time — prevention rather than suppression ([[seo-2024-diii-d-tearing-avoidance-rl]]).
 - **Learned surrogates for ELM control** (PPPL, Princeton, KFE and others, *Nature Communications* 2024): a fast surrogate of a 3D-field physics code, running every millisecond, let KSTAR and DIII-D suppress ELMs while recovering confinement ([[kim-2024-ml-adaptive-rmp-elm-suppression]]).
 - **Disruption prediction**: Fusion Recurrent Neural Network predictors ([[kates-harbeck-2019-frnn-disruption-prediction]]), cross-machine **transfer learning**, and the **DisruptionBench** benchmark (*J. Fusion Energy*, 2025; [[spangher-2025-disruptionbench]]) which finally gave the field a common evaluation standard. Its own results are offline and fully evaluated only with Alcator C-Mod as the target machine. The clearest transfer result held here (*Communications Physics*, 2023; [[zheng-2023-jtext-east-disruption-transfer-learning]]) moved a predictor from the small J-TEXT tokamak to [[east|EAST]] using 20 EAST discharges. On stored EAST data it came within three points of a model trained on nearly 1,900 EAST discharges in the share of disruptions caught, but raised false alarms on about four in ten non-disruptive discharges. It was not run in a live control system.

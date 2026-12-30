@@ -28,8 +28,9 @@ related:
   - "[[tokamak-agnostic-elm-crossref-metadata-2026]]"
   - "[[tcv-predict-first-rampdown-2025]]"
   - "[[hl3-data-driven-rl-control-2025]]"
+  - "[[iter-seventh-sector-module-2026]]"
 created: 2026-08-26
-updated: 2026-08-29
+updated: 2026-12-30
 ---
 The largest scientific collaboration in history: seven Members representing **35 nations**, building a [[tokamak]] at Saint-Paul-lès-Durance in Provence.
 
@@ -61,6 +62,8 @@ The old "First Plasma 2025" staged approach was abandoned after the vessel and t
 | **Start of D-T Operation** | **2039** |
 
 June 2026: on budget and on schedule against Baseline 2024. Magnet system **complete**; sector modules installing.
+
+November 2026: seven of nine sector modules in the pit; ITER said assembly was about six months ahead of Baseline 2024. The last two modules were due by the second quarter of 2027. Installed modules are not a welded vessel ([[iter-seventh-sector-module-2026]]).
 
 ## What it will and will not prove
 

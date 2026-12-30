@@ -10,7 +10,7 @@ tags:
   - fusion/policy
   - fusion/international
 created: 2026-08-26
-updated: 2026-08-29
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -81,7 +81,7 @@ The notice does not, by itself, settle every rule for a future power plant. It l
 
 The European Union adds another structural problem: competencies are split between EU law, Euratom institutions and national licensing authorities. Radiation protection, safeguards, environmental assessment, research policy and market rules operate at different levels, while a facility is licensed in a member state. France and Germany therefore share parts of a legal environment without possessing one identical fusion licensing process.
 
-As of the Round 4 search on **26 August 2026**, the European Commission’s first Fusion Strategy was still described as planned for 2026; Project Lux did not verify an adopted strategy. [[08-national-programs|Document 08]] must preserve that as **announced**, not completed. A strategy, when adopted, may coordinate research, supply chains, skills and regulation, but it will not automatically replace national facility permission.
+As of the Round 4 search on **26 August 2026**, the European Commission’s first Fusion Strategy was still described as planned for 2026; Project Lux did not verify an adopted strategy. The Commission published COM(2026) 1170 on **2 December 2026** ([[eu-fusion-strategy-2026]]). A strategy may coordinate research, supply chains, skills and regulation, but it does not automatically replace national facility permission. The communication itself says an EU legal framework is intended **before 2030**.
 
 The practical consequence for developers is early jurisdiction mapping. A demonstration may need to show compliance with common radiation and environmental principles while negotiating a national category that was written for research reactors, accelerators or industrial radiation facilities. Regulatory convergence will more likely begin with shared technical standards and safety cases than with one supranational licence.
 
@@ -127,7 +127,7 @@ The same principle applies to announced designs. Company schedules are projectio
 
 ## 10. The decisive metric is completeness, not branding
 
-As of 26 August 2026, the UK and China have made clear but different institutional choices. The EU strategy remains announced in the evidence reviewed here, and Japan’s comprehensive commercial route remains in development. No jurisdiction examined has demonstrated routine licensing and oversight of an operating commercial fusion power plant, because no such plant exists.
+As of 26 August 2026, the UK and China have made clear but different institutional choices. The EU strategy was then still announced; it was published on 2 December 2026. Japan’s comprehensive commercial route remains in development. No jurisdiction examined has demonstrated routine licensing and oversight of an operating commercial fusion power plant, because no such plant exists.
 
 The most credible path is not global uniformity. It is interoperable assurance: common hazard language, traceable evidence and staged permissions that national institutions can apply proportionately. Regulatory advantage will belong to jurisdictions that make responsibilities legible early, close residual gaps without changing categories unpredictably, and demand stronger evidence as experiments become fuel-cycle facilities and facilities become power plants.
 
