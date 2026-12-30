@@ -30,7 +30,7 @@
   "concepts/availability.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/availability.md",
-    "source_sha256": "65e3d9e0cc1a8a4ee1df8ac35c68149bb6dc2102263aeeb2da9ceb5bd3196fb6",
+    "source_sha256": "9497334240ec3598be4efa37837594667dfeb124e9bbba09eca513dd26a3eb3e",
     "source_updated": "2026-11-02",
     "text_sha256": "9497334240ec3598be4efa37837594667dfeb124e9bbba09eca513dd26a3eb3e"
   },
@@ -121,14 +121,14 @@
   "concepts/direct-internal-recycling.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/direct-internal-recycling.md",
-    "source_sha256": "6e85dd9372e6ae1025269611ee16f0089246cd72818684d34c4c84ba0e81c9a1",
+    "source_sha256": "65727b4c10fc1279af18746566b749365ce9074c960fbdc6cea6f0545d574bf9",
     "source_updated": "2026-11-02",
     "text_sha256": "65727b4c10fc1279af18746566b749365ce9074c960fbdc6cea6f0545d574bf9"
   },
   "concepts/displacements-per-atom.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/displacements-per-atom.md",
-    "source_sha256": "3688e3cc3bc06cb5175dfd819bd86913a20921fd00335c2756723523bb290d65",
+    "source_sha256": "687c6085099b223c4ee1cf68061087ca379fd87bf59ae1b9fce4b7afd298f96d",
     "source_updated": "2026-11-02",
     "text_sha256": "687c6085099b223c4ee1cf68061087ca379fd87bf59ae1b9fce4b7afd298f96d"
   },
@@ -212,9 +212,9 @@
   "concepts/ignition.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/ignition.md",
-    "source_sha256": "9cc1804037ef5f801c39731d082138cd1b2d217cfd0442798234dd7a66853468",
-    "source_updated": "2026-12-22",
-    "text_sha256": "9cc1804037ef5f801c39731d082138cd1b2d217cfd0442798234dd7a66853468"
+    "source_sha256": "624798beb2150d798da0fc74a40a44ff15ff3315f9ff950bd56b69668d98879a",
+    "source_updated": "2026-12-30",
+    "text_sha256": "624798beb2150d798da0fc74a40a44ff15ff3315f9ff950bd56b69668d98879a"
   },
   "concepts/inertial-confinement.md": {
     "added": "2026-11-11",
@@ -254,7 +254,7 @@
   "concepts/lithium-6.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/lithium-6.md",
-    "source_sha256": "9754a7fe83dc3d4879c0f2d919bfc125a62e82e7a6b61a496174dd72ceebca83",
+    "source_sha256": "92ddc59740cb9e91ce8fb71bfe827d0427d32b0c4282108358ef833f227d6358",
     "source_updated": "2026-11-02",
     "text_sha256": "92ddc59740cb9e91ce8fb71bfe827d0427d32b0c4282108358ef833f227d6358"
   },
@@ -317,7 +317,7 @@
   "concepts/nuclear-data-fendl.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/nuclear-data-fendl.md",
-    "source_sha256": "6acf3b130ff391e9e9c1fbe14fd4bb16932c3e4a1affe8a66de276db5d2fd599",
+    "source_sha256": "7eefa1d637d0888f35af8236e5f52e5885765cc36be6b97e32b56c5b9c6b39db",
     "source_updated": "2026-11-02",
     "text_sha256": "7eefa1d637d0888f35af8236e5f52e5885765cc36be6b97e32b56c5b9c6b39db"
   },
@@ -373,7 +373,7 @@
   "concepts/rafm-steel.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/rafm-steel.md",
-    "source_sha256": "ffb55ac8022e52e66f3586b2347cb190dba781cc2398d1ea6d6215a4e4ada6f6",
+    "source_sha256": "2f73544082f44757d522efeb18053d61c5718724735808411b94415214c79e44",
     "source_updated": "2026-11-02",
     "text_sha256": "2f73544082f44757d522efeb18053d61c5718724735808411b94415214c79e44"
   },
@@ -464,21 +464,21 @@
   "concepts/tritium-accountancy.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/tritium-accountancy.md",
-    "source_sha256": "ff230bea0032c291ba2e2186fb85660cdca1d607515228f958632f8f0f61ea6f",
+    "source_sha256": "4bb2f838677b7b845df647a9b7098b7ff233598d8a0dce3b62c7c4d90ea63f28",
     "source_updated": "2026-11-02",
     "text_sha256": "4bb2f838677b7b845df647a9b7098b7ff233598d8a0dce3b62c7c4d90ea63f28"
   },
   "concepts/tritium-breeding-ratio.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/tritium-breeding-ratio.md",
-    "source_sha256": "103895e3f9614254209c556bbd5f0c957df70baaf83fafc97592b7cbfbcc71e2",
+    "source_sha256": "3fd1e7710a4fce12797ede3131d2c03874b28791aa859318535a7bce76ec8bac",
     "source_updated": "2026-11-02",
     "text_sha256": "3fd1e7710a4fce12797ede3131d2c03874b28791aa859318535a7bce76ec8bac"
   },
   "concepts/tritium-burn-fraction.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/tritium-burn-fraction.md",
-    "source_sha256": "d12b9578a21deb8f13c205ca7279d8e7b195721836a81e54be868ad63edc4fe6",
+    "source_sha256": "13e6ffd6f8e67bd35512a4a4f0d1d500797b00b873bf067d89e2da5f98e08814",
     "source_updated": "2026-11-02",
     "text_sha256": "13e6ffd6f8e67bd35512a4a4f0d1d500797b00b873bf067d89e2da5f98e08814"
   },
@@ -499,7 +499,7 @@
   "concepts/tritium-start-up-inventory.md": {
     "added": "2026-11-11",
     "source_path": "wiki/concepts/tritium-start-up-inventory.md",
-    "source_sha256": "326259d819fa8a9bd0db9c3ded9e69654eee353646bc7b869e1629b2626168f8",
+    "source_sha256": "fbf602e09ab7fc818402f10f8bf974f252e290a9cfa93b29eddf84946a34a73b",
     "source_updated": "2026-11-02",
     "text_sha256": "fbf602e09ab7fc818402f10f8bf974f252e290a9cfa93b29eddf84946a34a73b"
   },
@@ -541,7 +541,7 @@
   "entities/arc.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/arc.md",
-    "source_sha256": "8a541dcec7aac29bbe59a359742a80db28f6550e229f7c1e7ea4acc6f7f95368",
+    "source_sha256": "6e7e37db6485040118f9f9816f20e242f48d9b12268297e8569e8353b5ebfe84",
     "source_updated": "2026-11-02",
     "text_sha256": "6e7e37db6485040118f9f9816f20e242f48d9b12268297e8569e8353b5ebfe84"
   },
@@ -618,9 +618,9 @@
   "entities/commonwealth-fusion-systems.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/commonwealth-fusion-systems.md",
-    "source_sha256": "eb95211303262cdcdb7cd84573ed02816bd5379c3abe352bf1ee86dcc594e237",
-    "source_updated": "2026-12-14",
-    "text_sha256": "eb95211303262cdcdb7cd84573ed02816bd5379c3abe352bf1ee86dcc594e237"
+    "source_sha256": "2ff2d43679e05ace904bc4e6c257560f66b64638e6ded7df9cc8ef6196e6a704",
+    "source_updated": "2026-12-30",
+    "text_sha256": "2ff2d43679e05ace904bc4e6c257560f66b64638e6ded7df9cc8ef6196e6a704"
   },
   "entities/dennis-whyte.md": {
     "added": "2026-11-11",
@@ -632,9 +632,9 @@
   "entities/diii-d.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/diii-d.md",
-    "source_sha256": "3a29a83b6b51a0e0f5cf945a44669d451de2a7d9f125270379906df2936d6d8a",
-    "source_updated": "2026-12-13",
-    "text_sha256": "3a29a83b6b51a0e0f5cf945a44669d451de2a7d9f125270379906df2936d6d8a"
+    "source_sha256": "dfcede4b933de0fff838ecbf752309426ec32f2a60e606de4543ab27883496f6",
+    "source_updated": "2026-12-30",
+    "text_sha256": "dfcede4b933de0fff838ecbf752309426ec32f2a60e606de4543ab27883496f6"
   },
   "entities/dtt.md": {
     "added": "2026-11-11",
@@ -821,9 +821,9 @@
   "entities/iter.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/iter.md",
-    "source_sha256": "3c020274bc5c11b57169f002cf006c7341a5bc7afe931d738de0cdca96ff01f1",
-    "source_updated": "2026-08-29",
-    "text_sha256": "3c020274bc5c11b57169f002cf006c7341a5bc7afe931d738de0cdca96ff01f1"
+    "source_sha256": "1817136368c0ec5f44fe5aae1b896996f54398d8562a7e0117530cad6a2148a1",
+    "source_updated": "2026-12-30",
+    "text_sha256": "1817136368c0ec5f44fe5aae1b896996f54398d8562a7e0117530cad6a2148a1"
   },
   "entities/jet-remote-handling.md": {
     "added": "2026-11-11",
@@ -842,9 +842,9 @@
   "entities/jt-60sa.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/jt-60sa.md",
-    "source_sha256": "56acdfbc74d6138819e8dca6c40108a536ce547312c4c4b97197570e3499bf73",
-    "source_updated": "2026-08-26",
-    "text_sha256": "56acdfbc74d6138819e8dca6c40108a536ce547312c4c4b97197570e3499bf73"
+    "source_sha256": "c15c87ffdb11d4e394e97cad7c70a1d2ae280b184a7f977304152b10d5218744",
+    "source_updated": "2026-12-30",
+    "text_sha256": "c15c87ffdb11d4e394e97cad7c70a1d2ae280b184a7f977304152b10d5218744"
   },
   "entities/kstar.md": {
     "added": "2026-11-11",
@@ -877,16 +877,16 @@
   "entities/librti.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/librti.md",
-    "source_sha256": "ab586deaf4d1a180fc124ffaf2b1bebe173d68146ad6818edecdfc48961bd8f9",
+    "source_sha256": "6d1b7b465e87c1ba0a2f97ddca56f85d360449dabfe260a3973da3c9047663e1",
     "source_updated": "2026-11-02",
     "text_sha256": "6d1b7b465e87c1ba0a2f97ddca56f85d360449dabfe260a3973da3c9047663e1"
   },
   "entities/llnl.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/llnl.md",
-    "source_sha256": "57d746599620b551d789ea25731c65fabc320869cd3338705147bbb24c81cb84",
-    "source_updated": "2026-12-22",
-    "text_sha256": "57d746599620b551d789ea25731c65fabc320869cd3338705147bbb24c81cb84"
+    "source_sha256": "1c44a16102f19efd2de63c7e99d97cac2e221fdabeab2e554b2f4f182d05179c",
+    "source_updated": "2026-12-30",
+    "text_sha256": "1c44a16102f19efd2de63c7e99d97cac2e221fdabeab2e554b2f4f182d05179c"
   },
   "entities/lm26.md": {
     "added": "2026-11-11",
@@ -926,9 +926,9 @@
   "entities/mast-upgrade.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/mast-upgrade.md",
-    "source_sha256": "2655e2524476fd6996f8ea22f3fea7bb8ebd7867f23347839a49a6f91ae19288",
-    "source_updated": "2026-08-26",
-    "text_sha256": "2655e2524476fd6996f8ea22f3fea7bb8ebd7867f23347839a49a6f91ae19288"
+    "source_sha256": "6cd813e6e4eb37dd22fc8f5deeaae12005d90eb0af8956caec7a5d3e0628b5bf",
+    "source_updated": "2026-12-30",
+    "text_sha256": "6cd813e6e4eb37dd22fc8f5deeaae12005d90eb0af8956caec7a5d3e0628b5bf"
   },
   "entities/max-planck-ipp.md": {
     "added": "2026-11-11",
@@ -975,9 +975,9 @@
   "entities/nif.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/nif.md",
-    "source_sha256": "ad353a764e1901cdc4dc68fdcc79723644c76ea61ed93ccee578acc276af0817",
-    "source_updated": "2026-12-22",
-    "text_sha256": "ad353a764e1901cdc4dc68fdcc79723644c76ea61ed93ccee578acc276af0817"
+    "source_sha256": "f64b761d634cec54e0f2d404ad6fe16791ca914ae4f36250abdb827e86cdf5c6",
+    "source_updated": "2026-12-30",
+    "text_sha256": "f64b761d634cec54e0f2d404ad6fe16791ca914ae4f36250abdb827e86cdf5c6"
   },
   "entities/novatron.md": {
     "added": "2026-11-11",
@@ -1073,9 +1073,9 @@
   "entities/sparc.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/sparc.md",
-    "source_sha256": "558b41dba5c3217465ff2a1273b5ab879ddcc1200c4de497fb0b0c47dfffcd27",
-    "source_updated": "2026-12-14",
-    "text_sha256": "558b41dba5c3217465ff2a1273b5ab879ddcc1200c4de497fb0b0c47dfffcd27"
+    "source_sha256": "29870aecb9ba2b8da246dc7518199f3f22be9292fc9633751f52bf9d68ae495f",
+    "source_updated": "2026-12-30",
+    "text_sha256": "29870aecb9ba2b8da246dc7518199f3f22be9292fc9633751f52bf9d68ae495f"
   },
   "entities/sst-1.md": {
     "added": "2026-11-11",
@@ -1115,7 +1115,7 @@
   "entities/step.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/step.md",
-    "source_sha256": "0b228a05b03618e5c407bf483c08a6ee856de0cacbf9c651140ebd84501f99fe",
+    "source_sha256": "dc34a63ff9988b76b2df1bb50809f6d14bcc3897260c111fbc379846fdc51637",
     "source_updated": "2026-11-02",
     "text_sha256": "dc34a63ff9988b76b2df1bb50809f6d14bcc3897260c111fbc379846fdc51637"
   },
@@ -1171,7 +1171,7 @@
   "entities/tokamak-energy.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/tokamak-energy.md",
-    "source_sha256": "88eb180e11619bc4e8768a6a928d88854c9a34b11076c4ca8c8ee5b39c0e9aca",
+    "source_sha256": "c353ec1dbbf357c4e12e80ba937bb774c0cf5165eb7f7a16109c006db240316d",
     "source_updated": "2026-11-02",
     "text_sha256": "c353ec1dbbf357c4e12e80ba937bb774c0cf5165eb7f7a16109c006db240316d"
   },
@@ -1206,9 +1206,9 @@
   "entities/us-nrc.md": {
     "added": "2026-11-11",
     "source_path": "wiki/entities/us-nrc.md",
-    "source_sha256": "0b2962cbbfe4a7d9ec28eec4138bc42ef0a88af02e755deb0fbcfe29bed0d0f8",
-    "source_updated": "2026-08-26",
-    "text_sha256": "0b2962cbbfe4a7d9ec28eec4138bc42ef0a88af02e755deb0fbcfe29bed0d0f8"
+    "source_sha256": "5b9ee9ee61992beb7c7f90103d1a1f19f6790f2919481cd433afc602ab02580f",
+    "source_updated": "2026-12-30",
+    "text_sha256": "5b9ee9ee61992beb7c7f90103d1a1f19f6790f2919481cd433afc602ab02580f"
   },
   "entities/wendelstein-7-x.md": {
     "added": "2026-11-11",
@@ -1276,9 +1276,9 @@
   "moc/moc-economics-policy.md": {
     "added": "2026-11-11",
     "source_path": "wiki/moc/moc-economics-policy.md",
-    "source_sha256": "e596618e8a622e542f27090ad71e8fe29facf19243436f377311acbdfec46335",
-    "source_updated": "2026-08-29",
-    "text_sha256": "e596618e8a622e542f27090ad71e8fe29facf19243436f377311acbdfec46335"
+    "source_sha256": "b37a73cc60463a6f41771d4d85a739f9889131312951cdadd8a9bca378f4667d",
+    "source_updated": "2026-12-30",
+    "text_sha256": "b37a73cc60463a6f41771d4d85a739f9889131312951cdadd8a9bca378f4667d"
   },
   "moc/moc-engineering.md": {
     "added": "2026-11-11",
@@ -1304,16 +1304,16 @@
   "moc/moc-sources.md": {
     "added": "2026-11-11",
     "source_path": "wiki/moc/moc-sources.md",
-    "source_sha256": "656a8facdf7e7a04eb991360449f56137a584a2392d9b649a196b79148b4cafd",
-    "source_updated": "2026-12-22",
-    "text_sha256": "656a8facdf7e7a04eb991360449f56137a584a2392d9b649a196b79148b4cafd"
+    "source_sha256": "811b2a776fa1b64f60ea350bf790ec8f7f5418c84c39514c9bb10e6d283b0e48",
+    "source_updated": "2026-12-30",
+    "text_sha256": "811b2a776fa1b64f60ea350bf790ec8f7f5418c84c39514c9bb10e6d283b0e48"
   },
   "moc/moc-start-here.md": {
     "added": "2026-11-11",
     "source_path": "wiki/moc/moc-start-here.md",
-    "source_sha256": "d69515127585f7f4f2c18c6bfbfd3aad6b9ef4588659ae0c550f9432e374479d",
-    "source_updated": "2026-08-29",
-    "text_sha256": "d69515127585f7f4f2c18c6bfbfd3aad6b9ef4588659ae0c550f9432e374479d"
+    "source_sha256": "480e943054c9a5ba04fcdf6504d3371467c086f593f953940b96e601aa3562e8",
+    "source_updated": "2026-12-30",
+    "text_sha256": "480e943054c9a5ba04fcdf6504d3371467c086f593f953940b96e601aa3562e8"
   },
   "sources/abdou-2021-dt-fuel-cycle-tritium-self-sufficiency.md": {
     "added": "2026-11-11",
@@ -1384,6 +1384,20 @@
     "source_sha256": "32305ed0155537f49908fbc56f90bd626bff5814e5a6d95fb06b7af20a610bb1",
     "source_updated": "2026-08-26",
     "text_sha256": "32305ed0155537f49908fbc56f90bd626bff5814e5a6d95fb06b7af20a610bb1"
+  },
+  "sources/doe-genesis-sparc-digital-twin-2026.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/sources/doe-genesis-sparc-digital-twin-2026.md",
+    "source_sha256": "6ea1f9410b7bc3a92e5db8e23bd1751a18869e79e87423b20057ef2cb4fd7296",
+    "source_updated": "2026-12-30",
+    "text_sha256": "6ea1f9410b7bc3a92e5db8e23bd1751a18869e79e87423b20057ef2cb4fd7296"
+  },
+  "sources/eu-fusion-strategy-2026.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/sources/eu-fusion-strategy-2026.md",
+    "source_sha256": "a07e94f9d5fca2132cf0f87c0af2cc74125a43732d917ff4c8858c260258ea22",
+    "source_updated": "2026-12-30",
+    "text_sha256": "a07e94f9d5fca2132cf0f87c0af2cc74125a43732d917ff4c8858c260258ea22"
   },
   "sources/eurofusion-research-roadmap-2018.md": {
     "added": "2026-11-11",
@@ -1483,6 +1497,13 @@
     "source_updated": "2026-08-26",
     "text_sha256": "dd727e76dcc7025d7a4468b0dc4066208ecccda50e89c88b55a610d8d89813c5"
   },
+  "sources/iter-seventh-sector-module-2026.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/sources/iter-seventh-sector-module-2026.md",
+    "source_sha256": "62a1c63cc78b08a7e15c594021fcf032b5eb49ba92ebb529e0c4a81e33dcc290",
+    "source_updated": "2026-12-30",
+    "text_sha256": "62a1c63cc78b08a7e15c594021fcf032b5eb49ba92ebb529e0c4a81e33dcc290"
+  },
   "sources/kates-harbeck-2019-frnn-disruption-prediction.md": {
     "added": "2026-12-13",
     "source_path": "wiki/sources/kates-harbeck-2019-frnn-disruption-prediction.md",
@@ -1539,12 +1560,26 @@
     "source_updated": "2026-11-02",
     "text_sha256": "5155eff8cfa794950ef19d236d90a8e3bda048a00547703f0a74128b8798d4c9"
   },
+  "sources/nif-twelfth-ignition-2026.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/sources/nif-twelfth-ignition-2026.md",
+    "source_sha256": "da3f0713d427046ee244cc2aeade83534d5e40589a21dfb5b623bcd6a248115b",
+    "source_updated": "2026-12-30",
+    "text_sha256": "da3f0713d427046ee244cc2aeade83534d5e40589a21dfb5b623bcd6a248115b"
+  },
   "sources/novel-approach-proton-boron-11-fusion-2026.md": {
     "added": "2026-11-11",
     "source_path": "wiki/sources/novel-approach-proton-boron-11-fusion-2026.md",
     "source_sha256": "70c863301d52bbf5897be7851aeddf558543f309351c5c8ad60713395dc306ba",
     "source_updated": "2026-08-26",
     "text_sha256": "70c863301d52bbf5897be7851aeddf558543f309351c5c8ad60713395dc306ba"
+  },
+  "sources/nrc-fusion-rulemaking-year-end-2026.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/sources/nrc-fusion-rulemaking-year-end-2026.md",
+    "source_sha256": "e44666044115de1bd16e4710628aab8f79bca2808c1caa25ce00617811766c40",
+    "source_updated": "2026-12-30",
+    "text_sha256": "e44666044115de1bd16e4710628aab8f79bca2808c1caa25ce00617811766c40"
   },
   "sources/nuclear-fusion-for-ai-data-centers-2026.md": {
     "added": "2026-11-11",
@@ -1580,6 +1615,13 @@
     "source_sha256": "c0d08377e3bc21232725be2db1738f5bec274cc361cc7ef45162d07ad25520a3",
     "source_updated": "2026-08-26",
     "text_sha256": "c0d08377e3bc21232725be2db1738f5bec274cc361cc7ef45162d07ad25520a3"
+  },
+  "sources/rothstein-2026-pacman-diii-d.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/sources/rothstein-2026-pacman-diii-d.md",
+    "source_sha256": "aa075b5ba3759c8871047586858a5b35020663fe7f95bf2a707f152e67b86980",
+    "source_updated": "2026-12-30",
+    "text_sha256": "aa075b5ba3759c8871047586858a5b35020663fe7f95bf2a707f152e67b86980"
   },
   "sources/runaway-electron-generation-iter-mitigated-disruptions-2026.md": {
     "added": "2026-11-11",
@@ -1650,6 +1692,13 @@
     "source_sha256": "d8398a8833577b043b06b47f2eda356cd2c64ec6d2e9adedf766cdebb271bac6",
     "source_updated": "2026-11-02",
     "text_sha256": "d8398a8833577b043b06b47f2eda356cd2c64ec6d2e9adedf766cdebb271bac6"
+  },
+  "sources/subbotin-2026-diii-d-rl-magnetic-control.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/sources/subbotin-2026-diii-d-rl-magnetic-control.md",
+    "source_sha256": "65c474371ae504f4c0510d70b4135819cb069d1c1b03965f93ee4653b9d6faf7",
+    "source_updated": "2026-12-30",
+    "text_sha256": "65c474371ae504f4c0510d70b4135819cb069d1c1b03965f93ee4653b9d6faf7"
   },
   "sources/tcv-predict-first-rampdown-2025.md": {
     "added": "2026-11-11",
@@ -1738,9 +1787,9 @@
   "synthesis/00-executive-summary.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/00-executive-summary.md",
-    "source_sha256": "c9fca3c538ea2810a2ec910af0fca364ce4ecc208b771ad2ec8fa8b6ecabdfbb",
-    "source_updated": "2026-08-29",
-    "text_sha256": "c9fca3c538ea2810a2ec910af0fca364ce4ecc208b771ad2ec8fa8b6ecabdfbb"
+    "source_sha256": "234024b542816e30504301f017a3865a70aec3859407508aa7032bdd31a06b02",
+    "source_updated": "2026-12-30",
+    "text_sha256": "234024b542816e30504301f017a3865a70aec3859407508aa7032bdd31a06b02"
   },
   "synthesis/01-fusion-physics-fundamentals.md": {
     "added": "2026-11-11",
@@ -1752,9 +1801,9 @@
   "synthesis/02-history-1920-2026.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/02-history-1920-2026.md",
-    "source_sha256": "110668fe2081517c83124fa85e747b23f2cbaeb9c2a7006c2c9249c8abe803cb",
-    "source_updated": "2026-08-26",
-    "text_sha256": "110668fe2081517c83124fa85e747b23f2cbaeb9c2a7006c2c9249c8abe803cb"
+    "source_sha256": "91a5fc98ce35e3c785373186dff25f4be5f152c4ed06f5961f9a0e8948d1f804",
+    "source_updated": "2026-12-30",
+    "text_sha256": "91a5fc98ce35e3c785373186dff25f4be5f152c4ed06f5961f9a0e8948d1f804"
   },
   "synthesis/03-confinement-approaches.md": {
     "added": "2026-11-11",
@@ -1773,16 +1822,16 @@
   "synthesis/05-inertial-confinement-fusion.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/05-inertial-confinement-fusion.md",
-    "source_sha256": "79686556585ac66cc81ca3112b1294175c54e8877bcffcc16e86a92f52ad4b64",
-    "source_updated": "2026-12-22",
-    "text_sha256": "79686556585ac66cc81ca3112b1294175c54e8877bcffcc16e86a92f52ad4b64"
+    "source_sha256": "66c1f5de1e7b79292dd0f2ff79f241a6b74eb25c564e4571b9a3d08c9aec7af9",
+    "source_updated": "2026-12-30",
+    "text_sha256": "66c1f5de1e7b79292dd0f2ff79f241a6b74eb25c564e4571b9a3d08c9aec7af9"
   },
   "synthesis/06-iter-program.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/06-iter-program.md",
-    "source_sha256": "7415ae5fcd5b2834e6fe84d03383a09929ed8ff5411fb7c875233cf87867549b",
-    "source_updated": "2026-08-26",
-    "text_sha256": "7415ae5fcd5b2834e6fe84d03383a09929ed8ff5411fb7c875233cf87867549b"
+    "source_sha256": "a8040221e1e44fcad86d1a24b5f4732d3ce093ab07cdee225a34ca327fd05f99",
+    "source_updated": "2026-12-30",
+    "text_sha256": "a8040221e1e44fcad86d1a24b5f4732d3ce093ab07cdee225a34ca327fd05f99"
   },
   "synthesis/07-private-fusion-industry.md": {
     "added": "2026-11-11",
@@ -1794,9 +1843,9 @@
   "synthesis/08-national-programs.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/08-national-programs.md",
-    "source_sha256": "3856110788b3b71732859252704a65365f071aefd96ec834d314e8e3aadb7ab5",
-    "source_updated": "2026-12-13",
-    "text_sha256": "3856110788b3b71732859252704a65365f071aefd96ec834d314e8e3aadb7ab5"
+    "source_sha256": "eccefb89f5963d29a714d4c835aebd154ae998891f106b2e67313f798a18e0c1",
+    "source_updated": "2026-12-30",
+    "text_sha256": "eccefb89f5963d29a714d4c835aebd154ae998891f106b2e67313f798a18e0c1"
   },
   "synthesis/09-engineering-challenges.md": {
     "added": "2026-11-11",
@@ -1815,23 +1864,23 @@
   "synthesis/11-policy-regulation-safety.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/11-policy-regulation-safety.md",
-    "source_sha256": "1e57b82674ba3fcd63b46ee22d8ef311d0bece13a2d26a2646ba4adf3b44e043",
-    "source_updated": "2026-10-19",
-    "text_sha256": "1e57b82674ba3fcd63b46ee22d8ef311d0bece13a2d26a2646ba4adf3b44e043"
+    "source_sha256": "5198a1689faf6796d9d50292b6aa47c95fe3b6a9c7cc3c8bb061f343b18643ba",
+    "source_updated": "2026-12-30",
+    "text_sha256": "5198a1689faf6796d9d50292b6aa47c95fe3b6a9c7cc3c8bb061f343b18643ba"
   },
   "synthesis/12-state-of-play-2026.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/12-state-of-play-2026.md",
-    "source_sha256": "5fc9d7117cfbd74af3e796672ca6e410b1bdd86c5a14c2fb482f868a63af5aec",
-    "source_updated": "2026-08-26",
-    "text_sha256": "5fc9d7117cfbd74af3e796672ca6e410b1bdd86c5a14c2fb482f868a63af5aec"
+    "source_sha256": "539cc10012ecffd3084d77313357f2a9e2ddd65aa75b788d56f32e2448d233a8",
+    "source_updated": "2026-12-30",
+    "text_sha256": "539cc10012ecffd3084d77313357f2a9e2ddd65aa75b788d56f32e2448d233a8"
   },
   "synthesis/13-roadmap-to-2040.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/13-roadmap-to-2040.md",
-    "source_sha256": "96770682c4702a00d2486a414176e8beb647d9320295ce75ed93021f042092ed",
-    "source_updated": "2026-09-08",
-    "text_sha256": "96770682c4702a00d2486a414176e8beb647d9320295ce75ed93021f042092ed"
+    "source_sha256": "7884308f508f2d6682bd1422c5ae6d7688a1a696410ebde894d8fa4f504efec8",
+    "source_updated": "2026-12-30",
+    "text_sha256": "7884308f508f2d6682bd1422c5ae6d7688a1a696410ebde894d8fa4f504efec8"
   },
   "synthesis/14-open-problems-and-risks.md": {
     "added": "2026-11-11",
@@ -1843,9 +1892,9 @@
   "synthesis/15-references.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/15-references.md",
-    "source_sha256": "019ae4f7fbcd2b7dc0e5a86c7f3b083ea9c6f47a207e435d762fb56453d730c7",
-    "source_updated": "2026-12-22",
-    "text_sha256": "019ae4f7fbcd2b7dc0e5a86c7f3b083ea9c6f47a207e435d762fb56453d730c7"
+    "source_sha256": "546e6733213ca8c4d140ab59f30dbb10e95051a860fad920e984ba6b0044fb12",
+    "source_updated": "2026-12-30",
+    "text_sha256": "546e6733213ca8c4d140ab59f30dbb10e95051a860fad920e984ba6b0044fb12"
   },
   "synthesis/16-heating-current-drive-fuelling.md": {
     "added": "2026-11-11",
@@ -1857,14 +1906,14 @@
   "synthesis/17-diagnostics-control-disruption.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/17-diagnostics-control-disruption.md",
-    "source_sha256": "a08b036f6e479cb4c0096eba856e78bfd9fa02c0c66152fc4ec31727da85bed1",
-    "source_updated": "2026-12-22",
-    "text_sha256": "a08b036f6e479cb4c0096eba856e78bfd9fa02c0c66152fc4ec31727da85bed1"
+    "source_sha256": "5659846bcbad5aeb62fb8930da0cf6f35569d482bc40d734a505f417a48c91fa",
+    "source_updated": "2026-12-30",
+    "text_sha256": "5659846bcbad5aeb62fb8930da0cf6f35569d482bc40d734a505f417a48c91fa"
   },
   "synthesis/18-superconductors-and-magnets.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/18-superconductors-and-magnets.md",
-    "source_sha256": "ab554e61e9fd3e6be6027a582f0fa0450a8198707935a74e7d8947a0ac3e39c6",
+    "source_sha256": "bd900291d8d60b624134f55ede99b394c6d6ab3bb547535b7ae5f72ca2e57129",
     "source_updated": "2026-11-02",
     "text_sha256": "bd900291d8d60b624134f55ede99b394c6d6ab3bb547535b7ae5f72ca2e57129"
   },
@@ -1892,16 +1941,16 @@
   "synthesis/22-critical-materials-supply-chains.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/22-critical-materials-supply-chains.md",
-    "source_sha256": "d6ff9b8ef0050f4d875db52eeda5c50daa082780430aa7d1aff91b2cbce0b1a3",
+    "source_sha256": "7d40ae9e6738e4d6b44046c6f62147066bd4f9fef4ad83d5f89c6288c9c462fe",
     "source_updated": "2026-11-02",
     "text_sha256": "7d40ae9e6738e4d6b44046c6f62147066bd4f9fef4ad83d5f89c6288c9c462fe"
   },
   "synthesis/23-standards-codes-liability.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/23-standards-codes-liability.md",
-    "source_sha256": "9443733e997c01d4f2ff9a93e98833d80f65179173ce8df6f7be170b53653de2",
-    "source_updated": "2026-08-29",
-    "text_sha256": "9443733e997c01d4f2ff9a93e98833d80f65179173ce8df6f7be170b53653de2"
+    "source_sha256": "2e551c106be4ffde57659c8815616d6280cd28fa3d9ceb0feba9bdd15fc589f6",
+    "source_updated": "2026-12-30",
+    "text_sha256": "2e551c106be4ffde57659c8815616d6280cd28fa3d9ceb0feba9bdd15fc589f6"
   },
   "synthesis/24-grid-integration-and-operations.md": {
     "added": "2026-11-11",
@@ -1920,9 +1969,9 @@
   "synthesis/26-appendix-quantitative-data.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/26-appendix-quantitative-data.md",
-    "source_sha256": "c4e6d962198c256c41434106185ef4f30fc7008cb530c6f18f268727726ec2c5",
-    "source_updated": "2026-08-26",
-    "text_sha256": "c4e6d962198c256c41434106185ef4f30fc7008cb530c6f18f268727726ec2c5"
+    "source_sha256": "ea430e7fb4efece9b2a8ab9944177a7693c3b077c333042f374697b10b225190",
+    "source_updated": "2026-12-30",
+    "text_sha256": "ea430e7fb4efece9b2a8ab9944177a7693c3b077c333042f374697b10b225190"
   },
   "synthesis/27-people-institutions-public-trust.md": {
     "added": "2026-11-11",
@@ -1934,7 +1983,7 @@
   "synthesis/28-vacuum-wall-conditioning-tritium-plant.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/28-vacuum-wall-conditioning-tritium-plant.md",
-    "source_sha256": "6627fcd37d8d992500e80688b3a4e7f796a1915b799e097410adf50f32143f0e",
+    "source_sha256": "895c05e3960de07ddb472211ff30f901d6356bec258ebed2f9a4064cf686e50f",
     "source_updated": "2026-11-02",
     "text_sha256": "895c05e3960de07ddb472211ff30f901d6356bec258ebed2f9a4064cf686e50f"
   },
@@ -1962,9 +2011,9 @@
   "synthesis/32-heavy-ion-fusion-and-pulsed-power.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/32-heavy-ion-fusion-and-pulsed-power.md",
-    "source_sha256": "6c2e45906fbd88bdb05b2f64d86d2db264d16dbccd6a399988399b964cae04f7",
-    "source_updated": "2026-08-29",
-    "text_sha256": "6c2e45906fbd88bdb05b2f64d86d2db264d16dbccd6a399988399b964cae04f7"
+    "source_sha256": "6a8e61f2af3970948016d13eba8c486bae9c5402690ab06984a1bd8ca14b27a3",
+    "source_updated": "2026-12-30",
+    "text_sha256": "6a8e61f2af3970948016d13eba8c486bae9c5402690ab06984a1bd8ca14b27a3"
   },
   "synthesis/33-safety-environment-decommissioning.md": {
     "added": "2026-11-11",
@@ -2004,30 +2053,30 @@
   "synthesis/38-component-manufacturing.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/38-component-manufacturing.md",
-    "source_sha256": "743318b3c4d03f365706447698f9ac88d111850af4ed2ed4dc10f2c733bf5e92",
+    "source_sha256": "78e35797c16a52dffb5369a56fd3325bcc2ab7f3940c4e21f2820f549ad8b9f0",
     "source_updated": "2026-11-02",
     "text_sha256": "78e35797c16a52dffb5369a56fd3325bcc2ab7f3940c4e21f2820f549ad8b9f0"
   },
   "synthesis/39-the-discourse.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/39-the-discourse.md",
-    "source_sha256": "f8c7d42ef884765b4556f6d5eb23ccae56300c4326ce2c90252ae27afb3c8807",
-    "source_updated": "2026-08-29",
-    "text_sha256": "f8c7d42ef884765b4556f6d5eb23ccae56300c4326ce2c90252ae27afb3c8807"
+    "source_sha256": "a8db59672a8e7382b6847bfc7877ee29067eeb9ff3f566c266e969c6bdf5c244",
+    "source_updated": "2026-12-30",
+    "text_sha256": "a8db59672a8e7382b6847bfc7877ee29067eeb9ff3f566c266e969c6bdf5c244"
   },
   "synthesis/40-ai-for-fusion-transferable-control.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/40-ai-for-fusion-transferable-control.md",
-    "source_sha256": "f9a3fd61de90eef8118bbdfb973e419a5733eee9945f9ca4956811b4fd831fa1",
-    "source_updated": "2026-12-22",
-    "text_sha256": "f9a3fd61de90eef8118bbdfb973e419a5733eee9945f9ca4956811b4fd831fa1"
+    "source_sha256": "ae4620f04ef7d51e652fabc05caa76f0e57a104021a4664bd731d465fa7d3337",
+    "source_updated": "2026-12-30",
+    "text_sha256": "ae4620f04ef7d51e652fabc05caa76f0e57a104021a4664bd731d465fa7d3337"
   },
   "synthesis/41-fusion-regulation-beyond-the-united-states.md": {
     "added": "2026-11-11",
     "source_path": "wiki/synthesis/41-fusion-regulation-beyond-the-united-states.md",
-    "source_sha256": "d17c8c7eafc9a443c79b974158c918a073b16a5cca73c8decf5a6a150271ecc1",
-    "source_updated": "2026-08-29",
-    "text_sha256": "d17c8c7eafc9a443c79b974158c918a073b16a5cca73c8decf5a6a150271ecc1"
+    "source_sha256": "8905db5248573af7355fc941594569e592fc17f97efd01dda69a8a5a785b16c3",
+    "source_updated": "2026-12-30",
+    "text_sha256": "8905db5248573af7355fc941594569e592fc17f97efd01dda69a8a5a785b16c3"
   },
   "synthesis/42-public-acceptability-siting-social-licence.md": {
     "added": "2026-11-11",
@@ -2056,5 +2105,12 @@
     "source_sha256": "819f6070cb2f5bbcdc775a7d6d5805d96414e172be7375588aedcb0fa3d37780",
     "source_updated": "2026-08-29",
     "text_sha256": "819f6070cb2f5bbcdc775a7d6d5805d96414e172be7375588aedcb0fa3d37780"
+  },
+  "synthesis/46-year-end-recap-2026.md": {
+    "added": "2026-12-30",
+    "source_path": "wiki/synthesis/46-year-end-recap-2026.md",
+    "source_sha256": "ef589d90ef4ccff2493549ed3cca4f18e4edc22f0b8ce0ea5f229ab0de166d1e",
+    "source_updated": "2026-12-30",
+    "text_sha256": "ef589d90ef4ccff2493549ed3cca4f18e4edc22f0b8ce0ea5f229ab0de166d1e"
   }
 }

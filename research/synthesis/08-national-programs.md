@@ -10,7 +10,7 @@ tags:
   - fusion/programs
   - fusion/policy
 created: 2026-08-25
-updated: 2026-12-13
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -116,7 +116,7 @@ The pathway: **near term (2–3 yr)** neutron-source surrogates and non-nuclear 
 
 ### Regulation
 
-The NRC's proposed rule of **26 February 2026** places fusion under the **byproduct material framework** rather than reactor licensing. Final rule targeted **October 2026**. See [[11-policy-regulation-safety|Document 11]] for the full treatment. This is arguably the highest-leverage thing the US government has done for fusion, and it cost nothing.
+The NRC's proposed rule of **26 February 2026** places fusion under the **byproduct material framework** rather than reactor licensing. An October 2026 final-rule target was recorded earlier; that date passed without a published final rule, and the NRC’s September 2026 schedule places the final rule in 2027 ([[nrc-fusion-rulemaking-year-end-2026]]). See [[11-policy-regulation-safety|Document 11]] for the full treatment. This is arguably the highest-leverage thing the US government has done for fusion, and it cost nothing.
 
 ### Assessment
 

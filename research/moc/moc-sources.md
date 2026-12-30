@@ -7,9 +7,9 @@ tags:
 status: stable
 confidence: high
 created: 2026-08-26
-updated: 2026-12-22
+updated: 2026-12-30
 ---
-Every ingested source in `raw/`. **60 pages**: 46 papers/reports, 14 article or metadata captures. The AI-control, AI-simulation and AI-forecasting sources added on 13, 14 and 22 December 2026 were read online and have no local capture.
+Every ingested source in `raw/`. **67 pages**: 53 papers/reports, 14 article, notes or metadata captures. The AI-control, AI-simulation and AI-forecasting sources added on 13, 14 and 22 December 2026, and the year-end sources added on 30 December 2026, were read online and have no local capture.
 
 ## The five carrying most weight
 
@@ -44,6 +44,12 @@ stating its own failure mode.
 ## Round 4 — AI, regulation and public acceptability
 
 [[fusionmae-crossref-metadata-2026]] · [[tokamak-agnostic-elm-crossref-metadata-2026]] · [[tcv-predict-first-rampdown-2025]] · [[hl3-data-driven-rl-control-2025]] · [[kates-harbeck-2019-frnn-disruption-prediction]] · [[degrave-2022-tcv-magnetic-control-deep-rl]] · [[seo-2024-diii-d-tearing-avoidance-rl]] · [[kim-2024-ml-adaptive-rmp-elm-suppression]] · [[spangher-2025-disruptionbench]] · [[citrin-2024-torax-differentiable-transport]] · [[gopakumar-2024-fno-plasma-surrogates]] · [[cfs-deepmind-sparc-partnership-2025]] · [[zheng-2023-jtext-east-disruption-transfer-learning]] · [[gupta-2025-kstar-detachment-control-surrogate]] · [[spears-2025-nif-ignition-prediction]] · [[gopalaswamy-2019-omega-statistical-yield-model]] · [[china-fusion-device-radiation-safety-2025]] · [[uk-fusion-strategy-2026]] · [[public-acceptability-scoping-review-2026]] · [[fusion-fission-twin-conjoint-public-support-2026]]
+
+## Year-end 2026
+
+[[rothstein-2026-pacman-diii-d]] · [[subbotin-2026-diii-d-rl-magnetic-control]] · [[doe-genesis-sparc-digital-twin-2026]] · [[nrc-fusion-rulemaking-year-end-2026]] · [[iter-seventh-sector-module-2026]] · [[nif-twelfth-ignition-2026]] · [[eu-fusion-strategy-2026]]
+
+Added 2026-12-30. Two DIII-D AI-control papers, a Genesis Mission award announcement, and official pages on NRC rulemaking, ITER assembly, NIF’s twelfth ignition, and the EU fusion strategy. See [[46-year-end-recap-2026]].
 
 ## Fuel cycle and tritium self-sufficiency
 

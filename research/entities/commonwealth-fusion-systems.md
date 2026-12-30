@@ -16,13 +16,14 @@ sources:
   - "[[fia-global-fusion-industry-report-2026]]"
 related:
   - "[[cfs-deepmind-sparc-partnership-2025]]"
+  - "[[doe-genesis-sparc-digital-twin-2026]]"
   - "[[sparc]]"
   - "[[arc]]"
   - "[[rebco]]"
   - "[[b4-scaling]]"
   - "[[07-private-fusion-industry]]"
 created: 2026-08-26
-updated: 2026-12-14
+updated: 2026-12-30
 ---
 The largest and, on most measures, the most credible private fusion company. Spun out of MIT's Plasma Science and Fusion Center in 2018 to commercialise [[rebco]] high-temperature superconductors, on the thesis of [[b4-scaling]].
 
@@ -41,6 +42,7 @@ The largest and, on most measures, the most credible private fusion company. Spu
 - **$1 billion raised from pension funds** in July 2026 — the first time institutional retirement capital treated fusion as infrastructure. Largest single-company raise in the sector at **$863 m** in the FIA survey year
 - **Now sells magnets to other fusion companies**, starting with [[realta-fusion]] (April 2026)
 - **Research partnership with Google DeepMind** (announced October 2025) to use AI and the TORAX simulator for SPARC operation planning and control. Announced plans, no results yet ([[cfs-deepmind-sparc-partnership-2025]])
+- **Genesis Mission Phase II award** (8 October 2026) to lead an AI-enabled SPARC digital-twin project. Award and company announcement; no SPARC plasma results ([[doe-genesis-sparc-digital-twin-2026]])
 
 That last item is strategically the most interesting: CFS is becoming a **supplier as well as a developer**, which builds the HTS supply chain the whole industry needs and hedges its own single-machine risk.
 

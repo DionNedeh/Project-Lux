@@ -10,7 +10,7 @@ tags:
   - fusion/policy
   - fusion/safety
 created: 2026-08-25
-updated: 2026-10-19
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -104,7 +104,7 @@ On **26 February 2026** the Nuclear Regulatory Commission published a proposed r
 The rule amends provisions across Parts **20, 30, 37, 50, 72, 110, 150, 170 and 171** to integrate fusion machines into the byproduct structure.
 
 - Comments closed **27 May 2026**
-- A **final rule is targeted for October 2026**, well ahead of the **31 December 2027** deadline mandated by the Nuclear Energy Innovation and Modernization Act (NEIMA)
+- A **final rule was targeted for October 2026**. That date passed without a published final rule. The NRC’s *Vision and Strategy* page, last reviewed 14 September 2026, now schedules the final rule for **2027**, still ahead of the **31 December 2027** deadline ([[nrc-fusion-rulemaking-year-end-2026]])
 
 ### Why it matters enormously
 
@@ -241,7 +241,7 @@ The main acceptance risk is not opposition but **disappointment**: repeated anno
 
 ## 8. Round 4 evidence update: institutional divergence
 
-The international picture is now more specific. China’s [[china-fusion-device-radiation-safety-2025|April 2025 notice]] creates three device categories and central radiation-safety licensing with regional inspection. The [[uk-fusion-strategy-2026|March 2026 UK strategy]] confirms the Environment Agency/HSE route outside nuclear-site licensing while acknowledging unfinished security and residual policy work. The EU Fusion Strategy remained announced rather than verified as adopted on 26 August 2026.
+The international picture is now more specific. China’s [[china-fusion-device-radiation-safety-2025|April 2025 notice]] creates three device categories and central radiation-safety licensing with regional inspection. The [[uk-fusion-strategy-2026|March 2026 UK strategy]] confirms the Environment Agency/HSE route outside nuclear-site licensing while acknowledging unfinished security and residual policy work. On 26 August 2026 the EU Fusion Strategy was still recorded here as announced rather than verified as adopted. The Commission published COM(2026) 1170 on **2 December 2026**. That is a strategy communication, not an EU fusion licensing statute ([[eu-fusion-strategy-2026]]).
 
 The correction is one of precision, not direction: favourable policy does not mean one uniform regime or a completed commercial licence. See [[41-fusion-regulation-beyond-the-united-states|Document 41]].
 

@@ -10,7 +10,7 @@ tags:
   - fusion/policy
   - fusion/standards
 created: 2026-08-25
-updated: 2026-08-29
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -147,7 +147,7 @@ This is, quietly, one of the highest-leverage and lowest-cost policy actions ava
 
 ## 7. Assessment
 
-**Regulation has moved much faster than codification.** The US has a proposed fusion rule with a final rule targeted for October 2026; the UK has statutorily excluded fusion from nuclear site licensing; Germany and France are adapting. But **no jurisdiction has a complete set of design and construction codes for fusion components**, and the materials data that would underpin them cannot yet be generated.
+**Regulation has moved much faster than codification.** The US has a proposed fusion rule; an October 2026 final-rule target passed without publication, and the NRC’s September 2026 schedule places the final rule in 2027; the UK has statutorily excluded fusion from nuclear site licensing; Germany and France are adapting. But **no jurisdiction has a complete set of design and construction codes for fusion components**, and the materials data that would underpin them cannot yet be generated.
 
 **The practical consequence** is that first-generation plants will be built on bespoke justification rather than codified rules — expensive, slow, non-repeatable, and impossible to scale. The second generation is where standardisation pays off, and whether it exists by then depends on decisions being made now about irradiation facilities and small-specimen methodology.
 

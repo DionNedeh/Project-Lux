@@ -8,13 +8,13 @@ tags:
 status: stable
 confidence: high
 created: 2026-08-26
-updated: 2026-08-29
+updated: 2026-12-30
 related:
   - "[[public-acceptability-scoping-review-2026]]"
   - "[[fusion-fission-twin-conjoint-public-support-2026]]"
 
 ---
-Long-form: [[10-economics-and-markets]] · [[11-policy-regulation-safety]] · [[34-investment-mechanics]] · [[35-fusion-and-climate]] · [[44-state-capital-and-the-public-balance-sheet]] · [[45-survivorship-failure-and-retrenchment]].
+Long-form: [[10-economics-and-markets]] · [[11-policy-regulation-safety]] · [[34-investment-mechanics]] · [[35-fusion-and-climate]] · [[44-state-capital-and-the-public-balance-sheet]] · [[45-survivorship-failure-and-retrenchment]] · [[46-year-end-recap-2026]].
 
 The safety case that underwrites the regulatory model: [[decay-heat]] — why fusion is regulated on the materials it handles rather than as a reactor. See also [[43-fusion-waste-classification-and-disposal]].
 

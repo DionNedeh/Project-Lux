@@ -9,12 +9,13 @@ tags:
   - fusion/synthesis
   - fusion/overview
 created: 2026-08-25
-updated: 2026-08-29
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
   - "[[01-fusion-physics-fundamentals]]"
   - "[[12-state-of-play-2026]]"
+  - "[[46-year-end-recap-2026]]"
   - "[[14-open-problems-and-risks]]"
   - "[[17-diagnostics-control-disruption]]"
   - "[[19-simulation-codes-nuclear-data]]"
@@ -37,7 +38,7 @@ related:
 
 Fusion energy has, in the last four years, undergone a change of *kind*, not just of degree.
 
-Until December 2022, no laboratory on Earth had ever released more fusion energy from a plasma than was delivered into it. That threshold — **scientific breakeven** — had been the field's horizon for seventy years. It has now been crossed eleven times at a single facility, and a second, entirely different class of machine is being assembled to cross it a twelfth time by a completely different route.
+Until December 2022, no laboratory on Earth had ever released more fusion energy from a plasma than was delivered into it. That threshold — **scientific breakeven** — had been the field's horizon for seventy years. It has now been crossed twelve times at a single facility, and a second, entirely different class of machine is being assembled to cross it by a completely different route. The twelfth NIF ignition, on 18 October 2026, yielded 2.2 ± 0.1 MJ; the yield record remains the April 2025 shot ([[nif-twelfth-ignition-2026]]).
 
 The consequence is that the binding constraint on fusion has moved. For seventy years the question was *"can a plasma be made to burn?"* The answer is now yes. The question for the next fifteen years is *"can a machine be built around a [[burning-plasma|burning plasma]] that survives its own neutrons, breeds its own fuel, and sells electricity at a price anyone will pay?"*
 
@@ -52,7 +53,7 @@ That is an engineering and economics question. It is not obviously easier.
 | Metric | Best achieved | Where | When |
 |---|---|---|---|
 | Fusion energy from one shot | **8.6 MJ**, target gain **4.13** (2.08 MJ laser in) | NIF (LLNL) | 7 April 2025 |
-| Most recent [[ignition]] | 7.9 ± 0.4 MJ, gain ~3.8 — 11th ignition | NIF | 20 June 2026 |
+| Most recent [[ignition]] | 2.2 ± 0.1 MJ, target gain > 1 — 12th ignition | NIF | 18 October 2026 |
 | Fusion energy, magnetic confinement | **69 MJ** over ~5 s from 0.2 mg fuel | [[jet|JET]] (DTE3) | 3 October 2023 |
 | Fusion power, magnetic confinement | 16 MW (Q≈0.67, transient) | JET (DTE1) | 1997 |
 | Steady-state [[h-mode|H-mode]] duration | **1,066 s** | [[east|EAST]] (China) | January 2025 |
@@ -150,7 +151,7 @@ On **26 February 2026** the [[us-nrc|US Nuclear Regulatory Commission]] publishe
 
 This is a very large deal. It means fusion is regulated on the basis of the radioactive materials it handles — principally tritium and activation products — rather than as a reactor with accident scenarios involving criticality and decay heat. The framework is performance-based, technology-inclusive and risk-informed. Crucially, it means **39 Agreement States**, not the NRC, will license most fusion facilities, which is faster and cheaper.
 
-Comments closed 27 May 2026; a final rule is targeted for **October 2026**, well ahead of the December 2027 deadline set by NEIMA.
+Comments closed 27 May 2026. Earlier notes recorded an October 2026 target for the final rule. That date passed without a published final rule. The NRC’s *Vision and Strategy* page, last reviewed 14 September 2026, now schedules the final rule for **2027**, still ahead of the December 2027 deadline ([[nrc-fusion-rulemaking-year-end-2026]]).
 
 The physical basis for this treatment is sound: a fusion plant contains no fissile material, cannot sustain a chain reaction, has no decay-heat meltdown pathway, and produces no transuranics or fission products. Its activated structures become handleable in **50–100 years** rather than the geological timescales of spent fission fuel.
 

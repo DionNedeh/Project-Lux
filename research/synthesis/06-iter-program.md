@@ -10,7 +10,7 @@ tags:
   - fusion/machines
   - fusion/programs
 created: 2026-08-25
-updated: 2026-08-26
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -126,6 +126,7 @@ This is a genuine landmark: the world's largest and most powerful pulsed superco
 ### Assembly — in progress
 
 - **Two completed sector modules** left the assembly tooling and were installed in the tokamak pit in **April and June 2026**, with a third following. Each module combines a 440-tonne vacuum vessel sector with two toroidal field coils and thermal shielding, weighing well over 1,000 tonnes as an assembly.
+- By **27 November 2026** ITER reported **seven of nine** sector modules in the pit, including the first insertion between two already installed neighbours. ITER said assembly was about six months ahead of Baseline 2024, with the last two modules due by the second quarter of 2027 ([[iter-seventh-sector-module-2026]]).
 - The vacuum vessel sector weld and thermal shield repairs are complete.
 - **The Magnet Cold Test Facility has begun operation** — testing coils at 4.5 K before installation, catching problems while they are still fixable.
 - Feeder assembly reached a first-phase milestone.
@@ -190,7 +191,7 @@ The healthiest reading of the current landscape is that ITER and the private sec
 
 The ITER agreement spawned a family of associated programs, several of which now matter independently:
 
-- **[[jt-60sa|JT-60SA]]** (Japan/EU) — built under the Broader Approach as compensation for Japan losing the site bid. Now the largest operating superconducting tokamak, exploring ITER- and DEMO-relevant scenarios ahead of ITER. Next campaign end-2026.
+- **[[jt-60sa|JT-60SA]]** (Japan/EU) — built under the Broader Approach as compensation for Japan losing the site bid. Now the largest operating superconducting tokamak, exploring ITER- and DEMO-relevant scenarios ahead of ITER. In November 2026 Fusion for Energy reported vacuum pumping underway and new plasmas expected in early 2027.
 - **IFMIF/EVEDA → IFMIF-DONES** (Granada, Spain) — the engineering validation program for the fusion materials irradiation facility, now the leading candidate to close the materials gap ITER cannot address.
 - **The Broader Approach** — also includes the International Fusion Energy Research Centre and remote experimentation capabilities in Japan.
 - **Fusion for Energy (F4E)** — the EU's domestic agency, and by extension the organisation that has built European fusion industrial capability.

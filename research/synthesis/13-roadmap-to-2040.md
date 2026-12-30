@@ -9,7 +9,7 @@ tags:
   - fusion/synthesis
   - fusion/roadmap
 created: 2026-08-25
-updated: 2026-09-08
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -47,11 +47,11 @@ The question of this phase: **does a magnetically confined plasma produce net en
 
 | | Event |
 |---|---|
-| 🟩 | **NRC final fusion rule** — byproduct-material framework, targeted **October 2026** |
+| 🟨 | **NRC final fusion rule** — byproduct-material framework. October 2026 target passed; NRC schedule now 2027 ([[nrc-fusion-rulemaking-year-end-2026]]) |
 | 🟩 | **[[sparc|SPARC]] magnet installation completes** — all 18 TF coils in place by end of summer |
 | 🟩 | **[[iter|ITER]] central solenoid stacking** and continued sector module installation |
-| 🟩 | **[[jt-60sa|JT-60SA]] restart** — new campaign begins end-2026, running ~6 months |
-| 🟩 | **EU Fusion Strategy published** — the bloc's first |
+| 🟨 | **[[jt-60sa|JT-60SA]] restart** — November 2026: vessel sealed and pumping; plasmas expected early 2027 |
+| 🟩 | **EU Fusion Strategy published** — COM(2026) 1170, 2 December 2026 ([[eu-fusion-strategy-2026]]) |
 | 🟩 | **Germany's FIRE roadmap** (Fusion Energy Research and Innovation) due end-2026 |
 | 🟩 | German fusion hubs **VEGA, STRIDE, MAT-TRIX** begin operating (€125 m initial) |
 | 🟨 | [[astral-systems|Astral Systems]]' **Berkeley high-flux DT irradiation facility** opens Q4 2026 |
@@ -182,7 +182,7 @@ This is where the **doubling-time problem** in [[09-engineering-challenges|Docum
 ## The consolidated timeline
 
 ```
-2026 ├─ NRC final rule (Oct) · SPARC magnets complete · JT-60SA restart · EU Fusion Strategy
+2026 ├─ NRC final rule slipped to 2027 · JT-60SA pumping · EU Fusion Strategy (2 Dec)
      │  German hubs launch · ITER CS stacking · UNITY-3 stands up
      │
 2027 ├─ ★ SPARC FIRST PLASMA + BREAKEVEN ATTEMPT ★

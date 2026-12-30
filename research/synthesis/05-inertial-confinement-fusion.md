@@ -10,7 +10,7 @@ tags:
   - fusion/icf
   - fusion/machines
 created: 2026-08-25
-updated: 2026-12-22
+updated: 2026-12-30
 status: stable
 confidence: high
 related:
@@ -19,6 +19,7 @@ related:
   - "[[13-roadmap-to-2040]]"
   - "[[spears-2025-nif-ignition-prediction]]"
   - "[[gopalaswamy-2019-omega-statistical-yield-model]]"
+  - "[[nif-twelfth-ignition-2026]]"
 ---
 # 05 — [[inertial-confinement|Inertial Confinement]] Fusion
 
@@ -28,7 +29,7 @@ related:
 
 ## 1. Why ICF matters disproportionately
 
-Inertial confinement fusion is the only approach that has achieved **scientific breakeven and ignition**. It did so on 5 December 2022 and has now done so eleven times.
+Inertial confinement fusion is the only approach that has achieved **scientific breakeven and ignition**. It did so on 5 December 2022 and has now done so twelve times, most recently on 18 October 2026 ([[nif-twelfth-ignition-2026]]).
 
 It is also, by a wide margin, the approach furthest from being a power plant.
 
@@ -111,6 +112,7 @@ A spike of cold, high-Z capsule material penetrating the hot spot radiates energ
 | 2024 | — | 2.2 MJ | 5.2 MJ | ~2.4 | |
 | **7 Apr 2025** | — | **2.08 MJ** | **8.6 MJ** | **4.13** | **Record.** 8th ignition. Diamond capsule |
 | **20 Jun 2026** | — | ~2.08 MJ | **7.9 ± 0.4 MJ** | **~3.8** | **11th ignition** |
+| **18 Oct 2026** | — | not stated | **2.2 ± 0.1 MJ** | **> 1** | **12th ignition** |
 
 **How to read these numbers honestly.**
 
@@ -217,7 +219,7 @@ This is why the **August 2026 Inertia/LLNL announcement matters far more than it
 
 ## 8. Honest assessment
 
-**The case for ICF.** The physics is *done*. Ignition is repeatable — eleven times and counting, with gain climbing from 1.5 to 4.13 in under three years. The remaining problems are manufacturing and engineering problems, and manufacturing problems have historically yielded to volume and capital in a way that plasma-physics problems do not. A pulsed plant is also modular: the driver, chamber and target factory are separable systems that can be developed and iterated independently, unlike a [[tokamak]] where everything is welded to everything.
+**The case for ICF.** The physics is *done*. Ignition is repeatable — twelve times and counting. Gain climbed from 1.5 to 4.13 by April 2025; later shots, including the October 2026 ignition at 2.2 MJ, did not raise that record. The remaining problems are manufacturing and engineering problems, and manufacturing problems have historically yielded to volume and capital in a way that plasma-physics problems do not. A pulsed plant is also modular: the driver, chamber and target factory are separable systems that can be developed and iterated independently, unlike a [[tokamak]] where everything is welded to everything.
 
 **The case against.** No IFE system has ever operated at more than a fraction of a hertz with real targets. Nobody has built a target factory. Nobody has run a chamber for 10⁹ shots. The gains required (50–100) are more than an order of magnitude beyond the best ever achieved, and they must be achieved at high repetition rate with mass-produced targets rather than hand-selected ones — which is precisely the opposite of how the 8.6 MJ record was obtained.
 
